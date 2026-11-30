@@ -93,7 +93,7 @@
   "top.videoList.title": "新着の演奏動画",
   "top.choirList.title": "新着の合唱団",
   "top.artistList.title": "新着のアーティスト",
-  "top.concertList.title": "新着のコンサート",
+  "top.concertList.title": "開催予定のコンサート",
   "top.concertList.startTime": "{time} 開演",
   "top.concertList.empty": "販売中のコンサートはありません。",
   "top.competitionList.title": "直近のコンクール",

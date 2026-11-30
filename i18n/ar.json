@@ -93,7 +93,7 @@
   "top.videoList.title": "الفيديوهات المضافة حديثاً",
   "top.choirList.title": "الفرق الكورالية المضافة حديثاً",
   "top.artistList.title": "الفنانون المضافون حديثاً",
-  "top.concertList.title": "الحفلات المضافة حديثاً",
+  "top.concertList.title": "الحفلات القادمة",
   "top.concertList.startTime": "يبدأ الساعة {time}",
   "top.concertList.empty": "لا توجد حفلات معروضة للبيع حاليًا.",
   "top.competitionList.title": "المسابقات الأخيرة",
