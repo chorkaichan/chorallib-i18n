@@ -95,6 +95,7 @@
   "top.artistList.title": "الفنانون المضافون حديثاً",
   "top.concertList.title": "الحفلات المضافة حديثاً",
   "top.concertList.startTime": "يبدأ الساعة {time}",
+  "top.concertList.empty": "لا توجد حفلات معروضة للبيع حاليًا.",
   "top.competitionList.title": "المسابقات الأخيرة",
   "search.input.placeholder": "العنوان، المؤلف، كاتب الكلمات",
   "search.input.expand": "فتح البحث المتقدم",

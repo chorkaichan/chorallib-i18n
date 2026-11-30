@@ -95,6 +95,7 @@
   "top.artistList.title": "Нещодавно додані артисти",
   "top.concertList.title": "Нещодавно додані концерти",
   "top.concertList.startTime": "Початок о {time}",
+  "top.concertList.empty": "Наразі немає концертів у продажу.",
   "top.competitionList.title": "Нещодавні конкурси",
   "search.input.placeholder": "Назва, композитор, автор тексту",
   "search.input.expand": "Розширений пошук",

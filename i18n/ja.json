@@ -95,6 +95,7 @@
   "top.artistList.title": "新着のアーティスト",
   "top.concertList.title": "新着のコンサート",
   "top.concertList.startTime": "{time} 開演",
+  "top.concertList.empty": "販売中のコンサートはありません。",
   "top.competitionList.title": "直近のコンクール",
   "search.input.placeholder": "曲名、作曲者名、作詞者名",
   "search.input.expand": "詳細検索を開く",

@@ -95,6 +95,7 @@
   "top.artistList.title": "Artis Terbaru",
   "top.concertList.title": "Konser Terbaru",
   "top.concertList.startTime": "Mulai pukul {time}",
+  "top.concertList.empty": "Saat ini tidak ada konser yang dijual.",
   "top.competitionList.title": "Kompetisi Terbaru",
   "search.input.placeholder": "Judul, komposer, penulis lirik",
   "search.input.expand": "Buka pencarian lanjutan",

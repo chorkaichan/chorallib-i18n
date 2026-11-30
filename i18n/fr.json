@@ -95,6 +95,7 @@
   "top.artistList.title": "Artistes récents",
   "top.concertList.title": "Concerts récents",
   "top.concertList.startTime": "Début à {time}",
+  "top.concertList.empty": "Aucun concert n'est en vente pour le moment.",
   "top.competitionList.title": "Concours récents",
   "search.input.placeholder": "Titre, compositeur, parolier",
   "search.input.expand": "Recherche avancée",

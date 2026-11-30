@@ -95,6 +95,7 @@
   "top.artistList.title": "Recently Added Artists",
   "top.concertList.title": "Recently Added Concerts",
   "top.concertList.startTime": "Starts at {time}",
+  "top.concertList.empty": "No concerts are on sale right now.",
   "top.competitionList.title": "Recent Competitions",
   "search.input.placeholder": "Title, composer, lyricist",
   "search.input.expand": "Open advanced search",
