@@ -94,6 +94,7 @@
   "top.choirList.title": "最新合唱團",
   "top.artistList.title": "最新藝術家",
   "top.concertList.title": "最新音樂會",
+  "top.concertList.startTime": "{time} 開演",
   "top.competitionList.title": "近期比賽",
   "search.input.placeholder": "曲名、作曲家、作詞者",
   "search.input.expand": "開啟進階搜尋",

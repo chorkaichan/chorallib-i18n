@@ -94,6 +94,7 @@
   "top.choirList.title": "Нещодавно додані хори",
   "top.artistList.title": "Нещодавно додані артисти",
   "top.concertList.title": "Нещодавно додані концерти",
+  "top.concertList.startTime": "Початок о {time}",
   "top.competitionList.title": "Нещодавні конкурси",
   "search.input.placeholder": "Назва, композитор, автор тексту",
   "search.input.expand": "Розширений пошук",

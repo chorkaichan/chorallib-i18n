@@ -94,6 +94,7 @@
   "top.choirList.title": "최근 추가된 합창단",
   "top.artistList.title": "최근 추가된 아티스트",
   "top.concertList.title": "최근 추가된 콘서트",
+  "top.concertList.startTime": "{time} 공연 시작",
   "top.competitionList.title": "최근 콩쿠르",
   "search.input.placeholder": "곡명, 작곡가, 작사가",
   "search.input.expand": "상세 검색 열기",
