@@ -94,6 +94,7 @@
   "top.choirList.title": "Cori aggiunti di recente",
   "top.artistList.title": "Artisti aggiunti di recente",
   "top.concertList.title": "Concerti aggiunti di recente",
+  "top.concertList.startTime": "Inizio ore {time}",
   "top.competitionList.title": "Concorsi recenti",
   "search.input.placeholder": "Titolo, compositore, autore testi",
   "search.input.expand": "Ricerca avanzata",

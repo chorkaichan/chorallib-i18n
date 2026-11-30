@@ -94,6 +94,7 @@
   "top.choirList.title": "Koir Terbaru Ditambah",
   "top.artistList.title": "Artis Terbaru Ditambah",
   "top.concertList.title": "Konsert Terbaru Ditambah",
+  "top.concertList.startTime": "Bermula pada {time}",
   "top.competitionList.title": "Pertandingan Terkini",
   "search.input.placeholder": "Tajuk, komposer, penulis lirik",
   "search.input.expand": "Buka carian lanjutan",
