@@ -95,6 +95,7 @@
   "top.artistList.title": "最新艺术家",
   "top.concertList.title": "最新音乐会",
   "top.concertList.startTime": "{time} 开演",
+  "top.concertList.empty": "目前没有正在售票的音乐会。",
   "top.competitionList.title": "近期比赛",
   "search.input.placeholder": "曲名、作曲家、作词者",
   "search.input.expand": "打开高级搜索",
