@@ -93,7 +93,7 @@
   "top.videoList.title": "최근 추가된 영상",
   "top.choirList.title": "최근 추가된 합창단",
   "top.artistList.title": "최근 추가된 아티스트",
-  "top.concertList.title": "최근 추가된 콘서트",
+  "top.concertList.title": "예정된 콘서트",
   "top.concertList.startTime": "{time} 공연 시작",
   "top.concertList.empty": "현재 판매 중인 공연이 없습니다.",
   "top.competitionList.title": "최근 콩쿠르",

@@ -93,7 +93,7 @@
   "top.videoList.title": "Video aggiunti di recente",
   "top.choirList.title": "Cori aggiunti di recente",
   "top.artistList.title": "Artisti aggiunti di recente",
-  "top.concertList.title": "Concerti aggiunti di recente",
+  "top.concertList.title": "Prossimi concerti",
   "top.concertList.startTime": "Inizio ore {time}",
   "top.concertList.empty": "Al momento non ci sono concerti in vendita.",
   "top.competitionList.title": "Concorsi recenti",

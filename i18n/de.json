@@ -93,7 +93,7 @@
   "top.videoList.title": "Neueste Videos",
   "top.choirList.title": "Neueste Chöre",
   "top.artistList.title": "Neueste Künstler",
-  "top.concertList.title": "Neueste Konzerte",
+  "top.concertList.title": "Kommende Konzerte",
   "top.concertList.startTime": "Beginn {time} Uhr",
   "top.concertList.empty": "Derzeit sind keine Konzerte im Verkauf.",
   "top.competitionList.title": "Aktuelle Wettbewerbe",

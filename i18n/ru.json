@@ -93,7 +93,7 @@
   "top.videoList.title": "Недавно добавленные видео",
   "top.choirList.title": "Недавно добавленные хоры",
   "top.artistList.title": "Недавно добавленные артисты",
-  "top.concertList.title": "Недавно добавленные концерты",
+  "top.concertList.title": "Предстоящие концерты",
   "top.concertList.startTime": "Начало в {time}",
   "top.concertList.empty": "Сейчас нет концертов в продаже.",
   "top.competitionList.title": "Недавние конкурсы",
