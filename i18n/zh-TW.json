@@ -1817,6 +1817,7 @@
   "page.external.edit.events.deleteLockedTitle": "無法刪除此活動",
   "page.external.edit.events.deleteLocked": "正在售票的活動，或有購票者且銷售款尚未匯出的活動無法刪除。如需刪除，請在售票頁面暫停販售並等待匯款，或取消演出並為購票者退款。",
   "page.external.edit.events.ticketPastStart": "已售出票券的活動，在銷售款項撥款完成之前，無法將開始時間改為過去的時間。",
+  "page.external.edit.events.ticketPaidOut": "活動的銷售款項撥款完成後，無法將開始時間改為未來的時間。撥款完成後不會重新開放售票。",
   "page.external.edit.events.ticketReschedule": "此活動正在售票。變更日期和時間並儲存後，系統會自動寄信通知購票者。入場檢票連結的有效期限會配合新日期延長，銀行轉帳的付款期限會提前到新的開始時間。",
   "page.external.edit.deleteBlocked.title": "無法刪除此頁面",
   "page.external.edit.deleteBlocked.tickets": "此頁面有正在售票或銷售款尚未匯出的活動，因此無法刪除。請在售票頁面暫停販售並等待演出後的匯款，或取消演出並為購票者退款後再刪除。",

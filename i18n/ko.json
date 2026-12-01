@@ -1817,6 +1817,7 @@
   "page.external.edit.events.deleteLockedTitle": "이 이벤트는 삭제할 수 없습니다",
   "page.external.edit.events.deleteLocked": "티켓을 판매 중이거나, 구매자가 있고 매출금 입금이 끝나지 않은 이벤트는 삭제할 수 없습니다. 삭제하려면 티켓 판매 화면에서 판매를 중지한 뒤 입금을 기다리거나, 공연을 취소하고 환불해 주세요.",
   "page.external.edit.events.ticketPastStart": "티켓을 판매한 이벤트는 매출금이 입금될 때까지 시작 일시를 과거 일시로 변경할 수 없습니다.",
+  "page.external.edit.events.ticketPaidOut": "매출금이 입금된 이벤트는 시작 일시를 미래 일시로 변경할 수 없습니다. 입금 후에는 티켓 판매가 다시 열리지 않습니다.",
   "page.external.edit.events.ticketReschedule": "이 이벤트는 티켓을 판매하고 있습니다. 일시를 바꿔 저장하면 구매자에게 안내 메일이 자동으로 발송됩니다. 입장 확인 링크의 기한은 새 일시에 맞춰 연장되고, 계좌 이체의 결제 기한은 새 시작 일시까지로 앞당겨집니다.",
   "page.external.edit.deleteBlocked.title": "이 페이지는 삭제할 수 없습니다",
   "page.external.edit.deleteBlocked.tickets": "티켓을 판매 중이거나 매출금 입금이 끝나지 않은 이벤트가 있어 이 페이지를 삭제할 수 없습니다. 티켓 판매 화면에서 판매를 중지하고 공연 후 입금을 기다리거나, 공연을 취소하고 환불한 뒤 삭제해 주세요.",

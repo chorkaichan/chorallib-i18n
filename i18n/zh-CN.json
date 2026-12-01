@@ -1817,6 +1817,7 @@
   "page.external.edit.events.deleteLockedTitle": "无法删除此活动",
   "page.external.edit.events.deleteLocked": "正在售票的活动，或有购票者且销售款尚未汇出的活动无法删除。如需删除，请在售票页面暂停销售并等待汇款，或取消演出并为购票者退款。",
   "page.external.edit.events.ticketPastStart": "已售出门票的活动，在销售款项支付完成之前，不能将开始时间改为过去的时间。",
+  "page.external.edit.events.ticketPaidOut": "活动的销售款项支付完成后，不能将开始时间改为未来的时间。支付完成后不会重新开放售票。",
   "page.external.edit.events.ticketReschedule": "此活动正在售票。更改日期和时间并保存后，系统会自动发邮件通知购票者。入场检票链接的有效期会随新日期延长，银行转账的付款期限会提前到新的开始时间。",
   "page.external.edit.deleteBlocked.title": "无法删除此页面",
   "page.external.edit.deleteBlocked.tickets": "此页面有正在售票或销售款尚未汇出的活动，因此无法删除。请在售票页面暂停销售并等待演出后的汇款，或取消演出并为购票者退款后再删除。",

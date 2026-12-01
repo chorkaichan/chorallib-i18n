@@ -1817,6 +1817,7 @@
   "page.external.edit.events.deleteLockedTitle": "No se puede eliminar este evento",
   "page.external.edit.events.deleteLocked": "No se pueden eliminar eventos con entradas a la venta o con compradores cuyas ventas aún no se han pagado. Para eliminarlo, pausa la venta en la página de venta de entradas y espera al pago, o cancela el evento y reembolsa a los compradores.",
   "page.external.edit.events.ticketPastStart": "En los eventos con venta de entradas, la fecha de inicio no se puede cambiar a una fecha pasada hasta que se hayan pagado las ventas.",
+  "page.external.edit.events.ticketPaidOut": "Una vez pagadas las ventas de un evento, su fecha de inicio no se puede mover a una fecha futura. La venta de entradas no se reabre después del pago.",
   "page.external.edit.events.ticketReschedule": "Se están vendiendo entradas para este evento. Si cambias la fecha y la hora y guardas, los compradores recibirán un aviso por correo automáticamente. La validez de los enlaces de acceso se ampliará en consecuencia y los plazos de transferencia bancaria se adelantarán a la nueva hora de inicio.",
   "page.external.edit.deleteBlocked.title": "No se puede eliminar esta página",
   "page.external.edit.deleteBlocked.tickets": "No se puede eliminar esta página porque tiene eventos con entradas a la venta o con ventas aún no pagadas. En la página de venta de entradas, pausa la venta y espera al pago tras la actuación, o cancela el evento y reembolsa a los compradores; después, elimina la página.",
