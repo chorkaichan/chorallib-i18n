@@ -68,7 +68,7 @@
   "header.edit.reset": "リセット",
   "footer.title": "ChoralLib",
   "footer.description": "愛好家のための合唱音楽ライブラリー",
-  "footer.stats": "{scores} 楽譜, {composers} 作曲家, {choirs} 合唱団, {artists} アーティスト, {albums} アルバム, {videos} 動画",
+  "footer.stats": "楽譜 {scores, number}、作曲家 {composers, number}、合唱団 {choirs, number}、アーティスト {artists, number}、アルバム {albums, number}、動画 {videos, number}",
   "footer.language.add": "言語を追加",
   "footer.news": "お知らせ",
   "footer.contact": "お問い合わせ",

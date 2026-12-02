@@ -68,7 +68,7 @@
   "header.edit.reset": "초기화",
   "footer.title": "ChoralLib",
   "footer.description": "합창 음악 애호가를 위한 라이브러리",
-  "footer.stats": "악보 {scores}곡, 작곡가 {composers}명, 합창단 {choirs}개, 아티스트 {artists}명, 앨범 {albums}장, 영상 {videos}개",
+  "footer.stats": "악보 {scores, number}곡, 작곡가 {composers, number}명, 합창단 {choirs, number}개, 아티스트 {artists, number}명, 앨범 {albums, number}장, 영상 {videos, number}개",
   "footer.language.add": "언어 추가",
   "footer.news": "공지사항",
   "footer.contact": "문의",
