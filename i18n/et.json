@@ -68,7 +68,7 @@
   "header.edit.reset": "Lähtesta",
   "footer.title": "ChoralLib",
   "footer.description": "Koorimuusika kogu muusikasõpradele",
-  "footer.stats": "Partituure: {scores, number}, heliloojaid: {composers, number}, koore: {choirs, number}, esitajaid: {artists, number}, albumeid: {albums, number}, videoid: {videos, number}",
+  "footer.stats": "Partituure: {scores}, heliloojaid: {composers}, koore: {choirs}, esitajaid: {artists}, albumeid: {albums}, videoid: {videos}",
   "footer.language.add": "Lisa keel",
   "footer.news": "Uudised",
   "footer.contact": "Kontakt",

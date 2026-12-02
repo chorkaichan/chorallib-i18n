@@ -68,7 +68,7 @@
   "header.edit.reset": "Atur ulang",
   "footer.title": "ChoralLib",
   "footer.description": "Perpustakaan musik paduan suara untuk para penggemar",
-  "footer.stats": "{scores, number} partitur, {composers, number} komposer, {choirs, number} paduan suara, {artists, number} artis, {albums, number} album, {videos, number} video",
+  "footer.stats": "{scores} partitur, {composers} komposer, {choirs} paduan suara, {artists} artis, {albums} album, {videos} video",
   "footer.language.add": "Tambah bahasa",
   "footer.news": "Berita",
   "footer.contact": "Kontak",

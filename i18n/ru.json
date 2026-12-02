@@ -68,7 +68,7 @@
   "header.edit.reset": "Сбросить",
   "footer.title": "ChoralLib",
   "footer.description": "Библиотека хоровой музыки для любителей",
-  "footer.stats": "{scores, plural, one {# произведение} few {# произведения} many {# произведений} other {# произведения}}, {composers, plural, one {# композитор} few {# композитора} many {# композиторов} other {# композитора}}, {choirs, plural, one {# хор} few {# хора} many {# хоров} other {# хора}}, {artists, plural, one {# исполнитель} few {# исполнителя} many {# исполнителей} other {# исполнителя}}, {albums, plural, one {# альбом} few {# альбома} many {# альбомов} other {# альбома}}, {videos, number} видео",
+  "footer.stats": "{scores} произведений, {composers} композиторов, {choirs} хоров, {artists} исполнителей, {albums} альбомов, {videos} видео",
   "footer.language.add": "Добавить язык",
   "footer.news": "Новости",
   "footer.contact": "Контакты",

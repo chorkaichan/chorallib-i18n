@@ -68,7 +68,7 @@
   "header.edit.reset": "Set semula",
   "footer.title": "ChoralLib",
   "footer.description": "Pustaka muzik koral untuk peminat",
-  "footer.stats": "{scores, number} skor, {composers, number} komposer, {choirs, number} koir, {artists, number} artis, {albums, number} album, {videos, number} video",
+  "footer.stats": "{scores} skor, {composers} komposer, {choirs} koir, {artists} artis, {albums} album, {videos} video",
   "footer.language.add": "Tambah bahasa",
   "footer.news": "Berita",
   "footer.contact": "Hubungi Kami",

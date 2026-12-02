@@ -68,7 +68,7 @@
   "header.edit.reset": "Zurücksetzen",
   "footer.title": "ChoralLib",
   "footer.description": "Eine Chormusik-Bibliothek für Enthusiasten",
-  "footer.stats": "{scores, plural, one {# Werk} other {# Werke}}, {composers, plural, one {# Komponist} other {# Komponisten}}, {choirs, plural, one {# Chor} other {# Chöre}}, {artists, plural, one {# Künstler} other {# Künstler}}, {albums, plural, one {# Album} other {# Alben}}, {videos, plural, one {# Video} other {# Videos}}",
+  "footer.stats": "{scores} Werke, {composers} Komponisten, {choirs} Chöre, {artists} Künstler, {albums} Alben, {videos} Videos",
   "footer.language.add": "Sprache hinzufügen",
   "footer.news": "Neuigkeiten",
   "footer.contact": "Kontakt",

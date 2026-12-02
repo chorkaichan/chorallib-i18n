@@ -68,7 +68,7 @@
   "header.edit.reset": "Ripristina",
   "footer.title": "ChoralLib",
   "footer.description": "Una biblioteca di musica corale per appassionati",
-  "footer.stats": "{scores, plural, one {# opera} other {# opere}}, {composers, plural, one {# compositore} other {# compositori}}, {choirs, plural, one {# coro} other {# cori}}, {artists, plural, one {# artista} other {# artisti}}, {albums, plural, one {# album} other {# album}}, {videos, plural, one {# video} other {# video}}",
+  "footer.stats": "{scores} opere, {composers} compositori, {choirs} cori, {artists} artisti, {albums} album, {videos} video",
   "footer.language.add": "Aggiungi una lingua",
   "footer.news": "Novità",
   "footer.contact": "Contatti",

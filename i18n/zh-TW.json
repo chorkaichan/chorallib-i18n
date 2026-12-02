@@ -68,7 +68,7 @@
   "header.edit.reset": "重設",
   "footer.title": "ChoralLib",
   "footer.description": "合唱音樂愛好者的資料庫",
-  "footer.stats": "{scores, number} 部作品、{composers, number} 位作曲家、{choirs, number} 個合唱團、{artists, number} 位藝術家、{albums, number} 張專輯、{videos, number} 部影片",
+  "footer.stats": "{scores} 部作品、{composers} 位作曲家、{choirs} 個合唱團、{artists} 位藝術家、{albums} 張專輯、{videos} 部影片",
   "footer.language.add": "新增語言",
   "footer.news": "公告",
   "footer.contact": "聯絡我們",
