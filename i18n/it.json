@@ -1323,6 +1323,7 @@
   "competition.stage.form.divisions.nextStage.hint": "Scegli la fase a cui accedono i rappresentanti di questa categoria (ad es. la fase regionale per una fase provinciale, o la fase nazionale per una categoria che passa direttamente dalla fase provinciale a quella nazionale). Scegli «Nessuna» per la fase finale.",
   "competition.stage.form.divisions.setPieces": "Brani d'obbligo",
   "competition.stage.form.divisions.setPieces.hint": "Registra i brani d'obbligo di questa categoria. In seguito potrai scegliere il brano d'obbligo da questo elenco quando modifichi i partecipanti.",
+  "competition.stage.form.divisions.setPieces.copyFrom": "Copia da un'altra categoria",
   "competition.stage.form.divisions.awards": "Premi solo di questa categoria",
   "competition.stage.form.divisions.awards.hint": "Registra i premi assegnati solo in questa categoria, partendo dal più alto. I premi comuni a tutte le categorie si registrano più sotto, in «Premi». Quando modifichi i partecipanti, questi premi compaiono dopo quelli comuni.",
   "competition.stage.form.divisions.awards.add": "Aggiungi premio della categoria",
