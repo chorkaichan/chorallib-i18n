@@ -68,7 +68,7 @@
   "header.edit.reset": "重置",
   "footer.title": "ChoralLib",
   "footer.description": "合唱音乐爱好者的资料库",
-  "footer.stats": "{scores, number} 部作品、{composers, number} 位作曲家、{choirs, number} 个合唱团、{artists, number} 位艺术家、{albums, number} 张专辑、{videos, number} 个视频",
+  "footer.stats": "{scores} 部作品、{composers} 位作曲家、{choirs} 个合唱团、{artists} 位艺术家、{albums} 张专辑、{videos} 个视频",
   "footer.language.add": "添加语言",
   "footer.news": "公告",
   "footer.contact": "联系我们",
