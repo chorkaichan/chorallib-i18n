@@ -68,7 +68,7 @@
   "header.edit.reset": "Скинути",
   "footer.title": "ChoralLib",
   "footer.description": "Бібліотека хорової музики для любителів",
-  "footer.stats": "{scores} творів, {composers} композиторів, {choirs} хорів, {artists} виконавців, {albums} альбомів, {videos} відео",
+  "footer.stats": "{scores, plural, one {# твір} few {# твори} many {# творів} other {# твору}}, {composers, plural, one {# композитор} few {# композитори} many {# композиторів} other {# композитора}}, {choirs, plural, one {# хор} few {# хори} many {# хорів} other {# хору}}, {artists, plural, one {# виконавець} few {# виконавці} many {# виконавців} other {# виконавця}}, {albums, plural, one {# альбом} few {# альбоми} many {# альбомів} other {# альбому}}, {videos, number} відео",
   "footer.language.add": "Додати мову",
   "footer.news": "Новини",
   "footer.contact": "Контакти",
