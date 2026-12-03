@@ -1580,6 +1580,7 @@
   "tickets.staff.undoOffline": "Annulation impossible faute de connexion. Réessayez une fois en ligne.",
   "tickets.staff.undoRejected": "Impossible d’annuler la validation du billet {number}",
   "tickets.staff.undoRejectedUnknown": "Le serveur n’a pas accepté l’annulation et l’état le plus récent n’a pas pu être chargé. Une fois en ligne, recherchez ce billet pour vérifier son état.",
+  "tickets.staff.undoRejectedMissing": "Ce billet ne figure plus dans la liste. Il a peut-être été remboursé ou annulé.",
   "tickets.staff.result.ok": "Entrée autorisée",
   "tickets.staff.result.already": "Déjà validé",
   "tickets.staff.result.alreadyDetail": "Validé à {time} par {by}",

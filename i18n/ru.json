@@ -1580,6 +1580,7 @@
   "tickets.staff.undoOffline": "Не удалось отменить: нет соединения. Повторите попытку, когда появится сеть.",
   "tickets.staff.undoRejected": "Не удалось отменить вход по билету {number}",
   "tickets.staff.undoRejectedUnknown": "Сервер не принял отмену, и не удалось загрузить актуальное состояние. Когда появится связь, найдите этот билет и проверьте его статус.",
+  "tickets.staff.undoRejectedMissing": "Этого билета больше нет в списке. Возможно, за него вернули деньги или он был отменён.",
   "tickets.staff.result.ok": "Вход разрешён",
   "tickets.staff.result.already": "Вход уже выполнен",
   "tickets.staff.result.alreadyDetail": "Вход отмечен в {time} ({by})",

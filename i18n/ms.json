@@ -1580,6 +1580,7 @@
   "tickets.staff.undoOffline": "Tidak dapat dibatalkan kerana tiada sambungan. Cuba lagi apabila anda dalam talian.",
   "tickets.staff.undoRejected": "Tidak dapat membatalkan daftar masuk tiket {number}",
   "tickets.staff.undoRejectedUnknown": "Pelayan tidak menerima pembatalan, dan status terkini tidak dapat dimuatkan. Apabila dalam talian, cari tiket ini untuk menyemak statusnya.",
+  "tickets.staff.undoRejectedMissing": "Tiket ini tiada lagi dalam senarai. Tiket ini mungkin telah dibayar balik atau dibatalkan.",
   "tickets.staff.result.ok": "Boleh masuk",
   "tickets.staff.result.already": "Sudah daftar masuk",
   "tickets.staff.result.alreadyDetail": "Didaftarkan pada {time} oleh {by}",

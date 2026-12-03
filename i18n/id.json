@@ -1580,6 +1580,7 @@
   "tickets.staff.undoOffline": "Tidak dapat dibatalkan karena tidak ada koneksi. Coba lagi setelah online.",
   "tickets.staff.undoRejected": "Tidak dapat membatalkan check-in tiket {number}",
   "tickets.staff.undoRejectedUnknown": "Server tidak menerima pembatalan, dan status terbaru tidak dapat dimuat. Setelah tersambung, cari tiket ini untuk memeriksa statusnya.",
+  "tickets.staff.undoRejectedMissing": "Tiket ini sudah tidak ada di daftar. Tiket mungkin telah dikembalikan dananya atau dibatalkan.",
   "tickets.staff.result.ok": "Boleh masuk",
   "tickets.staff.result.already": "Sudah masuk",
   "tickets.staff.result.alreadyDetail": "Masuk pukul {time} oleh {by}",

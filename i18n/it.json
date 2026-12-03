@@ -1580,6 +1580,7 @@
   "tickets.staff.undoOffline": "Impossibile annullare perché non c'è connessione. Riprova quando sei online.",
   "tickets.staff.undoRejected": "Impossibile annullare l’ingresso del biglietto {number}",
   "tickets.staff.undoRejectedUnknown": "Il server non ha accettato l’annullamento e non è stato possibile caricare lo stato più recente. Quando sei online, cerca questo biglietto per verificarne lo stato.",
+  "tickets.staff.undoRejectedMissing": "Questo biglietto non è più nell'elenco. Potrebbe essere stato rimborsato o annullato.",
   "tickets.staff.result.ok": "Può entrare",
   "tickets.staff.result.already": "Già registrato",
   "tickets.staff.result.alreadyDetail": "Registrato alle {time} da {by}",

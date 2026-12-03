@@ -1580,6 +1580,7 @@
   "tickets.staff.undoOffline": "Не вдалося скасувати: немає з'єднання. Спробуйте ще раз, коли з'явиться мережа.",
   "tickets.staff.undoRejected": "Не вдалося скасувати вхід за квитком {number}",
   "tickets.staff.undoRejectedUnknown": "Сервер не прийняв скасування, і не вдалося завантажити актуальний стан. Коли з’явиться зв’язок, знайдіть цей квиток і перевірте його статус.",
+  "tickets.staff.undoRejectedMissing": "Цього квитка більше немає в списку. Можливо, за нього повернули кошти або його скасовано.",
   "tickets.staff.result.ok": "Вхід дозволено",
   "tickets.staff.result.already": "Вхід уже виконано",
   "tickets.staff.result.alreadyDetail": "Вхід відмічено о {time} ({by})",
