@@ -1363,6 +1363,8 @@
   "competition.entry.form.pieces": "Виконані твори",
   "competition.entry.form.setPiece.select": "Вибрати обов'язковий твір",
   "competition.entry.form.artists": "Диригенти та концертмейстери",
+  "competition.entry.form.artistsMerged": "Рядки «{name}» об'єднано в один, тому роль «{role}» вилучено.",
+  "competition.entry.form.artistsMerged.undo": "Скасувати",
   "competition.entry.form.error.award": "Деякі з вибраних нагород недоступні",
   "competition.quickScore.open": "Не знайшли? Додайте партитуру",
   "competition.quickScore.title": "Додати партитуру",

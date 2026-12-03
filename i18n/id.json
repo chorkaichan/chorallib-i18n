@@ -1363,6 +1363,8 @@
   "competition.entry.form.pieces": "Repertoar",
   "competition.entry.form.setPiece.select": "Pilih lagu wajib",
   "competition.entry.form.artists": "Dirigen dan pengiring",
+  "competition.entry.form.artistsMerged": "Baris {name} digabung menjadi satu, sehingga peran {role} dihapus.",
+  "competition.entry.form.artistsMerged.undo": "Urungkan",
   "competition.entry.form.error.award": "Beberapa penghargaan yang dipilih tidak tersedia",
   "competition.quickScore.open": "Tidak ditemukan? Daftarkan partitur",
   "competition.quickScore.title": "Daftarkan partitur",

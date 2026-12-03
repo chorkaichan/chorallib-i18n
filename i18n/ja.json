@@ -1363,6 +1363,8 @@
   "competition.entry.form.pieces": "演奏曲",
   "competition.entry.form.setPiece.select": "課題曲を選択",
   "competition.entry.form.artists": "指揮者・伴奏者",
+  "competition.entry.form.artistsMerged": "{name} の行を 1 つにまとめたため、「{role}」が外れました。",
+  "competition.entry.form.artistsMerged.undo": "元に戻す",
   "competition.entry.form.error.award": "選択できない賞が含まれています",
   "competition.quickScore.open": "見つからない場合は楽譜を登録",
   "competition.quickScore.title": "楽譜の登録",

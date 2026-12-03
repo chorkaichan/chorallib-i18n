@@ -1363,6 +1363,8 @@
   "competition.entry.form.pieces": "Repertuaar",
   "competition.entry.form.setPiece.select": "Valige kohustuslik teos",
   "competition.entry.form.artists": "Dirigendid ja kontsertmeistrid",
+  "competition.entry.form.artistsMerged": "Isiku {name} read liideti üheks, seega eemaldati roll „{role}”.",
+  "competition.entry.form.artistsMerged.undo": "Võta tagasi",
   "competition.entry.form.error.award": "Mõned valitud auhinnad ei ole saadaval",
   "competition.quickScore.open": "Ei leia? Lisage partituur",
   "competition.quickScore.title": "Lisa partituur",
