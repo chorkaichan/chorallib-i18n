@@ -1363,6 +1363,8 @@
   "competition.entry.form.pieces": "Repertoire",
   "competition.entry.form.setPiece.select": "Choose a set piece",
   "competition.entry.form.artists": "Conductors and accompanists",
+  "competition.entry.form.artistsMerged": "{name}'s rows were merged into one, so the {role} role was removed.",
+  "competition.entry.form.artistsMerged.undo": "Undo",
   "competition.entry.form.error.award": "Some of the selected awards are not available",
   "competition.quickScore.open": "Not found? Register the score",
   "competition.quickScore.title": "Register a score",

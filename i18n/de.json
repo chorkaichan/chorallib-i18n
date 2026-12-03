@@ -1363,6 +1363,8 @@
   "competition.entry.form.pieces": "Repertoire",
   "competition.entry.form.setPiece.select": "Pflichtstück wählen",
   "competition.entry.form.artists": "Dirigenten und Begleiter",
+  "competition.entry.form.artistsMerged": "Die Zeilen von {name} wurden zusammengeführt; die Rolle „{role}“ wurde entfernt.",
+  "competition.entry.form.artistsMerged.undo": "Rückgängig",
   "competition.entry.form.error.award": "Einige der ausgewählten Preise sind nicht verfügbar",
   "competition.quickScore.open": "Nicht gefunden? Partitur hinzufügen",
   "competition.quickScore.title": "Partitur hinzufügen",

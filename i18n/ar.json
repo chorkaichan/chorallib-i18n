@@ -1363,6 +1363,8 @@
   "competition.entry.form.pieces": "المقطوعات المؤداة",
   "competition.entry.form.setPiece.select": "اختر مقطوعة إلزامية",
   "competition.entry.form.artists": "قادة الجوقات والعازفون المرافقون",
+  "competition.entry.form.artistsMerged": "تم دمج صفَّي {name} في صف واحد، فأُزيل دور «{role}».",
+  "competition.entry.form.artistsMerged.undo": "تراجع",
   "competition.entry.form.error.award": "بعض الجوائز المحددة غير متاحة",
   "competition.quickScore.open": "لم تجدها؟ أضف المقطوعة",
   "competition.quickScore.title": "إضافة مقطوعة",

@@ -1363,6 +1363,8 @@
   "competition.entry.form.pieces": "演唱曲目",
   "competition.entry.form.setPiece.select": "选择指定曲",
   "competition.entry.form.artists": "指挥、伴奏",
+  "competition.entry.form.artistsMerged": "{name} 的行已合并为一行，因此移除了“{role}”。",
+  "competition.entry.form.artistsMerged.undo": "撤销",
   "competition.entry.form.error.award": "包含无法选择的奖项",
   "competition.quickScore.open": "找不到？登记乐谱",
   "competition.quickScore.title": "登记乐谱",

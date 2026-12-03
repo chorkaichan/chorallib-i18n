@@ -1363,6 +1363,8 @@
   "competition.entry.form.pieces": "연주곡",
   "competition.entry.form.setPiece.select": "과제곡 선택",
   "competition.entry.form.artists": "지휘자·반주자",
+  "competition.entry.form.artistsMerged": "{name}의 행을 하나로 합쳐서 '{role}' 역할이 빠졌습니다.",
+  "competition.entry.form.artistsMerged.undo": "되돌리기",
   "competition.entry.form.error.award": "선택할 수 없는 상이 포함되어 있습니다",
   "competition.quickScore.open": "찾을 수 없으면 악보 등록",
   "competition.quickScore.title": "악보 등록",
