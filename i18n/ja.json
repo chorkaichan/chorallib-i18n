@@ -583,6 +583,7 @@
   "saved.button.share": "シェア",
   "saved.button.edit": "編集",
   "saved.toast.copied": "共有リンクをコピーしました。",
+  "saved.toast.copyFailed": "共有リンクをコピーできませんでした。",
   "saved.edit.title": "保存したリストを編集",
   "saved.edit.form.title": "リストタイトル",
   "saved.edit.form.title.placeholder": "演奏会候補曲リスト",

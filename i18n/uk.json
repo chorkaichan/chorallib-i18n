@@ -583,6 +583,7 @@
   "saved.button.share": "Поділитися",
   "saved.button.edit": "Редагувати",
   "saved.toast.copied": "Посилання для обміну скопійовано.",
+  "saved.toast.copyFailed": "Не вдалося скопіювати посилання для обміну.",
   "saved.edit.title": "Редагувати збережений список",
   "saved.edit.form.title": "Назва списку",
   "saved.edit.form.title.placeholder": "Репертуар для концерту",

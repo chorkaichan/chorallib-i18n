@@ -583,6 +583,7 @@
   "saved.button.share": "分享",
   "saved.button.edit": "編輯",
   "saved.toast.copied": "分享連結已複製。",
+  "saved.toast.copyFailed": "無法複製分享連結。",
   "saved.edit.title": "編輯已儲存清單",
   "saved.edit.form.title": "清單標題",
   "saved.edit.form.title.placeholder": "音樂會曲目候選",

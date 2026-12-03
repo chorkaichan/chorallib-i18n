@@ -583,6 +583,7 @@
   "saved.button.share": "Partager",
   "saved.button.edit": "Modifier",
   "saved.toast.copied": "Lien de partage copié.",
+  "saved.toast.copyFailed": "Impossible de copier le lien de partage.",
   "saved.edit.title": "Modifier la liste",
   "saved.edit.form.title": "Titre de la liste",
   "saved.edit.form.title.placeholder": "Répertoire de concert",
