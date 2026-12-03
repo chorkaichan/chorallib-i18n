@@ -583,6 +583,7 @@
   "saved.button.share": "Jaga",
   "saved.button.edit": "Muuda",
   "saved.toast.copied": "Jagamislink kopeeritud.",
+  "saved.toast.copyFailed": "Jagamislinki ei õnnestunud kopeerida.",
   "saved.edit.title": "Muuda salvestatud loendit",
   "saved.edit.form.title": "Loendi pealkiri",
   "saved.edit.form.title.placeholder": "Kontserdi kavakandidaadid",
