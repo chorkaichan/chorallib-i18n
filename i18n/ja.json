@@ -1577,6 +1577,8 @@
   "tickets.staff.undo": "取り消す",
   "tickets.staff.undoConfirm": "チケット {number} の入場を取り消しますか？",
   "tickets.staff.undoOffline": "電波がないため取り消せませんでした。つながってからもう一度お試しください。",
+  "tickets.staff.undoRejected": "チケット {number} の入場を取り消せませんでした",
+  "tickets.staff.undoRejectedUnknown": "サーバーが取り消しを受け付けず、最新の状態も読み込めませんでした。つながってから、検索でこのチケットの入場の状態を確かめてください。",
   "tickets.staff.result.ok": "入場できます",
   "tickets.staff.result.already": "入場済みです",
   "tickets.staff.result.alreadyDetail": "{time} に {by} で入場済み",

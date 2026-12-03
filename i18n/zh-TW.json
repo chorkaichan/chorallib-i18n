@@ -1577,6 +1577,8 @@
   "tickets.staff.undo": "撤銷",
   "tickets.staff.undoConfirm": "要撤銷票券 {number} 的入場嗎？",
   "tickets.staff.undoOffline": "目前沒有網路，無法撤銷。請連線後再試一次。",
+  "tickets.staff.undoRejected": "無法取消票券 {number} 的入場",
+  "tickets.staff.undoRejectedUnknown": "伺服器未接受取消，也無法載入最新狀態。連線後，請搜尋此票券確認其入場狀態。",
   "tickets.staff.result.ok": "可以入場",
   "tickets.staff.result.already": "已入場",
   "tickets.staff.result.alreadyDetail": "{by} 於 {time} 辦理入場",

@@ -1577,6 +1577,8 @@
   "tickets.staff.undo": "撤销",
   "tickets.staff.undoConfirm": "要撤销票 {number} 的入场吗？",
   "tickets.staff.undoOffline": "当前无网络，无法撤销。请联网后重试。",
+  "tickets.staff.undoRejected": "无法撤销票 {number} 的入场",
+  "tickets.staff.undoRejectedUnknown": "服务器未接受撤销，也无法加载最新状态。联网后，请搜索此票确认其入场状态。",
   "tickets.staff.result.ok": "可以入场",
   "tickets.staff.result.already": "已入场",
   "tickets.staff.result.alreadyDetail": "{by} 于 {time} 办理入场",

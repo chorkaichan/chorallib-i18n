@@ -1577,6 +1577,8 @@
   "tickets.staff.undo": "Võta tagasi",
   "tickets.staff.undoConfirm": "Kas võtta pileti {number} sissepääs tagasi?",
   "tickets.staff.undoOffline": "Tagasivõtmine ebaõnnestus, sest ühendus puudub. Proovige uuesti, kui olete võrgus.",
+  "tickets.staff.undoRejected": "Pileti {number} sissepääsu ei saanud tühistada",
+  "tickets.staff.undoRejectedUnknown": "Server ei võtnud tühistamist vastu ja uusimat olekut ei saanud laadida. Kui ühendus on olemas, otsi see pilet üles ja kontrolli selle olekut.",
   "tickets.staff.result.ok": "Võib siseneda",
   "tickets.staff.result.already": "Juba sisenenud",
   "tickets.staff.result.alreadyDetail": "Sisenes {time}, kinnitas {by}",

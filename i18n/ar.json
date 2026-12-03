@@ -1577,6 +1577,8 @@
   "tickets.staff.undo": "تراجع",
   "tickets.staff.undoConfirm": "هل تريد التراجع عن دخول التذكرة {number}؟",
   "tickets.staff.undoOffline": "تعذّر التراجع لعدم وجود اتصال. حاول مرة أخرى عند الاتصال.",
+  "tickets.staff.undoRejected": "تعذّر إلغاء تسجيل دخول التذكرة {number}",
+  "tickets.staff.undoRejectedUnknown": "لم يقبل الخادم الإلغاء، وتعذّر تحميل أحدث حالة. عند الاتصال، ابحث عن هذه التذكرة للتحقق من حالتها.",
   "tickets.staff.result.ok": "يمكنه الدخول",
   "tickets.staff.result.already": "تم الدخول مسبقًا",
   "tickets.staff.result.alreadyDetail": "دخل في {time} بواسطة {by}",

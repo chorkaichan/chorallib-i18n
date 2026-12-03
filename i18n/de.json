@@ -1577,6 +1577,8 @@
   "tickets.staff.undo": "Rückgängig",
   "tickets.staff.undoConfirm": "Check-in für Ticket {number} rückgängig machen?",
   "tickets.staff.undoOffline": "Rückgängig machen war nicht möglich, da keine Verbindung besteht. Versuche es erneut, sobald du online bist.",
+  "tickets.staff.undoRejected": "Der Check-in für Ticket {number} konnte nicht rückgängig gemacht werden",
+  "tickets.staff.undoRejectedUnknown": "Der Server hat das Rückgängigmachen nicht angenommen, und der aktuelle Stand konnte nicht geladen werden. Suche dieses Ticket, sobald du online bist, und prüfe seinen Status.",
   "tickets.staff.result.ok": "Einlass OK",
   "tickets.staff.result.already": "Bereits eingecheckt",
   "tickets.staff.result.alreadyDetail": "Eingecheckt um {time} von {by}",

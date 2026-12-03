@@ -1577,6 +1577,8 @@
   "tickets.staff.undo": "Deshacer",
   "tickets.staff.undoConfirm": "¿Deshacer la validación de la entrada {number}?",
   "tickets.staff.undoOffline": "No se pudo deshacer porque no hay conexión. Inténtalo de nuevo cuando vuelvas a estar en línea.",
+  "tickets.staff.undoRejected": "No se pudo deshacer la validación de la entrada {number}",
+  "tickets.staff.undoRejectedUnknown": "El servidor no aceptó deshacer la validación y no se pudo cargar el estado más reciente. Cuando tengas conexión, busca esta entrada para comprobar su estado.",
   "tickets.staff.result.ok": "Puede entrar",
   "tickets.staff.result.already": "Ya validada",
   "tickets.staff.result.alreadyDetail": "Validada a las {time} por {by}",
