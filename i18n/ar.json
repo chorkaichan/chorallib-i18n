@@ -583,6 +583,7 @@
   "saved.button.share": "مشاركة",
   "saved.button.edit": "تعديل",
   "saved.toast.copied": "تم نسخ رابط المشاركة.",
+  "saved.toast.copyFailed": "تعذّر نسخ رابط المشاركة.",
   "saved.edit.title": "تعديل القائمة المحفوظة",
   "saved.edit.form.title": "عنوان القائمة",
   "saved.edit.form.title.placeholder": "مرشحات برنامج الحفل",

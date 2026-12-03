@@ -583,6 +583,7 @@
   "saved.button.share": "Bagikan",
   "saved.button.edit": "Edit",
   "saved.toast.copied": "Tautan berbagi disalin.",
+  "saved.toast.copyFailed": "Tautan berbagi tidak dapat disalin.",
   "saved.edit.title": "Edit Daftar Tersimpan",
   "saved.edit.form.title": "Judul Daftar",
   "saved.edit.form.title.placeholder": "Kandidat repertoar konser",
