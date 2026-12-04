@@ -1809,6 +1809,7 @@
   "tickets.statement.feeNote": "La commissione sui biglietti rimborsati non viene restituita.",
   "tickets.statement.net": "Importo netto",
   "tickets.statement.deducted": "Compensazione con il saldo Stripe negativo",
+  "tickets.statement.carriedOver": "Riportato su un accredito successivo come saldo Stripe negativo",
   "tickets.statement.issuer": "Emesso da",
   "tickets.statement.service": "Gestore di {service}",
   "tickets.cancel.afterEvent": "La data del concerto è passata, ma puoi ancora annullarlo perché l'accredito non è ancora avvenuto. Annullandolo, tutti i biglietti pagati vengono rimborsati.",

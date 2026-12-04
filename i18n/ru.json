@@ -1809,6 +1809,7 @@
   "tickets.statement.feeNote": "Комиссия за возвращённые билеты не возвращается.",
   "tickets.statement.net": "Чистая сумма",
   "tickets.statement.deducted": "Зачёт отрицательного баланса Stripe",
+  "tickets.statement.carriedOver": "Переносится на следующую выплату как отрицательный баланс Stripe",
   "tickets.statement.issuer": "Выдано",
   "tickets.statement.service": "Оператор {service}",
   "tickets.cancel.afterEvent": "Дата выступления прошла, но выплата ещё не произведена, поэтому отменить его пока можно. При отмене деньги за все оплаченные билеты будут возвращены.",

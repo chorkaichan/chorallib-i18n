@@ -1809,6 +1809,7 @@
   "tickets.statement.feeNote": "Biaya untuk tiket yang dananya dikembalikan tidak dikembalikan.",
   "tickets.statement.net": "Jumlah bersih",
   "tickets.statement.deducted": "Dikompensasikan dengan saldo Stripe yang negatif",
+  "tickets.statement.carriedOver": "Dibawa ke transfer berikutnya sebagai saldo Stripe negatif",
   "tickets.statement.issuer": "Diterbitkan oleh",
   "tickets.statement.service": "Pengelola {service}",
   "tickets.cancel.afterEvent": "Tanggal konser sudah lewat, tetapi Anda masih dapat membatalkannya karena hasil penjualan belum ditransfer. Jika dibatalkan, semua tiket yang sudah dibayar akan dikembalikan dananya.",

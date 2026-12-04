@@ -1809,6 +1809,7 @@
   "tickets.statement.feeNote": "The fee for refunded tickets is not returned.",
   "tickets.statement.net": "Net amount",
   "tickets.statement.deducted": "Offset against a negative Stripe balance",
+  "tickets.statement.carriedOver": "Carried to a later payout as a negative Stripe balance",
   "tickets.statement.issuer": "Issued by",
   "tickets.statement.service": "Operator of {service}",
   "tickets.cancel.afterEvent": "The performance date has passed, but you can still cancel because the payout hasn't been made. Canceling refunds all paid tickets.",

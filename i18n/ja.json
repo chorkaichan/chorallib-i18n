@@ -1809,6 +1809,7 @@
   "tickets.statement.feeNote": "払い戻したチケットの手数料は戻りません。",
   "tickets.statement.net": "差引の精算額",
   "tickets.statement.deducted": "Stripe の残高のマイナスとの相殺",
+  "tickets.statement.carriedOver": "Stripe の残高のマイナスとして、次の入金から差し引く額",
   "tickets.statement.issuer": "発行",
   "tickets.statement.service": "{service} 運営",
   "tickets.cancel.afterEvent": "公演日は過ぎていますが、売上金の入金の前なので中止できます。中止すると、支払済みのチケットをすべて払い戻します。",

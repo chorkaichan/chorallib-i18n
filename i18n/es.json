@@ -1809,6 +1809,7 @@
   "tickets.statement.feeNote": "La comisión de las entradas reembolsadas no se devuelve.",
   "tickets.statement.net": "Importe neto",
   "tickets.statement.deducted": "Compensación con el saldo negativo de Stripe",
+  "tickets.statement.carriedOver": "Trasladado a un pago posterior como saldo negativo de Stripe",
   "tickets.statement.issuer": "Emitido por",
   "tickets.statement.service": "Operador de {service}",
   "tickets.cancel.afterEvent": "La fecha del concierto ya ha pasado, pero aún puedes cancelarlo porque todavía no se ha realizado el cobro. Al cancelarlo se reembolsan todas las entradas pagadas.",

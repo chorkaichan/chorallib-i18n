@@ -1809,6 +1809,7 @@
   "tickets.statement.feeNote": "Комісія за повернені квитки не повертається.",
   "tickets.statement.net": "Чиста сума",
   "tickets.statement.deducted": "Взаємозалік із від'ємним балансом Stripe",
+  "tickets.statement.carriedOver": "Переноситься на наступну виплату як від’ємний баланс Stripe",
   "tickets.statement.issuer": "Видано",
   "tickets.statement.service": "Оператор {service}",
   "tickets.cancel.afterEvent": "Дата виступу минула, але виплату ще не здійснено, тому скасувати його поки можна. У разі скасування кошти за всі оплачені квитки буде повернено.",
