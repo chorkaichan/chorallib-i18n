@@ -1936,5 +1936,7 @@
   "tickets.coupons.error.field.discountValue": "百分比請輸入 1–100 的整數，金額請輸入 {max} 以下",
   "tickets.coupons.error.field.ticketTypeIds": "請至少選擇一個票種",
   "tickets.coupons.error.field.maxUses": "請輸入 1–100,000 的整數",
-  "tickets.coupons.error.field.endsAt": "請檢查可用期間的日期"
+  "tickets.coupons.error.field.endsAt": "請檢查可用期間的日期",
+  "embed.unavailable": "此小工具無法顯示。",
+  "embed.viewOnChoralLib": "在 ChoralLib 上檢視"
 }

@@ -1936,5 +1936,7 @@
   "tickets.coupons.error.field.discountValue": "Enter a whole percentage from 1 to 100, or an amount up to {max}",
   "tickets.coupons.error.field.ticketTypeIds": "Select at least one ticket type",
   "tickets.coupons.error.field.maxUses": "Enter a whole number from 1 to 100,000",
-  "tickets.coupons.error.field.endsAt": "Please check the dates"
+  "tickets.coupons.error.field.endsAt": "Please check the dates",
+  "embed.unavailable": "This widget is not available.",
+  "embed.viewOnChoralLib": "View on ChoralLib"
 }

@@ -1936,5 +1936,7 @@
   "tickets.coupons.error.field.discountValue": "Укажите целый процент от 1 до 100 или сумму до {max}",
   "tickets.coupons.error.field.ticketTypeIds": "Выберите хотя бы один тип билета",
   "tickets.coupons.error.field.maxUses": "Введите целое число от 1 до 100 000",
-  "tickets.coupons.error.field.endsAt": "Проверьте даты"
+  "tickets.coupons.error.field.endsAt": "Проверьте даты",
+  "embed.unavailable": "Этот виджет недоступен.",
+  "embed.viewOnChoralLib": "Смотреть на ChoralLib"
 }

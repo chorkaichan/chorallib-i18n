@@ -1936,5 +1936,7 @@
   "tickets.coupons.error.field.discountValue": "Introduce un porcentaje entero de 1 a 100 o un importe de hasta {max}",
   "tickets.coupons.error.field.ticketTypeIds": "Selecciona al menos un tipo de entrada",
   "tickets.coupons.error.field.maxUses": "Introduce un número entero de 1 a 100.000",
-  "tickets.coupons.error.field.endsAt": "Revisa las fechas"
+  "tickets.coupons.error.field.endsAt": "Revisa las fechas",
+  "embed.unavailable": "Este widget no está disponible.",
+  "embed.viewOnChoralLib": "Ver en ChoralLib"
 }

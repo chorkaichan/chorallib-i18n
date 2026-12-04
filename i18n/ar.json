@@ -1936,5 +1936,7 @@
   "tickets.coupons.error.field.discountValue": "أدخل نسبة صحيحة من 1 إلى 100 أو مبلغًا حتى {max}",
   "tickets.coupons.error.field.ticketTypeIds": "اختر نوع تذكرة واحدًا على الأقل",
   "tickets.coupons.error.field.maxUses": "أدخل عددًا صحيحًا من 1 إلى 100,000",
-  "tickets.coupons.error.field.endsAt": "يُرجى التحقق من التواريخ"
+  "tickets.coupons.error.field.endsAt": "يُرجى التحقق من التواريخ",
+  "embed.unavailable": "هذه الأداة غير متاحة.",
+  "embed.viewOnChoralLib": "العرض على ChoralLib"
 }

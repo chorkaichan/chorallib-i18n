@@ -1936,5 +1936,7 @@
   "tickets.coupons.error.field.discountValue": "Masukkan persentase bulat 1–100 atau jumlah hingga {max}",
   "tickets.coupons.error.field.ticketTypeIds": "Pilih setidaknya satu jenis tiket",
   "tickets.coupons.error.field.maxUses": "Masukkan bilangan bulat 1–100.000",
-  "tickets.coupons.error.field.endsAt": "Periksa kembali tanggalnya"
+  "tickets.coupons.error.field.endsAt": "Periksa kembali tanggalnya",
+  "embed.unavailable": "Widget ini tidak tersedia.",
+  "embed.viewOnChoralLib": "Lihat di ChoralLib"
 }

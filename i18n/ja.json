@@ -1936,5 +1936,7 @@
   "tickets.coupons.error.field.discountValue": "割合は 1〜100 の整数、金額は {max} 以下で入力してください",
   "tickets.coupons.error.field.ticketTypeIds": "使える券種を 1 つ以上選んでください",
   "tickets.coupons.error.field.maxUses": "上限は 1〜100,000 の整数で入力してください",
-  "tickets.coupons.error.field.endsAt": "使える期間の日時を確認してください"
+  "tickets.coupons.error.field.endsAt": "使える期間の日時を確認してください",
+  "embed.unavailable": "このウィジェットは表示できません",
+  "embed.viewOnChoralLib": "ChoralLib で見る"
 }
