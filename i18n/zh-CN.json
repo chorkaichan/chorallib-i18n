@@ -861,6 +861,8 @@
   "page.external.edit.billing.switchPlan.warning": "此操作立即生效。",
   "page.external.edit.billing.switchPlan.action": "更改方案",
   "page.external.edit.billing.linked.title": "同一人物的页面",
+  "page.external.edit.billing.linked.billingPage": "订阅所在的页面",
+  "page.external.edit.billing.linked.thisPage": "（本页面）",
   "page.external.edit.billing.linked.description": "同一人物的作曲家、作词人、艺术家页面，可以通过本页面的一个付费方案使用付费功能。经运营团队确认为同一人物后生效。",
   "page.external.edit.billing.linked.request": "申请合并",
   "page.external.edit.billing.linked.request.confirm.title": "要将「{name}」合并到本页面的付费方案吗？",

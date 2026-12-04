@@ -861,6 +861,8 @@
   "page.external.edit.billing.switchPlan.warning": "This action takes effect immediately.",
   "page.external.edit.billing.switchPlan.action": "Change plan",
   "page.external.edit.billing.linked.title": "Pages of the same person",
+  "page.external.edit.billing.linked.billingPage": "Subscribed page",
+  "page.external.edit.billing.linked.thisPage": "(this page)",
   "page.external.edit.billing.linked.description": "Composer, lyricist, and artist pages of the same person can use paid features with this page's single paid plan. They become active after our team confirms they belong to the same person.",
   "page.external.edit.billing.linked.request": "Request to combine",
   "page.external.edit.billing.linked.request.confirm.title": "Combine \"{name}\" with this page's paid plan?",

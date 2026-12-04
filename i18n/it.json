@@ -861,6 +861,8 @@
   "page.external.edit.billing.switchPlan.warning": "Questa azione ha effetto immediato.",
   "page.external.edit.billing.switchPlan.action": "Cambia piano",
   "page.external.edit.billing.linked.title": "Pagine della stessa persona",
+  "page.external.edit.billing.linked.billingPage": "Pagina con l’abbonamento",
+  "page.external.edit.billing.linked.thisPage": "(questa pagina)",
   "page.external.edit.billing.linked.description": "Le pagine di compositore, paroliere e artista della stessa persona possono usare le funzioni a pagamento con l’unico piano di questa pagina. Si attivano dopo che il nostro team ha confermato che appartengono alla stessa persona.",
   "page.external.edit.billing.linked.request": "Richiedi l’unione",
   "page.external.edit.billing.linked.request.confirm.title": "Unire «{name}» al piano a pagamento di questa pagina?",

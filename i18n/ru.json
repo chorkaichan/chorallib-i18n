@@ -861,6 +861,8 @@
   "page.external.edit.billing.switchPlan.warning": "Это действие вступит в силу немедленно.",
   "page.external.edit.billing.switchPlan.action": "Сменить план",
   "page.external.edit.billing.linked.title": "Страницы того же человека",
+  "page.external.edit.billing.linked.billingPage": "Страница с подпиской",
+  "page.external.edit.billing.linked.thisPage": "(эта страница)",
   "page.external.edit.billing.linked.description": "Страницы композитора, автора текста и исполнителя, принадлежащие одному человеку, могут пользоваться платными функциями по одному платному плану этой страницы. Они начинают действовать после того, как наша команда подтвердит, что это один и тот же человек.",
   "page.external.edit.billing.linked.request": "Подать заявку на объединение",
   "page.external.edit.billing.linked.request.confirm.title": "Включить «{name}» в платный план этой страницы?",
