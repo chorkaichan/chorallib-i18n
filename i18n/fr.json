@@ -1095,6 +1095,8 @@
   "subscription.section.official.feature5": "Ajouter une chronologie",
   "subscription.section.official.feature6": "Publication de blog",
   "subscription.section.official.feature7": "Créer des événements",
+  "subscription.section.official.featureTickets": "Vente de billets pour les événements",
+  "subscription.section.official.featureTickets.note": "Avec billets électroniques et contrôle à l’entrée. Des frais sont prélevés sur chaque vente",
   "subscription.section.official.feature8": "Formulaire de contact",
   "subscription.section.official.feature9": "Fonction de suivi",
   "subscription.section.official.feature9.note": "Les utilisateurs connectés peuvent suivre votre page et recevoir des notifications automatiques par e-mail lorsque vous publiez des blogs ou des événements",

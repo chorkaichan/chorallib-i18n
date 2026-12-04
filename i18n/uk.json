@@ -1095,6 +1095,8 @@
   "subscription.section.official.feature5": "Додавання хронології",
   "subscription.section.official.feature6": "Публікація блогу",
   "subscription.section.official.feature7": "Створення подій",
+  "subscription.section.official.featureTickets": "Продаж квитків на події",
+  "subscription.section.official.featureTickets.note": "З електронними квитками та перевіркою на вході. З кожного продажу стягується комісія",
   "subscription.section.official.feature8": "Контактна форма",
   "subscription.section.official.feature9": "Функція підписки",
   "subscription.section.official.feature9.note": "Зареєстровані користувачі можуть підписатися на вашу сторінку та отримувати автоматичні сповіщення електронною поштою при публікації блогів або подій",

@@ -1095,6 +1095,8 @@
   "subscription.section.official.feature5": "添加年表",
   "subscription.section.official.feature6": "发布博客",
   "subscription.section.official.feature7": "创建活动",
+  "subscription.section.official.featureTickets": "活动门票销售",
+  "subscription.section.official.featureTickets.note": "提供电子票和现场检票。每笔销售将收取手续费",
   "subscription.section.official.feature8": "联系表单",
   "subscription.section.official.feature9": "关注功能",
   "subscription.section.official.feature9.note": "已登录用户可以关注您的页面，并在您发布博客或活动时自动收到电子邮件通知",

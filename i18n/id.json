@@ -1095,6 +1095,8 @@
   "subscription.section.official.feature5": "Tambah lini masa",
   "subscription.section.official.feature6": "Posting blog",
   "subscription.section.official.feature7": "Buat acara",
+  "subscription.section.official.featureTickets": "Penjualan tiket acara",
+  "subscription.section.official.featureTickets.note": "Dengan e-tiket dan pemeriksaan masuk di lokasi. Biaya dikenakan untuk setiap penjualan",
   "subscription.section.official.feature8": "Formulir kontak",
   "subscription.section.official.feature9": "Fitur ikuti",
   "subscription.section.official.feature9.note": "Pengguna yang masuk dapat mengikuti halaman Anda dan menerima notifikasi email otomatis saat Anda menerbitkan blog atau acara",
