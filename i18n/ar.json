@@ -876,7 +876,7 @@
   "page.external.edit.billing.linked.remove.confirm.title": "هل تريد إزالة هذه الصفحة من الخطة؟",
   "page.external.edit.billing.linked.remove.confirm.description": "بعد الإزالة، لن تتوفر الميزات المدفوعة في تلك الصفحة.",
   "page.external.edit.billing.linked.error": "تعذّر إتمام العملية. أعد تحميل الصفحة وحاول مرة أخرى.",
-  "page.external.edit.billing.linked.cancelNotice": "ستتوقف الميزات المدفوعة أيضًا في الوقت نفسه في الصفحات المضمومة الأخرى.",
+  "page.external.edit.billing.linked.cancelNotice": "عند انتهاء الخطة المدفوعة، ستتوقف الميزات المدفوعة أيضًا في الصفحات المضمومة الأخرى، وسيُلغى ضم الصفحات.",
   "page.external.edit.billing.coveredBy": "هذه الصفحة مضمّنة في الخطة المدفوعة لـ {name} ({type}). تتم إدارة الدفع من صفحة {name}.",
   "page.external.edit.billing.coveredByReviewing": "يراجع فريقنا طلبك لضم هذه الصفحة إلى الخطة المدفوعة لـ {name} ({type}). ستتوفر الميزات المدفوعة بعد الموافقة.",
   "page.external.edit.billing.coveredBy.open": "فتح صفحة الدفع",

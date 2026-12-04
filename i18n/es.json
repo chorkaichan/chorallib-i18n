@@ -876,7 +876,7 @@
   "page.external.edit.billing.linked.remove.confirm.title": "¿Quitar esta página del plan?",
   "page.external.edit.billing.linked.remove.confirm.description": "Después de quitarla, las funciones de pago dejarán de estar disponibles en esa página.",
   "page.external.edit.billing.linked.error": "No se pudo completar. Vuelve a cargar la página e inténtalo de nuevo.",
-  "page.external.edit.billing.linked.cancelNotice": "Las funciones de pago también se detendrán al mismo tiempo en las demás páginas unidas.",
+  "page.external.edit.billing.linked.cancelNotice": "Cuando termine el plan de pago, las funciones de pago también se detendrán en las demás páginas unidas y las páginas dejarán de estar unidas.",
   "page.external.edit.billing.coveredBy": "Esta página está incluida en el plan de pago de {name} ({type}). La facturación se gestiona en la página de {name}.",
   "page.external.edit.billing.coveredByReviewing": "Nuestro equipo está revisando tu solicitud para incluir esta página en el plan de pago de {name} ({type}). Las funciones de pago estarán disponibles cuando se apruebe.",
   "page.external.edit.billing.coveredBy.open": "Abrir la página de facturación",

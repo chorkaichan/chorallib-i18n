@@ -876,7 +876,7 @@
   "page.external.edit.billing.linked.remove.confirm.title": "Keluarkan halaman ini daripada pelan?",
   "page.external.edit.billing.linked.remove.confirm.description": "Selepas dikeluarkan, ciri berbayar tidak lagi tersedia pada halaman itu.",
   "page.external.edit.billing.linked.error": "Gagal diproses. Muat semula halaman dan cuba lagi.",
-  "page.external.edit.billing.linked.cancelNotice": "Ciri berbayar juga akan berhenti pada masa yang sama di halaman lain yang digabungkan.",
+  "page.external.edit.billing.linked.cancelNotice": "Apabila pelan berbayar tamat, ciri berbayar juga akan berhenti di halaman lain yang digabungkan, dan penggabungan halaman akan dibatalkan.",
   "page.external.edit.billing.coveredBy": "Halaman ini termasuk dalam pelan berbayar {name} ({type}). Pembayaran diurus di halaman {name}.",
   "page.external.edit.billing.coveredByReviewing": "Pasukan kami sedang menyemak permohonan anda untuk memasukkan halaman ini ke dalam pelan berbayar {name} ({type}). Ciri berbayar akan tersedia selepas diluluskan.",
   "page.external.edit.billing.coveredBy.open": "Buka halaman pembayaran",

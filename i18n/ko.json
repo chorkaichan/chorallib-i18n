@@ -876,7 +876,7 @@
   "page.external.edit.billing.linked.remove.confirm.title": "합치기를 해제할까요?",
   "page.external.edit.billing.linked.remove.confirm.description": "해제하면 해당 페이지에서는 유료 기능을 사용할 수 없게 됩니다.",
   "page.external.edit.billing.linked.error": "처리하지 못했습니다. 페이지를 새로고침한 뒤 다시 시도해 주세요.",
-  "page.external.edit.billing.linked.cancelNotice": "합친 다른 페이지에서도 동시에 유료 기능을 사용할 수 없게 됩니다.",
+  "page.external.edit.billing.linked.cancelNotice": "유료 플랜이 끝나면 합친 다른 페이지에서도 유료 기능을 사용할 수 없게 되고, 페이지 합치기도 해제됩니다.",
   "page.external.edit.billing.coveredBy": "이 페이지는 {name}({type})의 유료 플랜에 포함되어 있습니다. 결제는 {name} 페이지에서 관리합니다.",
   "page.external.edit.billing.coveredByReviewing": "이 페이지를 {name}({type})의 유료 플랜에 합치는 신청을 운영팀이 확인하고 있습니다. 확인이 끝나면 유료 기능을 사용할 수 있습니다.",
   "page.external.edit.billing.coveredBy.open": "결제 페이지 열기",

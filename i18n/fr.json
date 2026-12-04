@@ -876,7 +876,7 @@
   "page.external.edit.billing.linked.remove.confirm.title": "Retirer cette page de l’abonnement ?",
   "page.external.edit.billing.linked.remove.confirm.description": "Une fois retirée, cette page n’aura plus accès aux fonctionnalités payantes.",
   "page.external.edit.billing.linked.error": "L’opération a échoué. Rechargez la page et réessayez.",
-  "page.external.edit.billing.linked.cancelNotice": "Les fonctionnalités payantes s’arrêteront aussi en même temps sur les autres pages regroupées.",
+  "page.external.edit.billing.linked.cancelNotice": "À la fin de l’offre payante, les fonctionnalités payantes s’arrêteront aussi sur les autres pages regroupées, et les pages ne seront plus regroupées.",
   "page.external.edit.billing.coveredBy": "Cette page est incluse dans l’abonnement payant de {name} ({type}). La facturation se gère sur la page de {name}.",
   "page.external.edit.billing.coveredByReviewing": "Notre équipe examine votre demande d’inclure cette page dans l’abonnement payant de {name} ({type}). Les fonctionnalités payantes seront disponibles après approbation.",
   "page.external.edit.billing.coveredBy.open": "Ouvrir la page de facturation",

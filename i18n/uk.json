@@ -876,7 +876,7 @@
   "page.external.edit.billing.linked.remove.confirm.title": "Вилучити цю сторінку з плану?",
   "page.external.edit.billing.linked.remove.confirm.description": "Після вилучення платні функції на цій сторінці стануть недоступні.",
   "page.external.edit.billing.linked.error": "Не вдалося виконати дію. Перезавантажте сторінку та спробуйте знову.",
-  "page.external.edit.billing.linked.cancelNotice": "Платні функції одночасно перестануть працювати й на інших доданих сторінках.",
+  "page.external.edit.billing.linked.cancelNotice": "Коли платний тариф закінчиться, платні функції перестануть працювати й на інших доданих сторінках, а об’єднання сторінок буде скасовано.",
   "page.external.edit.billing.coveredBy": "Ця сторінка входить до платного плану: {name} ({type}). Оплата керується на сторінці «{name}».",
   "page.external.edit.billing.coveredByReviewing": "Наша команда розглядає заявку на включення цієї сторінки до платного плану ({name}, {type}). Платні функції стануть доступні після схвалення.",
   "page.external.edit.billing.coveredBy.open": "Відкрити сторінку оплати",

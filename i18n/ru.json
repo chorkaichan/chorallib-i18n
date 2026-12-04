@@ -876,7 +876,7 @@
   "page.external.edit.billing.linked.remove.confirm.title": "Исключить эту страницу из плана?",
   "page.external.edit.billing.linked.remove.confirm.description": "После исключения платные функции на этой странице станут недоступны.",
   "page.external.edit.billing.linked.error": "Не удалось выполнить действие. Перезагрузите страницу и попробуйте снова.",
-  "page.external.edit.billing.linked.cancelNotice": "Платные функции одновременно перестанут работать и на других добавленных страницах.",
+  "page.external.edit.billing.linked.cancelNotice": "Когда платный тариф закончится, платные функции перестанут работать и на других добавленных страницах, а объединение страниц будет отменено.",
   "page.external.edit.billing.coveredBy": "Эта страница входит в платный план: {name} ({type}). Оплата управляется на странице «{name}».",
   "page.external.edit.billing.coveredByReviewing": "Наша команда рассматривает заявку на включение этой страницы в платный план ({name}, {type}). Платные функции станут доступны после одобрения.",
   "page.external.edit.billing.coveredBy.open": "Открыть страницу оплаты",
