@@ -1811,7 +1811,6 @@
   "tickets.statement.deducted": "Compensation d'un solde Stripe négatif",
   "tickets.statement.carriedOver": "Reporté sur un versement ultérieur en tant que solde Stripe négatif",
   "tickets.statement.issuer": "Émis par",
-  "tickets.statement.service": "Exploitant de {service}",
   "tickets.cancel.afterEvent": "La date du concert est passée, mais vous pouvez encore l'annuler car le versement n'a pas encore eu lieu. L'annulation rembourse tous les billets payés.",
   "tickets.types.descriptionLabel": "Description (facultatif)",
   "tickets.types.discardConfirm": "Fermer sans enregistrer votre saisie ?",
