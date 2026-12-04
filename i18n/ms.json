@@ -879,7 +879,7 @@
   "page.external.edit.billing.linked.status.rejected": "Tidak diluluskan",
   "page.external.edit.billing.linked.remove": "Keluarkan daripada pelan",
   "page.external.edit.billing.linked.remove.confirm.title": "Keluarkan halaman ini daripada pelan?",
-  "page.external.edit.billing.linked.remove.confirm.description": "Selepas dikeluarkan, ciri berbayar tidak lagi tersedia pada halaman itu.",
+  "page.external.edit.billing.linked.remove.confirm.description": "Selepas dikeluarkan, ciri berbayar tidak lagi tersedia pada halaman itu. Untuk menggabungkannya semula, anda perlu menghantar permintaan baharu dan menunggu kelulusan pasukan kami.",
   "page.external.edit.billing.linked.error": "Gagal diproses. Muat semula halaman dan cuba lagi.",
   "page.external.edit.billing.linked.cancelNotice": "Apabila pelan berbayar tamat, ciri berbayar juga akan berhenti di halaman lain yang digabungkan, dan penggabungan halaman akan dibatalkan.",
   "page.external.edit.billing.coveredBy": "Halaman ini termasuk dalam pelan berbayar {name} ({type}). Anda boleh mengurus pembayaran atau membatalkan pelan dari tab Pentadbir mana-mana halaman yang digabungkan.",

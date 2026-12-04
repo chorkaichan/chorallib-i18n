@@ -879,7 +879,7 @@
   "page.external.edit.billing.linked.status.rejected": "Not approved",
   "page.external.edit.billing.linked.remove": "Remove from plan",
   "page.external.edit.billing.linked.remove.confirm.title": "Remove this page from the plan?",
-  "page.external.edit.billing.linked.remove.confirm.description": "After removing it, paid features will no longer be available on that page.",
+  "page.external.edit.billing.linked.remove.confirm.description": "After removing it, paid features will no longer be available on that page. To combine it again, you need to send a new request and wait for our team to approve it.",
   "page.external.edit.billing.linked.error": "Something went wrong. Please reload the page and try again.",
   "page.external.edit.billing.linked.cancelNotice": "When the paid plan ends, paid features will also stop on the other combined pages, and the pages will no longer be combined.",
   "page.external.edit.billing.coveredBy": "This page is included in the paid plan of {name} ({type}). You can manage billing or cancel the plan from the Admin tab of any combined page.",

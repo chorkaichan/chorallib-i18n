@@ -879,7 +879,7 @@
   "page.external.edit.billing.linked.status.rejected": "Ei kinnitatud",
   "page.external.edit.billing.linked.remove": "Eemalda paketist",
   "page.external.edit.billing.linked.remove.confirm.title": "Kas eemaldada see leht paketist?",
-  "page.external.edit.billing.linked.remove.confirm.description": "Pärast eemaldamist ei saa sellel lehel enam tasulisi funktsioone kasutada.",
+  "page.external.edit.billing.linked.remove.confirm.description": "Pärast eemaldamist ei saa sellel lehel enam tasulisi funktsioone kasutada. Uuesti ühendamiseks tuleb esitada uus taotlus ja oodata meie meeskonna kinnitust.",
   "page.external.edit.billing.linked.error": "Toiming ebaõnnestus. Laadi leht uuesti ja proovi veel kord.",
   "page.external.edit.billing.linked.cancelNotice": "Kui tasuline pakett lõpeb, lõpevad tasulised funktsioonid ka teistel ühendatud lehtedel ja lehtede ühendamine tühistatakse.",
   "page.external.edit.billing.coveredBy": "See leht kuulub lehe {name} ({type}) tasulisse paketti. Makseid saad hallata ja paketi tühistada iga ühendatud lehe vahekaardil „Administraator“.",

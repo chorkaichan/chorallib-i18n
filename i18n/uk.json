@@ -879,7 +879,7 @@
   "page.external.edit.billing.linked.status.rejected": "Не схвалено",
   "page.external.edit.billing.linked.remove": "Вилучити з плану",
   "page.external.edit.billing.linked.remove.confirm.title": "Вилучити цю сторінку з плану?",
-  "page.external.edit.billing.linked.remove.confirm.description": "Після вилучення платні функції на цій сторінці стануть недоступні.",
+  "page.external.edit.billing.linked.remove.confirm.description": "Після вилучення платні функції на цій сторінці стануть недоступні. Щоб знову об’єднати її, потрібно надіслати нову заявку й дочекатися схвалення нашої команди.",
   "page.external.edit.billing.linked.error": "Не вдалося виконати дію. Перезавантажте сторінку та спробуйте знову.",
   "page.external.edit.billing.linked.cancelNotice": "Коли платний тариф закінчиться, платні функції перестануть працювати й на інших доданих сторінках, а об’єднання сторінок буде скасовано.",
   "page.external.edit.billing.coveredBy": "Ця сторінка входить до платного плану «{name}» ({type}). Керувати оплатою й скасувати план можна на вкладці «Адміністрування» будь-якої об'єднаної сторінки.",

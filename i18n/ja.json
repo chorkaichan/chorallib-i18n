@@ -879,7 +879,7 @@
   "page.external.edit.billing.linked.status.rejected": "承認されませんでした",
   "page.external.edit.billing.linked.remove": "まとめを解除",
   "page.external.edit.billing.linked.remove.confirm.title": "まとめを解除しますか？",
-  "page.external.edit.billing.linked.remove.confirm.description": "解除すると、まとめていたページでは有料機能が使えなくなります。",
+  "page.external.edit.billing.linked.remove.confirm.description": "解除すると、まとめていたページでは有料機能が使えなくなります。もう一度まとめるには、申請し直して運営の承認を受ける必要があります。",
   "page.external.edit.billing.linked.error": "操作できませんでした。ページを読み込み直してから、もう一度お試しください。",
   "page.external.edit.billing.linked.cancelNotice": "有料プランが終わると、まとめたほかのページでも有料機能が使えなくなり、ページのまとめも解除されます。",
   "page.external.edit.billing.coveredBy": "このページは「{name}」（{type}）の有料プランに含まれています。お支払いの管理と解約は、まとめたどのページの「管理」タブからでもできます。",

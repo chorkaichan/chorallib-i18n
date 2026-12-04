@@ -879,7 +879,7 @@
   "page.external.edit.billing.linked.status.rejected": "Non approuvée",
   "page.external.edit.billing.linked.remove": "Retirer de l’abonnement",
   "page.external.edit.billing.linked.remove.confirm.title": "Retirer cette page de l’abonnement ?",
-  "page.external.edit.billing.linked.remove.confirm.description": "Une fois retirée, cette page n’aura plus accès aux fonctionnalités payantes.",
+  "page.external.edit.billing.linked.remove.confirm.description": "Une fois retirée, cette page n’aura plus accès aux fonctionnalités payantes. Pour la regrouper à nouveau, vous devrez envoyer une nouvelle demande et attendre l’approbation de notre équipe.",
   "page.external.edit.billing.linked.error": "L’opération a échoué. Rechargez la page et réessayez.",
   "page.external.edit.billing.linked.cancelNotice": "À la fin de l’offre payante, les fonctionnalités payantes s’arrêteront aussi sur les autres pages regroupées, et les pages ne seront plus regroupées.",
   "page.external.edit.billing.coveredBy": "Cette page est incluse dans le forfait payant de {name} ({type}). Vous pouvez gérer la facturation ou résilier le forfait depuis l'onglet « Administration » de n'importe quelle page regroupée.",
