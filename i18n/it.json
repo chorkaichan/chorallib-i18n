@@ -1985,5 +1985,7 @@
   "tickets.coupons.error.field.discountValue": "Inserisci una percentuale intera da 1 a 100 o un importo fino a {max}",
   "tickets.coupons.error.field.ticketTypeIds": "Seleziona almeno un tipo di biglietto",
   "tickets.coupons.error.field.maxUses": "Inserisci un numero intero da 1 a 100.000",
-  "tickets.coupons.error.field.endsAt": "Controlla le date"
+  "tickets.coupons.error.field.endsAt": "Controlla le date",
+  "embed.unavailable": "Questo widget non è disponibile.",
+  "embed.viewOnChoralLib": "Vedi su ChoralLib"
 }

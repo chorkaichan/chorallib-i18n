@@ -1985,5 +1985,7 @@
   "tickets.coupons.error.field.discountValue": "百分比请输入 1–100 的整数，金额请输入 {max} 以下",
   "tickets.coupons.error.field.ticketTypeIds": "请至少选择一个票种",
   "tickets.coupons.error.field.maxUses": "请输入 1–100,000 的整数",
-  "tickets.coupons.error.field.endsAt": "请检查可用期间的日期"
+  "tickets.coupons.error.field.endsAt": "请检查可用期间的日期",
+  "embed.unavailable": "此小部件无法显示。",
+  "embed.viewOnChoralLib": "在 ChoralLib 上查看"
 }

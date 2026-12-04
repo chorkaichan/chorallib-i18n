@@ -1985,5 +1985,7 @@
   "tickets.coupons.error.field.discountValue": "Sisestage täisarvuline protsent vahemikus 1 kuni 100 või summa kuni {max}",
   "tickets.coupons.error.field.ticketTypeIds": "Valige vähemalt üks piletitüüp",
   "tickets.coupons.error.field.maxUses": "Sisestage täisarv vahemikus 1 kuni 100 000",
-  "tickets.coupons.error.field.endsAt": "Kontrollige kuupäevi"
+  "tickets.coupons.error.field.endsAt": "Kontrollige kuupäevi",
+  "embed.unavailable": "See vidin ei ole saadaval.",
+  "embed.viewOnChoralLib": "Vaata ChoralLibis"
 }

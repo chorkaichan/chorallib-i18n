@@ -1985,5 +1985,7 @@
   "tickets.coupons.error.field.discountValue": "비율은 1~100의 정수, 금액은 {max} 이하로 입력해 주세요",
   "tickets.coupons.error.field.ticketTypeIds": "적용 권종을 하나 이상 선택해 주세요",
   "tickets.coupons.error.field.maxUses": "1~100,000의 정수로 입력해 주세요",
-  "tickets.coupons.error.field.endsAt": "사용 기간의 일시를 확인해 주세요"
+  "tickets.coupons.error.field.endsAt": "사용 기간의 일시를 확인해 주세요",
+  "embed.unavailable": "이 위젯은 표시할 수 없습니다.",
+  "embed.viewOnChoralLib": "ChoralLib에서 보기"
 }

@@ -1985,5 +1985,7 @@
   "tickets.coupons.error.field.discountValue": "Вкажіть цілий відсоток від 1 до 100 або суму до {max}",
   "tickets.coupons.error.field.ticketTypeIds": "Виберіть щонайменше один тип квитка",
   "tickets.coupons.error.field.maxUses": "Введіть ціле число від 1 до 100 000",
-  "tickets.coupons.error.field.endsAt": "Перевірте дати"
+  "tickets.coupons.error.field.endsAt": "Перевірте дати",
+  "embed.unavailable": "Цей віджет недоступний.",
+  "embed.viewOnChoralLib": "Переглянути на ChoralLib"
 }

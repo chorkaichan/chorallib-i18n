@@ -1985,5 +1985,7 @@
   "tickets.coupons.error.field.discountValue": "Saisissez un pourcentage entier de 1 à 100 ou un montant jusqu’à {max}",
   "tickets.coupons.error.field.ticketTypeIds": "Sélectionnez au moins un type de billet",
   "tickets.coupons.error.field.maxUses": "Saisissez un nombre entier de 1 à 100 000",
-  "tickets.coupons.error.field.endsAt": "Vérifiez les dates"
+  "tickets.coupons.error.field.endsAt": "Vérifiez les dates",
+  "embed.unavailable": "Ce widget n’est pas disponible.",
+  "embed.viewOnChoralLib": "Voir sur ChoralLib"
 }

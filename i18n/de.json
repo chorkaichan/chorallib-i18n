@@ -1985,5 +1985,7 @@
   "tickets.coupons.error.field.discountValue": "Gib einen ganzzahligen Prozentsatz von 1 bis 100 oder einen Betrag bis {max} ein",
   "tickets.coupons.error.field.ticketTypeIds": "Wähle mindestens eine Ticketart",
   "tickets.coupons.error.field.maxUses": "Gib eine ganze Zahl von 1 bis 100.000 ein",
-  "tickets.coupons.error.field.endsAt": "Bitte überprüfe die Daten"
+  "tickets.coupons.error.field.endsAt": "Bitte überprüfe die Daten",
+  "embed.unavailable": "Dieses Widget ist nicht verfügbar.",
+  "embed.viewOnChoralLib": "Auf ChoralLib ansehen"
 }
