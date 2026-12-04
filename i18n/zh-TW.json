@@ -861,6 +861,8 @@
   "page.external.edit.billing.switchPlan.warning": "此操作立即生效。",
   "page.external.edit.billing.switchPlan.action": "變更方案",
   "page.external.edit.billing.linked.title": "同一人物的頁面",
+  "page.external.edit.billing.linked.billingPage": "訂閱所在的頁面",
+  "page.external.edit.billing.linked.thisPage": "（本頁面）",
   "page.external.edit.billing.linked.description": "同一人物的作曲家、作詞人、藝術家頁面，可以透過本頁面的一個付費方案使用付費功能。經營運團隊確認為同一人物後生效。",
   "page.external.edit.billing.linked.request": "申請合併",
   "page.external.edit.billing.linked.request.confirm.title": "要將「{name}」合併到本頁面的付費方案嗎？",

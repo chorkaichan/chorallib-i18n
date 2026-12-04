@@ -861,6 +861,8 @@
   "page.external.edit.billing.switchPlan.warning": "يسري هذا الإجراء فورًا.",
   "page.external.edit.billing.switchPlan.action": "تغيير الخطة",
   "page.external.edit.billing.linked.title": "صفحات الشخص نفسه",
+  "page.external.edit.billing.linked.billingPage": "الصفحة المشتركة",
+  "page.external.edit.billing.linked.thisPage": "(هذه الصفحة)",
   "page.external.edit.billing.linked.description": "يمكن لصفحات الملحن وكاتب الكلمات والفنان التابعة للشخص نفسه استخدام الميزات المدفوعة بخطة هذه الصفحة المدفوعة الواحدة. وتُفعَّل بعد أن يتحقق فريقنا من أنها للشخص نفسه.",
   "page.external.edit.billing.linked.request": "طلب الضم",
   "page.external.edit.billing.linked.request.confirm.title": "هل تريد ضم «{name}» إلى الخطة المدفوعة لهذه الصفحة؟",

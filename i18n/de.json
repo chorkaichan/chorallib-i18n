@@ -861,6 +861,8 @@
   "page.external.edit.billing.switchPlan.warning": "Diese Aktion tritt sofort in Kraft.",
   "page.external.edit.billing.switchPlan.action": "Plan ändern",
   "page.external.edit.billing.linked.title": "Seiten derselben Person",
+  "page.external.edit.billing.linked.billingPage": "Seite mit dem Abo",
+  "page.external.edit.billing.linked.thisPage": "(diese Seite)",
   "page.external.edit.billing.linked.description": "Komponisten-, Texter- und Künstlerseiten derselben Person können die kostenpflichtigen Funktionen mit dem einen Plan dieser Seite nutzen. Sie werden aktiv, sobald unser Team bestätigt hat, dass es sich um dieselbe Person handelt.",
   "page.external.edit.billing.linked.request": "Zusammenlegung beantragen",
   "page.external.edit.billing.linked.request.confirm.title": "„{name}“ in den kostenpflichtigen Plan dieser Seite aufnehmen?",

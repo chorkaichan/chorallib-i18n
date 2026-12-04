@@ -861,6 +861,8 @@
   "page.external.edit.billing.switchPlan.warning": "See muudatus jõustub kohe.",
   "page.external.edit.billing.switchPlan.action": "Muuda paketti",
   "page.external.edit.billing.linked.title": "Sama inimese lehed",
+  "page.external.edit.billing.linked.billingPage": "Tellimusega leht",
+  "page.external.edit.billing.linked.thisPage": "(see leht)",
   "page.external.edit.billing.linked.description": "Sama inimese helilooja-, sõnade autori ja esitaja lehed saavad tasulisi funktsioone kasutada selle lehe ühe tasulise paketiga. Need hakkavad kehtima pärast seda, kui meie meeskond on kinnitanud, et tegu on sama inimesega.",
   "page.external.edit.billing.linked.request": "Taotle ühendamist",
   "page.external.edit.billing.linked.request.confirm.title": "Kas lisada „{name}“ selle lehe tasulisse paketti?",

@@ -861,6 +861,8 @@
   "page.external.edit.billing.switchPlan.warning": "Tindakan ini berkuat kuasa serta-merta.",
   "page.external.edit.billing.switchPlan.action": "Tukar pelan",
   "page.external.edit.billing.linked.title": "Halaman orang yang sama",
+  "page.external.edit.billing.linked.billingPage": "Halaman yang melanggan",
+  "page.external.edit.billing.linked.thisPage": "(halaman ini)",
   "page.external.edit.billing.linked.description": "Halaman komposer, penulis lirik dan artis milik orang yang sama boleh menggunakan ciri berbayar dengan satu pelan berbayar halaman ini. Ciri ini aktif selepas pasukan kami mengesahkan bahawa halaman itu milik orang yang sama.",
   "page.external.edit.billing.linked.request": "Mohon penggabungan",
   "page.external.edit.billing.linked.request.confirm.title": "Gabungkan \"{name}\" ke dalam pelan berbayar halaman ini?",

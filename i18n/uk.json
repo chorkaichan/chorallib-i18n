@@ -861,6 +861,8 @@
   "page.external.edit.billing.switchPlan.warning": "Ця дія набуде чинності негайно.",
   "page.external.edit.billing.switchPlan.action": "Змінити план",
   "page.external.edit.billing.linked.title": "Сторінки тієї ж людини",
+  "page.external.edit.billing.linked.billingPage": "Сторінка з підпискою",
+  "page.external.edit.billing.linked.thisPage": "(ця сторінка)",
   "page.external.edit.billing.linked.description": "Сторінки композитора, автора тексту та виконавця, що належать одній людині, можуть користуватися платними функціями за одним платним планом цієї сторінки. Вони починають діяти після того, як наша команда підтвердить, що це та сама людина.",
   "page.external.edit.billing.linked.request": "Подати заявку на об’єднання",
   "page.external.edit.billing.linked.request.confirm.title": "Включити «{name}» до платного плану цієї сторінки?",

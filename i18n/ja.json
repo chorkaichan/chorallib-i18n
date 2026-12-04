@@ -861,6 +861,8 @@
   "page.external.edit.billing.switchPlan.warning": "この操作は即座に実行されます。",
   "page.external.edit.billing.switchPlan.action": "プランを変更する",
   "page.external.edit.billing.linked.title": "同じ人物のページ",
+  "page.external.edit.billing.linked.billingPage": "契約しているページ",
+  "page.external.edit.billing.linked.thisPage": "（このページ）",
   "page.external.edit.billing.linked.description": "同じ人物の作曲家・作詞者・アーティストのページは、このページの有料プラン 1 つで有料機能を使えます。運営が同じ人物だと確認したあとに有効になります。",
   "page.external.edit.billing.linked.request": "まとめる申請をする",
   "page.external.edit.billing.linked.request.confirm.title": "「{name}」をこのページの有料プランにまとめますか？",

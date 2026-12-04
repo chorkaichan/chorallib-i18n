@@ -861,6 +861,8 @@
   "page.external.edit.billing.switchPlan.warning": "Cette action prend effet immédiatement.",
   "page.external.edit.billing.switchPlan.action": "Changer de plan",
   "page.external.edit.billing.linked.title": "Pages de la même personne",
+  "page.external.edit.billing.linked.billingPage": "Page abonnée",
+  "page.external.edit.billing.linked.thisPage": "(cette page)",
   "page.external.edit.billing.linked.description": "Les pages de compositeur, de parolier et d’artiste d’une même personne peuvent utiliser les fonctionnalités payantes avec l’abonnement unique de cette page. Elles sont activées une fois que notre équipe a confirmé qu’il s’agit de la même personne.",
   "page.external.edit.billing.linked.request": "Demander le regroupement",
   "page.external.edit.billing.linked.request.confirm.title": "Regrouper « {name} » dans l’abonnement payant de cette page ?",
