@@ -1987,5 +1987,21 @@
   "tickets.coupons.error.field.maxUses": "请输入 1–100,000 的整数",
   "tickets.coupons.error.field.endsAt": "请检查可用期间的日期",
   "embed.unavailable": "此小部件无法显示。",
-  "embed.viewOnChoralLib": "在 ChoralLib 上查看"
+  "embed.viewOnChoralLib": "在 ChoralLib 上查看",
+  "page.external.edit.section.widget": "小部件",
+  "page.external.edit.widget.description": "可以将本页面的列表嵌入到您自己的网站。选择显示方式后，将下面的代码粘贴到网站的 HTML 中。",
+  "page.external.edit.widget.privateNote": "页面设为非公开期间，小部件会显示“此小部件无法显示。”",
+  "page.external.edit.widget.kind": "显示的列表",
+  "page.external.edit.widget.kind.videos": "演出视频",
+  "page.external.edit.widget.kind.albums": "音乐专辑",
+  "page.external.edit.widget.kind.works": "作品",
+  "page.external.edit.widget.language": "语言",
+  "page.external.edit.widget.languageAuto": "访问者的语言",
+  "page.external.edit.widget.limit": "条数（1–50）",
+  "page.external.edit.widget.theme": "主题",
+  "page.external.edit.widget.themeLight": "浅色",
+  "page.external.edit.widget.themeDark": "深色",
+  "page.external.edit.widget.code": "嵌入代码",
+  "page.external.edit.widget.copy": "复制代码",
+  "page.external.edit.widget.copied": "已复制嵌入代码。"
 }

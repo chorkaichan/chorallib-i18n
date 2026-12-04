@@ -1987,5 +1987,21 @@
   "tickets.coupons.error.field.maxUses": "Masukkan bilangan bulat 1–100.000",
   "tickets.coupons.error.field.endsAt": "Periksa kembali tanggalnya",
   "embed.unavailable": "Widget ini tidak tersedia.",
-  "embed.viewOnChoralLib": "Lihat di ChoralLib"
+  "embed.viewOnChoralLib": "Lihat di ChoralLib",
+  "page.external.edit.section.widget": "Widget",
+  "page.external.edit.widget.description": "Sematkan daftar di halaman ini ke situs web Anda sendiri. Pilih tampilannya, lalu tempelkan kode di bawah ke HTML situs Anda.",
+  "page.external.edit.widget.privateNote": "Selama halaman ini bersifat privat, widget akan menampilkan \"Widget ini tidak tersedia.\"",
+  "page.external.edit.widget.kind": "Daftar",
+  "page.external.edit.widget.kind.videos": "Video penampilan",
+  "page.external.edit.widget.kind.albums": "Album",
+  "page.external.edit.widget.kind.works": "Karya",
+  "page.external.edit.widget.language": "Bahasa",
+  "page.external.edit.widget.languageAuto": "Bahasa pengunjung",
+  "page.external.edit.widget.limit": "Jumlah item (1–50)",
+  "page.external.edit.widget.theme": "Tema",
+  "page.external.edit.widget.themeLight": "Terang",
+  "page.external.edit.widget.themeDark": "Gelap",
+  "page.external.edit.widget.code": "Kode sematan",
+  "page.external.edit.widget.copy": "Salin kode",
+  "page.external.edit.widget.copied": "Kode sematan disalin."
 }

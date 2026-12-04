@@ -1987,5 +1987,21 @@
   "tickets.coupons.error.field.maxUses": "Masukkan nombor bulat 1–100,000",
   "tickets.coupons.error.field.endsAt": "Sila semak tarikhnya",
   "embed.unavailable": "Widget ini tidak tersedia.",
-  "embed.viewOnChoralLib": "Lihat di ChoralLib"
+  "embed.viewOnChoralLib": "Lihat di ChoralLib",
+  "page.external.edit.section.widget": "Widget",
+  "page.external.edit.widget.description": "Benamkan senarai di halaman ini ke dalam laman web anda sendiri. Pilih paparannya, kemudian tampal kod di bawah ke dalam HTML laman anda.",
+  "page.external.edit.widget.privateNote": "Selagi halaman ini peribadi, widget akan memaparkan \"Widget ini tidak tersedia.\"",
+  "page.external.edit.widget.kind": "Senarai",
+  "page.external.edit.widget.kind.videos": "Video persembahan",
+  "page.external.edit.widget.kind.albums": "Album",
+  "page.external.edit.widget.kind.works": "Karya",
+  "page.external.edit.widget.language": "Bahasa",
+  "page.external.edit.widget.languageAuto": "Bahasa pelawat",
+  "page.external.edit.widget.limit": "Bilangan item (1–50)",
+  "page.external.edit.widget.theme": "Tema",
+  "page.external.edit.widget.themeLight": "Cerah",
+  "page.external.edit.widget.themeDark": "Gelap",
+  "page.external.edit.widget.code": "Kod benam",
+  "page.external.edit.widget.copy": "Salin kod",
+  "page.external.edit.widget.copied": "Kod benam telah disalin."
 }

@@ -1987,5 +1987,21 @@
   "tickets.coupons.error.field.maxUses": "上限は 1〜100,000 の整数で入力してください",
   "tickets.coupons.error.field.endsAt": "使える期間の日時を確認してください",
   "embed.unavailable": "このウィジェットは表示できません",
-  "embed.viewOnChoralLib": "ChoralLib で見る"
+  "embed.viewOnChoralLib": "ChoralLib で見る",
+  "page.external.edit.section.widget": "ウィジェット",
+  "page.external.edit.widget.description": "このページの一覧を、ご自身のサイトに埋め込めます。表示を選び、下のコードをサイトの HTML に貼り付けてください。",
+  "page.external.edit.widget.privateNote": "ページが非公開のあいだ、ウィジェットには「このウィジェットは表示できません」と表示されます。",
+  "page.external.edit.widget.kind": "表示する一覧",
+  "page.external.edit.widget.kind.videos": "演奏動画",
+  "page.external.edit.widget.kind.albums": "音楽アルバム",
+  "page.external.edit.widget.kind.works": "作品",
+  "page.external.edit.widget.language": "言語",
+  "page.external.edit.widget.languageAuto": "閲覧する人の言語",
+  "page.external.edit.widget.limit": "件数（1〜50）",
+  "page.external.edit.widget.theme": "テーマ",
+  "page.external.edit.widget.themeLight": "ライト",
+  "page.external.edit.widget.themeDark": "ダーク",
+  "page.external.edit.widget.code": "埋め込みコード",
+  "page.external.edit.widget.copy": "コードをコピー",
+  "page.external.edit.widget.copied": "埋め込みコードをコピーしました。"
 }

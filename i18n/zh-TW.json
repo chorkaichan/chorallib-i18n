@@ -1987,5 +1987,21 @@
   "tickets.coupons.error.field.maxUses": "請輸入 1–100,000 的整數",
   "tickets.coupons.error.field.endsAt": "請檢查可用期間的日期",
   "embed.unavailable": "此小工具無法顯示。",
-  "embed.viewOnChoralLib": "在 ChoralLib 上檢視"
+  "embed.viewOnChoralLib": "在 ChoralLib 上檢視",
+  "page.external.edit.section.widget": "小工具",
+  "page.external.edit.widget.description": "可以將本頁面的列表嵌入您自己的網站。選擇顯示方式後，將下方的程式碼貼到網站的 HTML 中。",
+  "page.external.edit.widget.privateNote": "頁面設為非公開期間，小工具會顯示「此小工具無法顯示。」",
+  "page.external.edit.widget.kind": "顯示的列表",
+  "page.external.edit.widget.kind.videos": "演出影片",
+  "page.external.edit.widget.kind.albums": "音樂專輯",
+  "page.external.edit.widget.kind.works": "作品",
+  "page.external.edit.widget.language": "語言",
+  "page.external.edit.widget.languageAuto": "訪客的語言",
+  "page.external.edit.widget.limit": "筆數（1–50）",
+  "page.external.edit.widget.theme": "主題",
+  "page.external.edit.widget.themeLight": "淺色",
+  "page.external.edit.widget.themeDark": "深色",
+  "page.external.edit.widget.code": "嵌入程式碼",
+  "page.external.edit.widget.copy": "複製程式碼",
+  "page.external.edit.widget.copied": "已複製嵌入程式碼。"
 }

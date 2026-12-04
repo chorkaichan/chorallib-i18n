@@ -1987,5 +1987,21 @@
   "tickets.coupons.error.field.maxUses": "Введите целое число от 1 до 100 000",
   "tickets.coupons.error.field.endsAt": "Проверьте даты",
   "embed.unavailable": "Этот виджет недоступен.",
-  "embed.viewOnChoralLib": "Смотреть на ChoralLib"
+  "embed.viewOnChoralLib": "Смотреть на ChoralLib",
+  "page.external.edit.section.widget": "Виджет",
+  "page.external.edit.widget.description": "Встройте списки этой страницы на свой сайт. Выберите вид и вставьте код ниже в HTML вашего сайта.",
+  "page.external.edit.widget.privateNote": "Пока страница закрыта, виджет показывает «Этот виджет недоступен.»",
+  "page.external.edit.widget.kind": "Список",
+  "page.external.edit.widget.kind.videos": "Видео выступлений",
+  "page.external.edit.widget.kind.albums": "Альбомы",
+  "page.external.edit.widget.kind.works": "Произведения",
+  "page.external.edit.widget.language": "Язык",
+  "page.external.edit.widget.languageAuto": "Язык посетителя",
+  "page.external.edit.widget.limit": "Количество (1–50)",
+  "page.external.edit.widget.theme": "Тема",
+  "page.external.edit.widget.themeLight": "Светлая",
+  "page.external.edit.widget.themeDark": "Тёмная",
+  "page.external.edit.widget.code": "Код для вставки",
+  "page.external.edit.widget.copy": "Скопировать код",
+  "page.external.edit.widget.copied": "Код для вставки скопирован."
 }

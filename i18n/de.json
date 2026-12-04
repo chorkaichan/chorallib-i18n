@@ -1987,5 +1987,21 @@
   "tickets.coupons.error.field.maxUses": "Gib eine ganze Zahl von 1 bis 100.000 ein",
   "tickets.coupons.error.field.endsAt": "Bitte überprüfe die Daten",
   "embed.unavailable": "Dieses Widget ist nicht verfügbar.",
-  "embed.viewOnChoralLib": "Auf ChoralLib ansehen"
+  "embed.viewOnChoralLib": "Auf ChoralLib ansehen",
+  "page.external.edit.section.widget": "Widget",
+  "page.external.edit.widget.description": "Binden Sie die Listen dieser Seite in Ihre eigene Website ein. Wählen Sie die Darstellung und fügen Sie den Code unten in das HTML Ihrer Website ein.",
+  "page.external.edit.widget.privateNote": "Solange diese Seite privat ist, zeigt das Widget „Dieses Widget ist nicht verfügbar.“ an.",
+  "page.external.edit.widget.kind": "Liste",
+  "page.external.edit.widget.kind.videos": "Aufführungsvideos",
+  "page.external.edit.widget.kind.albums": "Alben",
+  "page.external.edit.widget.kind.works": "Werke",
+  "page.external.edit.widget.language": "Sprache",
+  "page.external.edit.widget.languageAuto": "Sprache der Besucher",
+  "page.external.edit.widget.limit": "Anzahl der Einträge (1–50)",
+  "page.external.edit.widget.theme": "Design",
+  "page.external.edit.widget.themeLight": "Hell",
+  "page.external.edit.widget.themeDark": "Dunkel",
+  "page.external.edit.widget.code": "Einbettungscode",
+  "page.external.edit.widget.copy": "Code kopieren",
+  "page.external.edit.widget.copied": "Einbettungscode kopiert."
 }

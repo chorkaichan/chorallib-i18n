@@ -1987,5 +1987,21 @@
   "tickets.coupons.error.field.maxUses": "1~100,000의 정수로 입력해 주세요",
   "tickets.coupons.error.field.endsAt": "사용 기간의 일시를 확인해 주세요",
   "embed.unavailable": "이 위젯은 표시할 수 없습니다.",
-  "embed.viewOnChoralLib": "ChoralLib에서 보기"
+  "embed.viewOnChoralLib": "ChoralLib에서 보기",
+  "page.external.edit.section.widget": "위젯",
+  "page.external.edit.widget.description": "이 페이지의 목록을 내 웹사이트에 삽입할 수 있습니다. 표시 방식을 고른 뒤 아래 코드를 사이트의 HTML에 붙여 넣으세요.",
+  "page.external.edit.widget.privateNote": "페이지가 비공개인 동안 위젯에는 \"이 위젯은 표시할 수 없습니다.\"라고 표시됩니다.",
+  "page.external.edit.widget.kind": "표시할 목록",
+  "page.external.edit.widget.kind.videos": "연주 영상",
+  "page.external.edit.widget.kind.albums": "음악 앨범",
+  "page.external.edit.widget.kind.works": "작품",
+  "page.external.edit.widget.language": "언어",
+  "page.external.edit.widget.languageAuto": "방문자의 언어",
+  "page.external.edit.widget.limit": "개수(1~50)",
+  "page.external.edit.widget.theme": "테마",
+  "page.external.edit.widget.themeLight": "라이트",
+  "page.external.edit.widget.themeDark": "다크",
+  "page.external.edit.widget.code": "삽입 코드",
+  "page.external.edit.widget.copy": "코드 복사",
+  "page.external.edit.widget.copied": "삽입 코드를 복사했습니다."
 }
