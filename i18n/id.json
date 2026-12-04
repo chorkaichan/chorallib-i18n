@@ -876,7 +876,7 @@
   "page.external.edit.billing.linked.remove.confirm.title": "Keluarkan halaman ini dari paket?",
   "page.external.edit.billing.linked.remove.confirm.description": "Setelah dikeluarkan, fitur berbayar tidak lagi tersedia di halaman tersebut.",
   "page.external.edit.billing.linked.error": "Gagal memproses. Muat ulang halaman lalu coba lagi.",
-  "page.external.edit.billing.linked.cancelNotice": "Fitur berbayar juga akan berhenti pada waktu yang sama di halaman lain yang digabungkan.",
+  "page.external.edit.billing.linked.cancelNotice": "Saat paket berbayar berakhir, fitur berbayar juga akan berhenti di halaman lain yang digabungkan, dan penggabungan halaman akan dibatalkan.",
   "page.external.edit.billing.coveredBy": "Halaman ini termasuk dalam paket berbayar {name} ({type}). Pembayaran dikelola di halaman {name}.",
   "page.external.edit.billing.coveredByReviewing": "Tim kami sedang meninjau permintaan Anda untuk memasukkan halaman ini ke paket berbayar {name} ({type}). Fitur berbayar akan tersedia setelah disetujui.",
   "page.external.edit.billing.coveredBy.open": "Buka halaman pembayaran",

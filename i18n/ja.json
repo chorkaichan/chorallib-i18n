@@ -876,7 +876,7 @@
   "page.external.edit.billing.linked.remove.confirm.title": "まとめを解除しますか？",
   "page.external.edit.billing.linked.remove.confirm.description": "解除すると、まとめていたページでは有料機能が使えなくなります。",
   "page.external.edit.billing.linked.error": "操作できませんでした。ページを読み込み直してから、もう一度お試しください。",
-  "page.external.edit.billing.linked.cancelNotice": "まとめたほかのページでも、同時に有料機能が使えなくなります。",
+  "page.external.edit.billing.linked.cancelNotice": "有料プランが終わると、まとめたほかのページでも有料機能が使えなくなり、ページのまとめも解除されます。",
   "page.external.edit.billing.coveredBy": "このページは「{name}」（{type}）の有料プランに含まれています。お支払いは「{name}」のページで管理します。",
   "page.external.edit.billing.coveredByReviewing": "「{name}」（{type}）の有料プランにまとめる申請を、運営が確認しています。確認が終わると有料機能が使えるようになります。",
   "page.external.edit.billing.coveredBy.open": "お支払いのページを開く",

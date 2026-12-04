@@ -876,7 +876,7 @@
   "page.external.edit.billing.linked.remove.confirm.title": "Diese Seite aus dem Plan entfernen?",
   "page.external.edit.billing.linked.remove.confirm.description": "Danach sind die kostenpflichtigen Funktionen auf dieser Seite nicht mehr verfügbar.",
   "page.external.edit.billing.linked.error": "Das hat nicht funktioniert. Bitte lade die Seite neu und versuche es erneut.",
-  "page.external.edit.billing.linked.cancelNotice": "Auch auf den anderen aufgenommenen Seiten enden die kostenpflichtigen Funktionen zur selben Zeit.",
+  "page.external.edit.billing.linked.cancelNotice": "Wenn der kostenpflichtige Plan endet, enden die kostenpflichtigen Funktionen auch auf den anderen aufgenommenen Seiten, und die Zusammenfassung der Seiten wird aufgehoben.",
   "page.external.edit.billing.coveredBy": "Diese Seite ist im kostenpflichtigen Plan von {name} ({type}) enthalten. Die Abrechnung wird auf der Seite von {name} verwaltet.",
   "page.external.edit.billing.coveredByReviewing": "Unser Team prüft deine Anfrage, diese Seite in den kostenpflichtigen Plan von {name} ({type}) aufzunehmen. Nach der Bestätigung sind die kostenpflichtigen Funktionen verfügbar.",
   "page.external.edit.billing.coveredBy.open": "Abrechnungsseite öffnen",
