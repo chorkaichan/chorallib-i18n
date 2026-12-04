@@ -1809,6 +1809,7 @@
   "tickets.statement.feeNote": "Yuran bagi tiket yang dibayar balik tidak dikembalikan.",
   "tickets.statement.net": "Jumlah bersih",
   "tickets.statement.deducted": "Ditolak daripada baki Stripe yang negatif",
+  "tickets.statement.carriedOver": "Dibawa ke pemindahan seterusnya sebagai baki Stripe negatif",
   "tickets.statement.issuer": "Dikeluarkan oleh",
   "tickets.statement.service": "Pengendali {service}",
   "tickets.cancel.afterEvent": "Tarikh konsert telah berlalu, tetapi anda masih boleh membatalkannya kerana hasil jualan belum dipindahkan. Jika dibatalkan, semua tiket yang telah dibayar akan dibayar balik.",

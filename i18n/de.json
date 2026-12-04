@@ -1809,6 +1809,7 @@
   "tickets.statement.feeNote": "Die Gebühr für erstattete Tickets wird nicht zurückerstattet.",
   "tickets.statement.net": "Nettobetrag",
   "tickets.statement.deducted": "Verrechnung mit negativem Stripe-Guthaben",
+  "tickets.statement.carriedOver": "Als negatives Stripe-Guthaben auf eine spätere Auszahlung übertragen",
   "tickets.statement.issuer": "Ausgestellt von",
   "tickets.statement.service": "Betreiber von {service}",
   "tickets.cancel.afterEvent": "Der Aufführungstermin ist vorbei, aber da die Auszahlung noch nicht erfolgt ist, kannst du noch absagen. Bei einer Absage werden alle bezahlten Tickets erstattet.",

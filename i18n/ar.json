@@ -1809,6 +1809,7 @@
   "tickets.statement.feeNote": "لا تُردّ رسوم التذاكر المستردة.",
   "tickets.statement.net": "صافي المبلغ",
   "tickets.statement.deducted": "مقاصة مع رصيد Stripe السالب",
+  "tickets.statement.carriedOver": "يُرحَّل إلى تحويل لاحق كرصيد سالب في Stripe",
   "tickets.statement.issuer": "جهة الإصدار",
   "tickets.statement.service": "مشغّل {service}",
   "tickets.cancel.afterEvent": "مضى موعد العرض، لكن لا يزال بإمكانك الإلغاء لأن عائدات المبيعات لم تُحوَّل بعد. عند الإلغاء تُسترد قيمة جميع التذاكر المدفوعة.",

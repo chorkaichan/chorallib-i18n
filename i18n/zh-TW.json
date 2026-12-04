@@ -1809,6 +1809,7 @@
   "tickets.statement.feeNote": "已退款票券的手續費恕不退還。",
   "tickets.statement.net": "差額結算金額",
   "tickets.statement.deducted": "與 Stripe 負餘額相抵",
+  "tickets.statement.carriedOver": "作為 Stripe 餘額負數，從下次匯款中扣除的金額",
   "tickets.statement.issuer": "開立方",
   "tickets.statement.service": "{service} 營運方",
   "tickets.cancel.afterEvent": "演出日期已過，但銷售款項尚未匯出，因此仍可取消。取消後，所有已付款的票券都將退款。",

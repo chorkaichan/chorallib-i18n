@@ -1809,6 +1809,7 @@
   "tickets.statement.feeNote": "Tagasi makstud piletite tasu ei tagastata.",
   "tickets.statement.net": "Netosumma",
   "tickets.statement.deducted": "Tasaarveldus negatiivse Stripe'i saldoga",
+  "tickets.statement.carriedOver": "Kantakse negatiivse Stripe'i saldona üle järgmisele väljamaksele",
   "tickets.statement.issuer": "Väljastaja",
   "tickets.statement.service": "{service} haldaja",
   "tickets.cancel.afterEvent": "Kontserdi kuupäev on möödas, kuid saate selle veel tühistada, sest väljamakset pole tehtud. Tühistamisel makstakse kõik tasulised piletid tagasi.",
