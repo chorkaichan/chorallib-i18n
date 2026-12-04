@@ -1110,7 +1110,7 @@
   "subscription.section.steps.step3.title": "المراجعة والموافقة",
   "subscription.section.steps.step3.description": "سيراجع فريقنا طلبك ويمنحك صلاحية التعديل عند الموافقة.",
   "subscription.section.steps.step4.title": "ابدأ التعديل بالميزات المجانية",
-  "subscription.section.steps.step4.description": "ابدأ باستخدام الميزات المجانية مثل إضافة ملفك الشخصي وروابط التواصل الاجتماعي فورًا.",
+  "subscription.section.steps.step4.description": "ابدأ فورًا باستخدام الميزات المجانية مثل إضافة ملفك الشخصي وروابط التواصل الاجتماعي، أو تضمين الأدوات في موقعك الإلكتروني.",
   "subscription.section.steps.step5.title": "اشترك في خطة مدفوعة",
   "subscription.section.steps.step5.description": "افتح ميزات متقدمة مثل نشر المدوّنات ونماذج الاتصال والمزيد.",
   "subscription.section.steps.step6.title": "أطلق العنان لكامل الإمكانات",
@@ -2005,5 +2005,7 @@
   "page.external.edit.widget.copy": "نسخ الرمز",
   "page.external.edit.widget.copied": "تم نسخ رمز التضمين.",
   "page.external.edit.widget.autoHeight": "مطابقة الارتفاع مع المحتوى",
-  "page.external.edit.widget.autoHeightHint": "يضيف إلى الرمز سطرًا يحمّل embed.js. أوقف هذا الخيار إذا كان موقعك لا يسمح بالسكربتات. عندها يكون الارتفاع 600px، ويُمرَّر ما يزيد عليه داخل الإطار."
+  "page.external.edit.widget.autoHeightHint": "يضيف إلى الرمز سطرًا يحمّل embed.js. أوقف هذا الخيار إذا كان موقعك لا يسمح بالسكربتات. عندها يكون الارتفاع 600px، ويُمرَّر ما يزيد عليه داخل الإطار.",
+  "subscription.section.official.featureWidget": "الأدوات المضمنة (التضمين في موقعك الإلكتروني)",
+  "page.external.edit.widget.hint": "الصق رمز التضمين في المكان الذي يتيح فيه موقعك إضافة HTML، مثل كتلة \"HTML مخصص\" في WordPress.\n\nبعض المواقع لا تسمح بالسكربتات (<script>). إذا كان موقعك كذلك، فأوقف خيار \"مطابقة الارتفاع مع المحتوى\" قبل نسخ الرمز.\n\nتعرض الأداة المعلومات المسجلة في ChoralLib. عند تحديثها في ChoralLib، يظهر التغيير في الأداة خلال ساعة تقريبًا."
 }

@@ -1110,7 +1110,7 @@
   "subscription.section.steps.step3.title": "審核與核准",
   "subscription.section.steps.step3.description": "我們的團隊將審核您的申請，並在核准後授予編輯權限。",
   "subscription.section.steps.step4.title": "使用免費功能開始編輯",
-  "subscription.section.steps.step4.description": "立即開始使用免費功能，如新增個人資料和社群媒體連結。",
+  "subscription.section.steps.step4.description": "立即開始使用免費功能，如新增個人資料和社群媒體連結，或將小工具嵌入自己的網站。",
   "subscription.section.steps.step5.title": "訂閱付費方案",
   "subscription.section.steps.step5.description": "解鎖部落格發佈、聯絡表單等進階功能。",
   "subscription.section.steps.step6.title": "釋放全部潛力",
@@ -2005,5 +2005,7 @@
   "page.external.edit.widget.copy": "複製程式碼",
   "page.external.edit.widget.copied": "已複製嵌入程式碼。",
   "page.external.edit.widget.autoHeight": "高度隨內容自動調整",
-  "page.external.edit.widget.autoHeightHint": "會在程式碼中加入一行載入 embed.js 的程式碼。如果您的網站不允許使用指令碼，請關閉此項。關閉後高度為 600px，超出的部分在框內捲動。"
+  "page.external.edit.widget.autoHeightHint": "會在程式碼中加入一行載入 embed.js 的程式碼。如果您的網站不允許使用指令碼，請關閉此項。關閉後高度為 600px，超出的部分在框內捲動。",
+  "subscription.section.official.featureWidget": "小工具（嵌入自己的網站）",
+  "page.external.edit.widget.hint": "請將嵌入程式碼貼到網站可以加入 HTML 的位置，例如 WordPress 的「自訂 HTML」區塊。\n\n有些網站不允許使用指令碼（<script>）。這種情況下，請先關閉「高度隨內容自動調整」，再複製程式碼。\n\n小工具顯示的是在 ChoralLib 上登錄的資訊。在 ChoralLib 上更新後，大約一小時內會反映到小工具中。"
 }

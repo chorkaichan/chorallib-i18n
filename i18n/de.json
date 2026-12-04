@@ -1110,7 +1110,7 @@
   "subscription.section.steps.step3.title": "Prüfung & Genehmigung",
   "subscription.section.steps.step3.description": "Unser Team prüft Ihren Antrag und gewährt Ihnen nach Genehmigung Bearbeitungszugang.",
   "subscription.section.steps.step4.title": "Mit kostenlosen Funktionen starten",
-  "subscription.section.steps.step4.description": "Nutzen Sie sofort kostenlose Funktionen wie das Hinzufügen Ihres Profils und Ihrer Social-Media-Links.",
+  "subscription.section.steps.step4.description": "Nutzen Sie sofort kostenlose Funktionen wie das Hinzufügen Ihres Profils und Ihrer Social-Media-Links oder das Einbinden von Widgets auf Ihrer eigenen Website.",
   "subscription.section.steps.step5.title": "Kostenpflichtigen Plan abonnieren",
   "subscription.section.steps.step5.description": "Schalten Sie erweiterte Funktionen wie Blogbeiträge, Kontaktformulare und mehr frei.",
   "subscription.section.steps.step6.title": "Volles Potenzial entfalten",
@@ -2005,5 +2005,7 @@
   "page.external.edit.widget.copy": "Code kopieren",
   "page.external.edit.widget.copied": "Einbettungscode kopiert.",
   "page.external.edit.widget.autoHeight": "Höhe an den Inhalt anpassen",
-  "page.external.edit.widget.autoHeightHint": "Fügt dem Code eine Zeile hinzu, die embed.js lädt. Schalten Sie dies aus, wenn Ihre Website keine Skripte erlaubt. Die Höhe beträgt dann 600px, und längere Inhalte werden im Rahmen gescrollt."
+  "page.external.edit.widget.autoHeightHint": "Fügt dem Code eine Zeile hinzu, die embed.js lädt. Schalten Sie dies aus, wenn Ihre Website keine Skripte erlaubt. Die Höhe beträgt dann 600px, und längere Inhalte werden im Rahmen gescrollt.",
+  "subscription.section.official.featureWidget": "Widgets (auf Ihrer eigenen Website einbinden)",
+  "page.external.edit.widget.hint": "Fügen Sie den Einbettungscode dort ein, wo Ihre Website HTML erlaubt, zum Beispiel im Block „Individuelles HTML“ in WordPress.\n\nManche Websites erlauben keine Skripte (<script>). Schalten Sie in diesem Fall „Höhe an den Inhalt anpassen“ aus, bevor Sie den Code kopieren.\n\nDas Widget zeigt die auf ChoralLib eingetragenen Informationen. Wenn Sie sie auf ChoralLib aktualisieren, übernimmt das Widget die Änderung innerhalb von etwa einer Stunde."
 }

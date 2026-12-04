@@ -1110,7 +1110,7 @@
   "subscription.section.steps.step3.title": "Revisión y aprobación",
   "subscription.section.steps.step3.description": "Nuestro equipo revisará tu solicitud y te otorgará acceso de edición tras la aprobación.",
   "subscription.section.steps.step4.title": "Empieza a editar con las funciones gratuitas",
-  "subscription.section.steps.step4.description": "Comienza a usar funciones gratuitas como añadir tu perfil y enlaces a redes sociales de inmediato.",
+  "subscription.section.steps.step4.description": "Comienza a usar de inmediato funciones gratuitas como añadir tu perfil y enlaces a redes sociales, o insertar widgets en tu propio sitio web.",
   "subscription.section.steps.step5.title": "Suscríbete a un plan de pago",
   "subscription.section.steps.step5.description": "Desbloquea funciones avanzadas como publicación de blog, formularios de contacto y más.",
   "subscription.section.steps.step6.title": "Desbloquea todo el potencial",
@@ -2005,5 +2005,7 @@
   "page.external.edit.widget.copy": "Copiar código",
   "page.external.edit.widget.copied": "Código para insertar copiado.",
   "page.external.edit.widget.autoHeight": "Ajustar la altura al contenido",
-  "page.external.edit.widget.autoHeightHint": "Añade al código una línea que carga embed.js. Desactívalo si tu sitio no permite scripts. En ese caso la altura será de 600px y lo que sobre se desplazará dentro del marco."
+  "page.external.edit.widget.autoHeightHint": "Añade al código una línea que carga embed.js. Desactívalo si tu sitio no permite scripts. En ese caso la altura será de 600px y lo que sobre se desplazará dentro del marco.",
+  "subscription.section.official.featureWidget": "Widgets (insertar en tu propio sitio web)",
+  "page.external.edit.widget.hint": "Pega el código donde tu sitio permita añadir HTML, como el bloque «HTML personalizado» de WordPress.\n\nAlgunos sitios no permiten scripts (<script>). Si es tu caso, desactiva «Ajustar la altura al contenido» antes de copiar el código.\n\nEl widget muestra la información registrada en ChoralLib. Cuando la actualizas en ChoralLib, el widget refleja el cambio en aproximadamente una hora."
 }

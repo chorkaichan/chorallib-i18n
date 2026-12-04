@@ -1110,7 +1110,7 @@
   "subscription.section.steps.step3.title": "审核与批准",
   "subscription.section.steps.step3.description": "我们的团队将审核您的申请，并在批准后授予编辑权限。",
   "subscription.section.steps.step4.title": "使用免费功能开始编辑",
-  "subscription.section.steps.step4.description": "立即开始使用免费功能，如添加个人资料和社交媒体链接。",
+  "subscription.section.steps.step4.description": "立即开始使用免费功能，如添加个人资料和社交媒体链接，或将小部件嵌入到自己的网站。",
   "subscription.section.steps.step5.title": "订阅付费方案",
   "subscription.section.steps.step5.description": "解锁博客发布、联系表单等高级功能。",
   "subscription.section.steps.step6.title": "释放全部潜力",
@@ -2005,5 +2005,7 @@
   "page.external.edit.widget.copy": "复制代码",
   "page.external.edit.widget.copied": "已复制嵌入代码。",
   "page.external.edit.widget.autoHeight": "高度随内容自动调整",
-  "page.external.edit.widget.autoHeightHint": "会在代码中加入一行加载 embed.js 的代码。如果您的网站不允许使用脚本，请关闭此项。关闭后高度为 600px，超出的部分在框内滚动。"
+  "page.external.edit.widget.autoHeightHint": "会在代码中加入一行加载 embed.js 的代码。如果您的网站不允许使用脚本，请关闭此项。关闭后高度为 600px，超出的部分在框内滚动。",
+  "subscription.section.official.featureWidget": "小部件（嵌入到自己的网站）",
+  "page.external.edit.widget.hint": "请将嵌入代码粘贴到网站可以添加 HTML 的位置，例如 WordPress 的“自定义 HTML”区块。\n\n有些网站不允许使用脚本（<script>）。这种情况下，请先关闭“高度随内容自动调整”，再复制代码。\n\n小部件显示的是在 ChoralLib 上登记的信息。在 ChoralLib 上更新后，大约一小时内会反映到小部件中。"
 }

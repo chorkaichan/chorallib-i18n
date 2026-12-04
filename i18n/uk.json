@@ -1110,7 +1110,7 @@
   "subscription.section.steps.step3.title": "Перевірка та затвердження",
   "subscription.section.steps.step3.description": "Наша команда розгляне вашу заявку та надасть доступ до редагування після затвердження.",
   "subscription.section.steps.step4.title": "Почніть редагування з безкоштовних функцій",
-  "subscription.section.steps.step4.description": "Одразу почніть використовувати безкоштовні функції, як-от додавання профілю та посилань на соціальні мережі.",
+  "subscription.section.steps.step4.description": "Одразу почніть використовувати безкоштовні функції: додавання профілю та посилань на соціальні мережі або вбудовування віджетів на свій сайт.",
   "subscription.section.steps.step5.title": "Оформіть платну підписку",
   "subscription.section.steps.step5.description": "Розблокуйте розширені функції: публікацію блогу, контактні форми та багато іншого.",
   "subscription.section.steps.step6.title": "Розкрийте весь потенціал",
@@ -2005,5 +2005,7 @@
   "page.external.edit.widget.copy": "Скопіювати код",
   "page.external.edit.widget.copied": "Код для вбудовування скопійовано.",
   "page.external.edit.widget.autoHeight": "Підганяти висоту під вміст",
-  "page.external.edit.widget.autoHeightHint": "Додає до коду рядок, що завантажує embed.js. Вимкніть, якщо ваш сайт не дозволяє скрипти. Тоді висота буде 600px, а те, що не вміщується, прокручується всередині рамки."
+  "page.external.edit.widget.autoHeightHint": "Додає до коду рядок, що завантажує embed.js. Вимкніть, якщо ваш сайт не дозволяє скрипти. Тоді висота буде 600px, а те, що не вміщується, прокручується всередині рамки.",
+  "subscription.section.official.featureWidget": "Віджети (вбудовування на свій сайт)",
+  "page.external.edit.widget.hint": "Вставте код туди, де ваш сайт дозволяє додавати HTML, наприклад у блок «Довільний HTML» у WordPress.\n\nДеякі сайти не дозволяють скрипти (<script>). У такому разі перед копіюванням коду вимкніть «Підганяти висоту під вміст».\n\nВіджет показує інформацію, зареєстровану в ChoralLib. Коли ви оновлюєте її в ChoralLib, зміни з’являються у віджеті приблизно за годину."
 }

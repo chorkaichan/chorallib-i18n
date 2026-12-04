@@ -1110,7 +1110,7 @@
   "subscription.section.steps.step3.title": "Revisione e approvazione",
   "subscription.section.steps.step3.description": "Il nostro team esaminerà la tua richiesta e ti concederà l'accesso alla modifica dopo l'approvazione.",
   "subscription.section.steps.step4.title": "Inizia a modificare con le funzionalità gratuite",
-  "subscription.section.steps.step4.description": "Inizia subito a utilizzare le funzionalità gratuite come l'aggiunta del profilo e dei link social.",
+  "subscription.section.steps.step4.description": "Inizia subito a utilizzare le funzionalità gratuite come l’aggiunta del profilo e dei link social, o l’incorporamento di widget nel tuo sito web.",
   "subscription.section.steps.step5.title": "Abbonati a un piano a pagamento",
   "subscription.section.steps.step5.description": "Sblocca funzionalità avanzate come la pubblicazione di blog, moduli di contatto e altro.",
   "subscription.section.steps.step6.title": "Sfrutta tutto il potenziale",
@@ -2005,5 +2005,7 @@
   "page.external.edit.widget.copy": "Copia codice",
   "page.external.edit.widget.copied": "Codice di incorporamento copiato.",
   "page.external.edit.widget.autoHeight": "Adatta l’altezza al contenuto",
-  "page.external.edit.widget.autoHeightHint": "Aggiunge al codice una riga che carica embed.js. Disattivala se il tuo sito non consente script. L’altezza sarà allora di 600px e il resto scorrerà all’interno del riquadro."
+  "page.external.edit.widget.autoHeightHint": "Aggiunge al codice una riga che carica embed.js. Disattivala se il tuo sito non consente script. L’altezza sarà allora di 600px e il resto scorrerà all’interno del riquadro.",
+  "subscription.section.official.featureWidget": "Widget (incorporare nel tuo sito web)",
+  "page.external.edit.widget.hint": "Incolla il codice dove il tuo sito consente di aggiungere HTML, ad esempio nel blocco «HTML personalizzato» di WordPress.\n\nAlcuni siti non consentono script (<script>). In tal caso, disattiva «Adatta l’altezza al contenuto» prima di copiare il codice.\n\nIl widget mostra le informazioni registrate su ChoralLib. Quando le aggiorni su ChoralLib, il widget riflette la modifica entro circa un’ora."
 }

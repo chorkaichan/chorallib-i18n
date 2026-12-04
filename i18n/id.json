@@ -1110,7 +1110,7 @@
   "subscription.section.steps.step3.title": "Peninjauan & persetujuan",
   "subscription.section.steps.step3.description": "Tim kami akan meninjau pengajuan Anda dan memberikan akses edit setelah disetujui.",
   "subscription.section.steps.step4.title": "Mulai mengedit dengan fitur gratis",
-  "subscription.section.steps.step4.description": "Mulai gunakan fitur gratis seperti menambahkan profil dan tautan media sosial Anda segera.",
+  "subscription.section.steps.step4.description": "Mulai gunakan fitur gratis segera, seperti menambahkan profil dan tautan media sosial Anda, atau menyematkan widget di situs web Anda sendiri.",
   "subscription.section.steps.step5.title": "Berlangganan paket berbayar",
   "subscription.section.steps.step5.description": "Buka fitur lanjutan seperti posting blog, formulir kontak, dan lainnya.",
   "subscription.section.steps.step6.title": "Buka potensi penuh",
@@ -2005,5 +2005,7 @@
   "page.external.edit.widget.copy": "Salin kode",
   "page.external.edit.widget.copied": "Kode sematan disalin.",
   "page.external.edit.widget.autoHeight": "Sesuaikan tinggi dengan isi",
-  "page.external.edit.widget.autoHeightHint": "Menambahkan baris yang memuat embed.js ke kode. Matikan jika situs Anda tidak mengizinkan skrip. Tingginya lalu menjadi 600px, dan isi yang lebih panjang dapat digulir di dalam bingkai."
+  "page.external.edit.widget.autoHeightHint": "Menambahkan baris yang memuat embed.js ke kode. Matikan jika situs Anda tidak mengizinkan skrip. Tingginya lalu menjadi 600px, dan isi yang lebih panjang dapat digulir di dalam bingkai.",
+  "subscription.section.official.featureWidget": "Widget (sematkan di situs web Anda sendiri)",
+  "page.external.edit.widget.hint": "Tempelkan kode sematan di tempat situs Anda mengizinkan HTML, misalnya blok \"HTML Khusus\" di WordPress.\n\nBeberapa situs tidak mengizinkan skrip (<script>). Jika demikian, matikan \"Sesuaikan tinggi dengan isi\" sebelum menyalin kode.\n\nWidget menampilkan informasi yang terdaftar di ChoralLib. Saat Anda memperbaruinya di ChoralLib, widget akan menampilkan perubahan dalam sekitar satu jam."
 }

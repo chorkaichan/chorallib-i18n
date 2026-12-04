@@ -1110,7 +1110,7 @@
   "subscription.section.steps.step3.title": "심사 및 승인",
   "subscription.section.steps.step3.description": "저희 팀이 신청을 검토하고 승인 후 편집 권한을 부여합니다.",
   "subscription.section.steps.step4.title": "무료 기능으로 편집 시작",
-  "subscription.section.steps.step4.description": "프로필 추가, 소셜 링크 등 무료 기능을 바로 사용할 수 있습니다.",
+  "subscription.section.steps.step4.description": "프로필·소셜 링크 추가나 내 웹사이트에 위젯 삽입 등 무료 기능을 바로 사용할 수 있습니다.",
   "subscription.section.steps.step5.title": "유료 플랜 구독",
   "subscription.section.steps.step5.description": "블로그 게시, 문의 양식 등 고급 기능을 잠금 해제하세요.",
   "subscription.section.steps.step6.title": "모든 가능성 활용",
@@ -2005,5 +2005,7 @@
   "page.external.edit.widget.copy": "코드 복사",
   "page.external.edit.widget.copied": "삽입 코드를 복사했습니다.",
   "page.external.edit.widget.autoHeight": "높이를 내용에 맞추기",
-  "page.external.edit.widget.autoHeightHint": "코드에 embed.js를 불러오는 줄이 추가됩니다. 스크립트를 넣을 수 없는 사이트에서는 끄세요. 끄면 높이는 600px이고, 넘치는 부분은 틀 안에서 스크롤됩니다."
+  "page.external.edit.widget.autoHeightHint": "코드에 embed.js를 불러오는 줄이 추가됩니다. 스크립트를 넣을 수 없는 사이트에서는 끄세요. 끄면 높이는 600px이고, 넘치는 부분은 틀 안에서 스크롤됩니다.",
+  "subscription.section.official.featureWidget": "위젯 (내 웹사이트에 삽입)",
+  "page.external.edit.widget.hint": "삽입 코드는 사이트에서 HTML을 넣을 수 있는 곳에 붙여 넣으세요. WordPress라면 \"사용자 정의 HTML\" 블록을 사용할 수 있습니다.\n\n사이트에 따라 스크립트(<script>)를 넣을 수 없습니다. 그런 경우 \"높이를 내용에 맞추기\"를 끈 뒤 코드를 복사하세요.\n\n위젯에는 ChoralLib에 등록된 정보가 표시됩니다. ChoralLib에서 정보를 수정하면 1시간 정도 뒤에 위젯에도 반영됩니다."
 }

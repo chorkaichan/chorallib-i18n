@@ -1110,7 +1110,7 @@
   "subscription.section.steps.step3.title": "Semakan & kelulusan",
   "subscription.section.steps.step3.description": "Pasukan kami akan menyemak permohonan anda dan memberikan akses penyuntingan setelah diluluskan.",
   "subscription.section.steps.step4.title": "Mula menyunting dengan ciri percuma",
-  "subscription.section.steps.step4.description": "Mula menggunakan ciri percuma seperti menambah profil dan pautan media sosial anda dengan segera.",
+  "subscription.section.steps.step4.description": "Mula menggunakan ciri percuma dengan segera, seperti menambah profil dan pautan media sosial anda, atau membenamkan widget dalam laman web anda sendiri.",
   "subscription.section.steps.step5.title": "Langgan pelan berbayar",
   "subscription.section.steps.step5.description": "Buka kunci ciri lanjutan seperti penerbitan blog, borang hubungan dan banyak lagi.",
   "subscription.section.steps.step6.title": "Buka potensi penuh",
@@ -2005,5 +2005,7 @@
   "page.external.edit.widget.copy": "Salin kod",
   "page.external.edit.widget.copied": "Kod benam telah disalin.",
   "page.external.edit.widget.autoHeight": "Sesuaikan ketinggian dengan kandungan",
-  "page.external.edit.widget.autoHeightHint": "Menambah baris yang memuatkan embed.js ke dalam kod. Matikan jika laman anda tidak membenarkan skrip. Ketinggian kemudian ialah 600px, dan kandungan yang lebih panjang boleh ditatal di dalam bingkai."
+  "page.external.edit.widget.autoHeightHint": "Menambah baris yang memuatkan embed.js ke dalam kod. Matikan jika laman anda tidak membenarkan skrip. Ketinggian kemudian ialah 600px, dan kandungan yang lebih panjang boleh ditatal di dalam bingkai.",
+  "subscription.section.official.featureWidget": "Widget (benam dalam laman web anda sendiri)",
+  "page.external.edit.widget.hint": "Tampal kod benam di tempat laman anda membenarkan HTML, contohnya blok \"HTML Tersuai\" dalam WordPress.\n\nSesetengah laman tidak membenarkan skrip (<script>). Jika begitu, matikan \"Sesuaikan ketinggian dengan kandungan\" sebelum menyalin kod.\n\nWidget memaparkan maklumat yang didaftarkan di ChoralLib. Apabila anda mengemas kininya di ChoralLib, widget akan menunjukkan perubahan dalam kira-kira sejam."
 }

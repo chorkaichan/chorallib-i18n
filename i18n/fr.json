@@ -1110,7 +1110,7 @@
   "subscription.section.steps.step3.title": "Examen et approbation",
   "subscription.section.steps.step3.description": "Notre équipe examinera votre demande et vous accordera l'accès en édition après approbation.",
   "subscription.section.steps.step4.title": "Commencez avec les fonctionnalités gratuites",
-  "subscription.section.steps.step4.description": "Utilisez immédiatement les fonctionnalités gratuites comme l'ajout de votre profil et de vos liens sociaux.",
+  "subscription.section.steps.step4.description": "Utilisez immédiatement les fonctionnalités gratuites comme l’ajout de votre profil et de vos liens sociaux, ou l’intégration de widgets sur votre propre site.",
   "subscription.section.steps.step5.title": "Souscrire à une formule payante",
   "subscription.section.steps.step5.description": "Débloquez des fonctionnalités avancées comme la publication de blog, les formulaires de contact et plus encore.",
   "subscription.section.steps.step6.title": "Exploitez tout le potentiel",
@@ -2005,5 +2005,7 @@
   "page.external.edit.widget.copy": "Copier le code",
   "page.external.edit.widget.copied": "Code d'intégration copié.",
   "page.external.edit.widget.autoHeight": "Adapter la hauteur au contenu",
-  "page.external.edit.widget.autoHeightHint": "Ajoute au code une ligne qui charge embed.js. Désactivez cette option si votre site n’autorise pas les scripts. La hauteur est alors de 600px et le reste défile dans le cadre."
+  "page.external.edit.widget.autoHeightHint": "Ajoute au code une ligne qui charge embed.js. Désactivez cette option si votre site n’autorise pas les scripts. La hauteur est alors de 600px et le reste défile dans le cadre.",
+  "subscription.section.official.featureWidget": "Widgets (intégration sur votre propre site)",
+  "page.external.edit.widget.hint": "Collez le code d’intégration là où votre site permet d’ajouter du HTML, par exemple dans le bloc « HTML personnalisé » de WordPress.\n\nCertains sites n’autorisent pas les scripts (<script>). Dans ce cas, désactivez « Adapter la hauteur au contenu » avant de copier le code.\n\nLe widget affiche les informations enregistrées sur ChoralLib. Lorsque vous les mettez à jour sur ChoralLib, le widget reflète le changement en une heure environ."
 }

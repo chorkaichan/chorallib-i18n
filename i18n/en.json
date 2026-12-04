@@ -1110,7 +1110,7 @@
   "subscription.section.steps.step3.title": "Review & approval",
   "subscription.section.steps.step3.description": "Our team will review your request and grant editing access upon approval.",
   "subscription.section.steps.step4.title": "Start editing with free features",
-  "subscription.section.steps.step4.description": "Begin using free features like adding your profile and social links right away.",
+  "subscription.section.steps.step4.description": "Begin using free features like adding your profile and social links, or embedding widgets on your own website, right away.",
   "subscription.section.steps.step5.title": "Subscribe to a paid plan",
   "subscription.section.steps.step5.description": "Unlock advanced features like blog posting, contact forms, and more.",
   "subscription.section.steps.step6.title": "Unlock full potential",
@@ -2005,5 +2005,7 @@
   "page.external.edit.widget.copy": "Copy code",
   "page.external.edit.widget.copied": "Embed code copied.",
   "page.external.edit.widget.autoHeight": "Fit the height to the content",
-  "page.external.edit.widget.autoHeightHint": "Adds a line that loads embed.js to the code. Turn this off if your site does not allow scripts. The height is then 600px, and anything taller scrolls inside the frame."
+  "page.external.edit.widget.autoHeightHint": "Adds a line that loads embed.js to the code. Turn this off if your site does not allow scripts. The height is then 600px, and anything taller scrolls inside the frame.",
+  "subscription.section.official.featureWidget": "Widgets (embed on your own website)",
+  "page.external.edit.widget.hint": "Paste the embed code where your site lets you add HTML, such as the \"Custom HTML\" block in WordPress.\n\nSome sites do not allow scripts (<script>). If yours does not, turn off \"Fit the height to the content\" before copying the code.\n\nThe widget shows the information registered on ChoralLib. When you update it on ChoralLib, the widget reflects the change within about an hour."
 }
