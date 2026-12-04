@@ -2003,5 +2003,7 @@
   "page.external.edit.widget.themeDark": "다크",
   "page.external.edit.widget.code": "삽입 코드",
   "page.external.edit.widget.copy": "코드 복사",
-  "page.external.edit.widget.copied": "삽입 코드를 복사했습니다."
+  "page.external.edit.widget.copied": "삽입 코드를 복사했습니다.",
+  "page.external.edit.widget.autoHeight": "높이를 내용에 맞추기",
+  "page.external.edit.widget.autoHeightHint": "코드에 embed.js를 불러오는 줄이 추가됩니다. 스크립트를 넣을 수 없는 사이트에서는 끄세요. 끄면 높이는 600px이고, 넘치는 부분은 틀 안에서 스크롤됩니다."
 }

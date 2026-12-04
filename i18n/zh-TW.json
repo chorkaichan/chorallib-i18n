@@ -2003,5 +2003,7 @@
   "page.external.edit.widget.themeDark": "深色",
   "page.external.edit.widget.code": "嵌入程式碼",
   "page.external.edit.widget.copy": "複製程式碼",
-  "page.external.edit.widget.copied": "已複製嵌入程式碼。"
+  "page.external.edit.widget.copied": "已複製嵌入程式碼。",
+  "page.external.edit.widget.autoHeight": "高度隨內容自動調整",
+  "page.external.edit.widget.autoHeightHint": "會在程式碼中加入一行載入 embed.js 的程式碼。如果您的網站不允許使用指令碼，請關閉此項。關閉後高度為 600px，超出的部分在框內捲動。"
 }

@@ -2003,5 +2003,7 @@
   "page.external.edit.widget.themeDark": "Dunkel",
   "page.external.edit.widget.code": "Einbettungscode",
   "page.external.edit.widget.copy": "Code kopieren",
-  "page.external.edit.widget.copied": "Einbettungscode kopiert."
+  "page.external.edit.widget.copied": "Einbettungscode kopiert.",
+  "page.external.edit.widget.autoHeight": "Höhe an den Inhalt anpassen",
+  "page.external.edit.widget.autoHeightHint": "Fügt dem Code eine Zeile hinzu, die embed.js lädt. Schalten Sie dies aus, wenn Ihre Website keine Skripte erlaubt. Die Höhe beträgt dann 600px, und längere Inhalte werden im Rahmen gescrollt."
 }

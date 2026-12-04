@@ -2003,5 +2003,7 @@
   "page.external.edit.widget.themeDark": "Gelap",
   "page.external.edit.widget.code": "Kode sematan",
   "page.external.edit.widget.copy": "Salin kode",
-  "page.external.edit.widget.copied": "Kode sematan disalin."
+  "page.external.edit.widget.copied": "Kode sematan disalin.",
+  "page.external.edit.widget.autoHeight": "Sesuaikan tinggi dengan isi",
+  "page.external.edit.widget.autoHeightHint": "Menambahkan baris yang memuat embed.js ke kode. Matikan jika situs Anda tidak mengizinkan skrip. Tingginya lalu menjadi 600px, dan isi yang lebih panjang dapat digulir di dalam bingkai."
 }

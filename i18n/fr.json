@@ -2003,5 +2003,7 @@
   "page.external.edit.widget.themeDark": "Sombre",
   "page.external.edit.widget.code": "Code d'intégration",
   "page.external.edit.widget.copy": "Copier le code",
-  "page.external.edit.widget.copied": "Code d'intégration copié."
+  "page.external.edit.widget.copied": "Code d'intégration copié.",
+  "page.external.edit.widget.autoHeight": "Adapter la hauteur au contenu",
+  "page.external.edit.widget.autoHeightHint": "Ajoute au code une ligne qui charge embed.js. Désactivez cette option si votre site n’autorise pas les scripts. La hauteur est alors de 600px et le reste défile dans le cadre."
 }

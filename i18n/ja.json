@@ -2003,5 +2003,7 @@
   "page.external.edit.widget.themeDark": "ダーク",
   "page.external.edit.widget.code": "埋め込みコード",
   "page.external.edit.widget.copy": "コードをコピー",
-  "page.external.edit.widget.copied": "埋め込みコードをコピーしました。"
+  "page.external.edit.widget.copied": "埋め込みコードをコピーしました。",
+  "page.external.edit.widget.autoHeight": "高さを中身に合わせる",
+  "page.external.edit.widget.autoHeightHint": "コードに embed.js を読む行が加わります。スクリプトを貼れないサイトでは外してください。外すと高さは 600px で、はみ出した分は枠の中でスクロールします。"
 }

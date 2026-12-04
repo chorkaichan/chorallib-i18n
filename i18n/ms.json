@@ -2003,5 +2003,7 @@
   "page.external.edit.widget.themeDark": "Gelap",
   "page.external.edit.widget.code": "Kod benam",
   "page.external.edit.widget.copy": "Salin kod",
-  "page.external.edit.widget.copied": "Kod benam telah disalin."
+  "page.external.edit.widget.copied": "Kod benam telah disalin.",
+  "page.external.edit.widget.autoHeight": "Sesuaikan ketinggian dengan kandungan",
+  "page.external.edit.widget.autoHeightHint": "Menambah baris yang memuatkan embed.js ke dalam kod. Matikan jika laman anda tidak membenarkan skrip. Ketinggian kemudian ialah 600px, dan kandungan yang lebih panjang boleh ditatal di dalam bingkai."
 }

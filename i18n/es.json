@@ -2003,5 +2003,7 @@
   "page.external.edit.widget.themeDark": "Oscuro",
   "page.external.edit.widget.code": "Código para insertar",
   "page.external.edit.widget.copy": "Copiar código",
-  "page.external.edit.widget.copied": "Código para insertar copiado."
+  "page.external.edit.widget.copied": "Código para insertar copiado.",
+  "page.external.edit.widget.autoHeight": "Ajustar la altura al contenido",
+  "page.external.edit.widget.autoHeightHint": "Añade al código una línea que carga embed.js. Desactívalo si tu sitio no permite scripts. En ese caso la altura será de 600px y lo que sobre se desplazará dentro del marco."
 }

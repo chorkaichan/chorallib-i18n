@@ -2003,5 +2003,7 @@
   "page.external.edit.widget.themeDark": "Tume",
   "page.external.edit.widget.code": "Manustamiskood",
   "page.external.edit.widget.copy": "Kopeeri kood",
-  "page.external.edit.widget.copied": "Manustamiskood kopeeriti."
+  "page.external.edit.widget.copied": "Manustamiskood kopeeriti.",
+  "page.external.edit.widget.autoHeight": "Sobita kõrgus sisuga",
+  "page.external.edit.widget.autoHeightHint": "Lisab koodi rea, mis laadib embed.js-i. Lülitage see välja, kui teie sait ei luba skripte. Siis on kõrgus 600px ja pikem sisu keritakse raami sees."
 }

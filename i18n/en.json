@@ -2003,5 +2003,7 @@
   "page.external.edit.widget.themeDark": "Dark",
   "page.external.edit.widget.code": "Embed code",
   "page.external.edit.widget.copy": "Copy code",
-  "page.external.edit.widget.copied": "Embed code copied."
+  "page.external.edit.widget.copied": "Embed code copied.",
+  "page.external.edit.widget.autoHeight": "Fit the height to the content",
+  "page.external.edit.widget.autoHeightHint": "Adds a line that loads embed.js to the code. Turn this off if your site does not allow scripts. The height is then 600px, and anything taller scrolls inside the frame."
 }

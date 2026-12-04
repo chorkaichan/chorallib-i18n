@@ -2003,5 +2003,7 @@
   "page.external.edit.widget.themeDark": "داكن",
   "page.external.edit.widget.code": "رمز التضمين",
   "page.external.edit.widget.copy": "نسخ الرمز",
-  "page.external.edit.widget.copied": "تم نسخ رمز التضمين."
+  "page.external.edit.widget.copied": "تم نسخ رمز التضمين.",
+  "page.external.edit.widget.autoHeight": "مطابقة الارتفاع مع المحتوى",
+  "page.external.edit.widget.autoHeightHint": "يضيف إلى الرمز سطرًا يحمّل embed.js. أوقف هذا الخيار إذا كان موقعك لا يسمح بالسكربتات. عندها يكون الارتفاع 600px، ويُمرَّر ما يزيد عليه داخل الإطار."
 }

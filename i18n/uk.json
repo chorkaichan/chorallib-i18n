@@ -2003,5 +2003,7 @@
   "page.external.edit.widget.themeDark": "Темна",
   "page.external.edit.widget.code": "Код для вбудовування",
   "page.external.edit.widget.copy": "Скопіювати код",
-  "page.external.edit.widget.copied": "Код для вбудовування скопійовано."
+  "page.external.edit.widget.copied": "Код для вбудовування скопійовано.",
+  "page.external.edit.widget.autoHeight": "Підганяти висоту під вміст",
+  "page.external.edit.widget.autoHeightHint": "Додає до коду рядок, що завантажує embed.js. Вимкніть, якщо ваш сайт не дозволяє скрипти. Тоді висота буде 600px, а те, що не вміщується, прокручується всередині рамки."
 }
