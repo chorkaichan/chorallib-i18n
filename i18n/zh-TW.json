@@ -879,7 +879,7 @@
   "page.external.edit.billing.linked.status.rejected": "未獲核准",
   "page.external.edit.billing.linked.remove": "取消合併",
   "page.external.edit.billing.linked.remove.confirm.title": "要取消合併嗎？",
-  "page.external.edit.billing.linked.remove.confirm.description": "取消後，該頁面將無法再使用付費功能。",
+  "page.external.edit.billing.linked.remove.confirm.description": "取消後，該頁面將無法再使用付費功能。如需再次合併，需要重新申請並等待營運團隊核准。",
   "page.external.edit.billing.linked.error": "操作失敗。請重新載入頁面後再試。",
   "page.external.edit.billing.linked.cancelNotice": "付費方案結束後，合併的其他頁面也將無法使用付費功能，頁面的合併也會解除。",
   "page.external.edit.billing.coveredBy": "本頁面包含在「{name}」（{type}）的付費方案中。可以在任一合併頁面的「管理」分頁中管理付款或取消方案。",

@@ -879,7 +879,7 @@
   "page.external.edit.billing.linked.status.rejected": "未获批准",
   "page.external.edit.billing.linked.remove": "取消合并",
   "page.external.edit.billing.linked.remove.confirm.title": "要取消合并吗？",
-  "page.external.edit.billing.linked.remove.confirm.description": "取消后，该页面将无法再使用付费功能。",
+  "page.external.edit.billing.linked.remove.confirm.description": "取消后，该页面将无法再使用付费功能。如需再次合并，需要重新申请并等待运营团队批准。",
   "page.external.edit.billing.linked.error": "操作失败。请重新加载页面后再试。",
   "page.external.edit.billing.linked.cancelNotice": "付费方案结束后，合并的其他页面也将无法使用付费功能，页面的合并也会解除。",
   "page.external.edit.billing.coveredBy": "本页面包含在「{name}」（{type}）的付费方案中。可以在任一合并页面的「管理」标签页中管理付款或取消方案。",

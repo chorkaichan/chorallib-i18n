@@ -879,7 +879,7 @@
   "page.external.edit.billing.linked.status.rejected": "Tidak disetujui",
   "page.external.edit.billing.linked.remove": "Keluarkan dari paket",
   "page.external.edit.billing.linked.remove.confirm.title": "Keluarkan halaman ini dari paket?",
-  "page.external.edit.billing.linked.remove.confirm.description": "Setelah dikeluarkan, fitur berbayar tidak lagi tersedia di halaman tersebut.",
+  "page.external.edit.billing.linked.remove.confirm.description": "Setelah dikeluarkan, fitur berbayar tidak lagi tersedia di halaman tersebut. Untuk menggabungkannya lagi, Anda perlu mengirim permintaan baru dan menunggu persetujuan tim kami.",
   "page.external.edit.billing.linked.error": "Gagal memproses. Muat ulang halaman lalu coba lagi.",
   "page.external.edit.billing.linked.cancelNotice": "Saat paket berbayar berakhir, fitur berbayar juga akan berhenti di halaman lain yang digabungkan, dan penggabungan halaman akan dibatalkan.",
   "page.external.edit.billing.coveredBy": "Halaman ini termasuk dalam paket berbayar {name} ({type}). Anda dapat mengelola pembayaran atau membatalkan paket dari tab Admin di halaman gabungan mana pun.",
