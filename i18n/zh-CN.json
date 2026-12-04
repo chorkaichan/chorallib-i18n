@@ -1811,7 +1811,6 @@
   "tickets.statement.deducted": "与 Stripe 负余额相抵",
   "tickets.statement.carriedOver": "作为 Stripe 余额负数，从下次汇款中扣除的金额",
   "tickets.statement.issuer": "开具方",
-  "tickets.statement.service": "{service} 运营方",
   "tickets.cancel.afterEvent": "演出日期已过，但销售款尚未汇出，因此仍可取消。取消后，所有已付款的门票都将退款。",
   "tickets.types.descriptionLabel": "说明（选填）",
   "tickets.types.discardConfirm": "要关闭而不保存已输入的内容吗？",

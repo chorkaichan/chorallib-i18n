@@ -1811,7 +1811,6 @@
   "tickets.statement.deducted": "Взаємозалік із від'ємним балансом Stripe",
   "tickets.statement.carriedOver": "Переноситься на наступну виплату як від’ємний баланс Stripe",
   "tickets.statement.issuer": "Видано",
-  "tickets.statement.service": "Оператор {service}",
   "tickets.cancel.afterEvent": "Дата виступу минула, але виплату ще не здійснено, тому скасувати його поки можна. У разі скасування кошти за всі оплачені квитки буде повернено.",
   "tickets.types.descriptionLabel": "Опис (необов’язково)",
   "tickets.types.discardConfirm": "Закрити, не зберігши введені дані?",

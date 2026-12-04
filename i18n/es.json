@@ -1811,7 +1811,6 @@
   "tickets.statement.deducted": "Compensación con el saldo negativo de Stripe",
   "tickets.statement.carriedOver": "Trasladado a un pago posterior como saldo negativo de Stripe",
   "tickets.statement.issuer": "Emitido por",
-  "tickets.statement.service": "Operador de {service}",
   "tickets.cancel.afterEvent": "La fecha del concierto ya ha pasado, pero aún puedes cancelarlo porque todavía no se ha realizado el cobro. Al cancelarlo se reembolsan todas las entradas pagadas.",
   "tickets.types.descriptionLabel": "Descripción (opcional)",
   "tickets.types.discardConfirm": "¿Cerrar sin guardar lo que has introducido?",
