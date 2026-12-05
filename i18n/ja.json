@@ -872,7 +872,6 @@
   "page.external.edit.billing.linked.search.placeholder": "名前で探す",
   "page.external.edit.billing.linked.search.submit": "検索",
   "page.external.edit.billing.linked.search.noResults": "見つかりませんでした。",
-  "page.external.edit.billing.linked.pageId": "ID: {id}",
   "page.external.edit.billing.linked.viewPage": "公開ページを見る",
   "page.external.edit.billing.linked.status.reviewing": "確認中",
   "page.external.edit.billing.linked.status.confirmed": "まとめ済み",

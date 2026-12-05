@@ -872,7 +872,6 @@
   "page.external.edit.billing.linked.search.placeholder": "이름으로 찾기",
   "page.external.edit.billing.linked.search.submit": "검색",
   "page.external.edit.billing.linked.search.noResults": "찾을 수 없습니다.",
-  "page.external.edit.billing.linked.pageId": "ID: {id}",
   "page.external.edit.billing.linked.viewPage": "공개 페이지 보기",
   "page.external.edit.billing.linked.status.reviewing": "확인 중",
   "page.external.edit.billing.linked.status.confirmed": "합침",

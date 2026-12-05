@@ -872,7 +872,6 @@
   "page.external.edit.billing.linked.search.placeholder": "Пошук за ім'ям",
   "page.external.edit.billing.linked.search.submit": "Знайти",
   "page.external.edit.billing.linked.search.noResults": "Сторінок не знайдено.",
-  "page.external.edit.billing.linked.pageId": "ID: {id}",
   "page.external.edit.billing.linked.viewPage": "Переглянути публічну сторінку",
   "page.external.edit.billing.linked.status.reviewing": "На розгляді",
   "page.external.edit.billing.linked.status.confirmed": "Об’єднано",
