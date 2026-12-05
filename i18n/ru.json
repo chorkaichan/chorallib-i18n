@@ -872,7 +872,6 @@
   "page.external.edit.billing.linked.search.placeholder": "Поиск по имени",
   "page.external.edit.billing.linked.search.submit": "Найти",
   "page.external.edit.billing.linked.search.noResults": "Страницы не найдены.",
-  "page.external.edit.billing.linked.pageId": "ID: {id}",
   "page.external.edit.billing.linked.viewPage": "Открыть публичную страницу",
   "page.external.edit.billing.linked.status.reviewing": "На рассмотрении",
   "page.external.edit.billing.linked.status.confirmed": "Объединено",

@@ -872,7 +872,6 @@
   "page.external.edit.billing.linked.search.placeholder": "Rechercher par nom",
   "page.external.edit.billing.linked.search.submit": "Rechercher",
   "page.external.edit.billing.linked.search.noResults": "Aucune page trouvée.",
-  "page.external.edit.billing.linked.pageId": "ID : {id}",
   "page.external.edit.billing.linked.viewPage": "Voir la page publique",
   "page.external.edit.billing.linked.status.reviewing": "En cours d’examen",
   "page.external.edit.billing.linked.status.confirmed": "Regroupée",

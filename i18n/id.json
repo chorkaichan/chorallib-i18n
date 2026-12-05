@@ -872,7 +872,6 @@
   "page.external.edit.billing.linked.search.placeholder": "Cari berdasarkan nama",
   "page.external.edit.billing.linked.search.submit": "Cari",
   "page.external.edit.billing.linked.search.noResults": "Halaman tidak ditemukan.",
-  "page.external.edit.billing.linked.pageId": "ID: {id}",
   "page.external.edit.billing.linked.viewPage": "Lihat halaman publik",
   "page.external.edit.billing.linked.status.reviewing": "Sedang ditinjau",
   "page.external.edit.billing.linked.status.confirmed": "Digabungkan",

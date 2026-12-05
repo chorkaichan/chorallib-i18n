@@ -872,7 +872,6 @@
   "page.external.edit.billing.linked.search.placeholder": "Buscar por nombre",
   "page.external.edit.billing.linked.search.submit": "Buscar",
   "page.external.edit.billing.linked.search.noResults": "No se encontraron páginas.",
-  "page.external.edit.billing.linked.pageId": "ID: {id}",
   "page.external.edit.billing.linked.viewPage": "Ver página pública",
   "page.external.edit.billing.linked.status.reviewing": "En revisión",
   "page.external.edit.billing.linked.status.confirmed": "Unida",
