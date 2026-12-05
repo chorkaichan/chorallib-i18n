@@ -1914,6 +1914,7 @@
   "page.external.edit.deleteBlocked.balance": "您的 Stripe 余额中还有尚未汇入银行账户的销售款，因此无法删除此页面。请在汇款完成后再删除。",
   "page.external.edit.deleteBlocked.negativeBalance": "由于演出取消或退款，您的 Stripe 余额为负，因此无法删除此页面。负数部分将从下次的销售款中扣除。详情请联系我们。",
   "page.external.edit.deleteBlocked.unknown": "无法确认售票余额，因此未删除页面。请稍后重试。",
+  "page.external.edit.deleteBlocked.subscription": "无法取消付费方案的订阅，因此未删除页面。请稍后重试。",
   "tickets.types.tiers.start": "按日期调整价格（早鸟、现场等）",
   "tickets.types.tiers.add": "添加价格",
   "tickets.types.tiers.description": "按时间从早到晚排列。第一个价格从销售开始时适用，之后的每个价格从您输入的日期和时间（{zone}）起适用。",

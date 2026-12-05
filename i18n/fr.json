@@ -1914,6 +1914,7 @@
   "page.external.edit.deleteBlocked.balance": "Impossible de supprimer cette page, car votre solde Stripe contient des recettes qui n'ont pas encore été versées sur votre compte bancaire. Supprimez-la après le versement.",
   "page.external.edit.deleteBlocked.negativeBalance": "Impossible de supprimer cette page, car votre solde Stripe est négatif à la suite d'une annulation ou de remboursements. Le montant négatif sera déduit de vos prochaines ventes. Contactez-nous pour en savoir plus.",
   "page.external.edit.deleteBlocked.unknown": "Nous n'avons pas pu vérifier le solde de la vente de billets, la page n'a donc pas été supprimée. Veuillez réessayer plus tard.",
+  "page.external.edit.deleteBlocked.subscription": "Nous n'avons pas pu résilier l'abonnement du forfait payant, la page n'a donc pas été supprimée. Veuillez réessayer plus tard.",
   "tickets.types.tiers.start": "Changer le prix selon la date (prévente, sur place, etc.)",
   "tickets.types.tiers.add": "Ajouter un prix",
   "tickets.types.tiers.description": "Classez les prix du plus tôt au plus tard. Le premier s'applique dès le début des ventes, et chacun des suivants à partir de la date et de l'heure saisies ({zone}).",
