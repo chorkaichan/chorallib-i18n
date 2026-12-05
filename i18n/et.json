@@ -1914,6 +1914,7 @@
   "page.external.edit.deleteBlocked.balance": "Seda lehte ei saa kustutada, sest teie Stripe'i saldol on müügitulu, mida pole veel teie pangakontole välja makstud. Kustutage leht pärast väljamakset.",
   "page.external.edit.deleteBlocked.negativeBalance": "Seda lehte ei saa kustutada, sest teie Stripe'i saldo on tühistamise või tagasimaksete tõttu miinuses. Miinussumma arvatakse maha teie järgmisest müügitulust. Üksikasjade saamiseks võtke meiega ühendust.",
   "page.external.edit.deleteBlocked.unknown": "Piletimüügi saldot ei õnnestunud kontrollida, seega lehte ei kustutatud. Proovige hiljem uuesti.",
+  "page.external.edit.deleteBlocked.subscription": "Tasulise paketi tellimust ei õnnestunud tühistada, seega lehte ei kustutatud. Proovige hiljem uuesti.",
   "tickets.types.tiers.start": "Muuda hinda kuupäeva järgi (varajane soodushind, kohapealne hind jne)",
   "tickets.types.tiers.add": "Lisa hind",
   "tickets.types.tiers.description": "Loetlege hinnad varaseimast hiliseimani. Esimene hind kehtib müügi algusest ja iga järgmine hind teie sisestatud kuupäevast ja kellaajast ({zone}).",

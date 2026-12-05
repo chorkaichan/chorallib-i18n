@@ -1914,6 +1914,7 @@
   "page.external.edit.deleteBlocked.balance": "This page can't be deleted because your Stripe balance has sales that haven't been paid out to your bank account yet. Please delete it after the payout.",
   "page.external.edit.deleteBlocked.negativeBalance": "This page can't be deleted because your Stripe balance is negative due to a cancellation or refunds. The negative amount will be deducted from your next sales. Please contact us for details.",
   "page.external.edit.deleteBlocked.unknown": "We couldn't check your ticket sales balance, so the page wasn't deleted. Please try again later.",
+  "page.external.edit.deleteBlocked.subscription": "We couldn't cancel your paid plan subscription, so the page wasn't deleted. Please try again later.",
   "tickets.types.tiers.start": "Change the price by date (Early Bird, Door, etc.)",
   "tickets.types.tiers.add": "Add price",
   "tickets.types.tiers.description": "List prices from earliest to latest. The first price applies from the start of sales, and each later price applies from the date and time you enter ({zone}).",

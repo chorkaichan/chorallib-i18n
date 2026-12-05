@@ -1914,6 +1914,7 @@
   "page.external.edit.deleteBlocked.balance": "Stripe 잔액에 아직 계좌로 입금되지 않은 매출금이 있어 이 페이지를 삭제할 수 없습니다. 입금이 끝난 뒤 삭제해 주세요.",
   "page.external.edit.deleteBlocked.negativeBalance": "공연 취소나 환불로 Stripe 잔액이 마이너스가 되어 이 페이지를 삭제할 수 없습니다. 마이너스 금액은 다음 매출에서 차감됩니다. 자세한 내용은 문의해 주세요.",
   "page.external.edit.deleteBlocked.unknown": "티켓 판매 잔액을 확인하지 못해 삭제하지 않았습니다. 잠시 후 다시 시도해 주세요.",
+  "page.external.edit.deleteBlocked.subscription": "유료 플랜 구독을 해지하지 못해 페이지를 삭제하지 않았습니다. 잠시 후 다시 시도해 주세요.",
   "tickets.types.tiers.start": "날짜별로 가격 바꾸기 (얼리버드, 현장 판매 등)",
   "tickets.types.tiers.add": "가격 추가",
   "tickets.types.tiers.description": "시기가 빠른 순서대로 위에서부터 나열합니다. 첫 번째 가격은 판매 시작부터, 두 번째부터는 입력한 일시({zone})부터 그 가격으로 판매합니다.",

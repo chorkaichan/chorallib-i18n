@@ -1914,6 +1914,7 @@
   "page.external.edit.deleteBlocked.balance": "Impossibile eliminare questa pagina perché il tuo saldo Stripe contiene incassi non ancora versati sul tuo conto bancario. Eliminala dopo il versamento.",
   "page.external.edit.deleteBlocked.negativeBalance": "Impossibile eliminare questa pagina perché il tuo saldo Stripe è negativo a causa di un annullamento o di rimborsi. L'importo negativo verrà detratto dalle prossime vendite. Contattaci per maggiori dettagli.",
   "page.external.edit.deleteBlocked.unknown": "Non è stato possibile verificare il saldo della vendita dei biglietti, quindi la pagina non è stata eliminata. Riprova più tardi.",
+  "page.external.edit.deleteBlocked.subscription": "Non è stato possibile annullare l'abbonamento al piano a pagamento, quindi la pagina non è stata eliminata. Riprova più tardi.",
   "tickets.types.tiers.start": "Cambia il prezzo in base alla data (early bird, botteghino, ecc.)",
   "tickets.types.tiers.add": "Aggiungi prezzo",
   "tickets.types.tiers.description": "Ordina i prezzi dal più vicino al più lontano. Il primo vale dall'inizio della vendita, ciascuno dei successivi dalla data e ora inserite ({zone}).",

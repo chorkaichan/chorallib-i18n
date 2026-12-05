@@ -1914,6 +1914,7 @@
   "page.external.edit.deleteBlocked.balance": "Stripe の残高に、まだ口座へ入金していない売上金があるため、このページは削除できません。入金が済んでから削除してください。",
   "page.external.edit.deleteBlocked.negativeBalance": "公演の中止や払い戻しで Stripe の残高がマイナスになっているため、このページは削除できません。マイナスの分は次の売上で差し引きます。詳しくはお問い合わせください。",
   "page.external.edit.deleteBlocked.unknown": "チケット販売の残高を確かめられなかったため、削除できませんでした。時間をおいてもう一度お試しください。",
+  "page.external.edit.deleteBlocked.subscription": "有料プランのサブスクリプションを解約できなかったため、ページを削除しませんでした。時間をおいてもう一度お試しください。",
   "tickets.types.tiers.start": "日時で価格を変える（早割・当日など）",
   "tickets.types.tiers.add": "価格を追加",
   "tickets.types.tiers.description": "上から時期の早い順に並べます。1 つ目は販売開始から、2 つ目からは入力した日時（{zone}）から、その価格で販売します。",
