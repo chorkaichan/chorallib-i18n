@@ -872,7 +872,6 @@
   "page.external.edit.billing.linked.search.placeholder": "Nach Namen suchen",
   "page.external.edit.billing.linked.search.submit": "Suchen",
   "page.external.edit.billing.linked.search.noResults": "Keine Seiten gefunden.",
-  "page.external.edit.billing.linked.pageId": "ID: {id}",
   "page.external.edit.billing.linked.viewPage": "Öffentliche Seite ansehen",
   "page.external.edit.billing.linked.status.reviewing": "Wird geprüft",
   "page.external.edit.billing.linked.status.confirmed": "Aufgenommen",
