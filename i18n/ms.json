@@ -777,7 +777,7 @@
   "pages.external.empty": "Tiada halaman rasmi lagi. Anda boleh memohon halaman rasmi dari halaman terperinci koir, artis, komposer, atau penulis lirik.",
   "pages.external.viewPublic": "Lihat halaman awam",
   "pages.external.view": "Lihat",
-  "page.external.previewBanner": "Hanya pentadbir halaman boleh melihat pratonton ini.",
+  "page.external.previewBanner": "Halaman ini adalah peribadi. Hanya ahli halaman ini dan pasukan ChoralLib boleh melihat pratonton ini.",
   "page.external.preview.unpublished": "Halaman ini belum diterbitkan",
   "pages.entityType.choir": "Koir",
   "pages.entityType.artist": "Artis",
