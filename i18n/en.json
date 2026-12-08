@@ -887,6 +887,7 @@
   "page.external.edit.billing.linked.newPage.confirm.title": "Request the page for \"{name}\" and combine it with this page's paid plan?",
   "page.external.edit.billing.linked.newPage.confirm.description": "Our team will confirm that you represent this person and that it's the same person. Once approved, paid features become available on the combined page.",
   "page.external.edit.billing.linked.newPage.exists": "This person already has a page.",
+  "page.external.edit.billing.linked.newPage.linkFailed": "We sent the page request, but couldn't request combining it. Please request combining it again from \"Pages of the same person\".",
   "page.external.edit.billing.linked.newPage.requested": "Requested. Once our team confirms it, paid features become available on the combined page.",
   "page.external.edit.billing.linked.cancelNotice": "When the paid plan ends, paid features will also stop on the other combined pages, and the pages will no longer be combined.",
   "page.external.edit.billing.coveredBy": "This page is included in the paid plan of {name} ({type}). You can manage billing or cancel the plan from the Admin tab of any combined page.",

@@ -887,6 +887,7 @@
   "page.external.edit.billing.linked.newPage.confirm.title": "「{name}」のページの管理を申請して、このページの有料プランにまとめますか？",
   "page.external.edit.billing.linked.newPage.confirm.description": "運営が、代表者であることと同じ人物であることを確認します。承認されると、まとめたページでも有料機能が使えるようになります。",
   "page.external.edit.billing.linked.newPage.exists": "この人物のページはすでにあります。",
+  "page.external.edit.billing.linked.newPage.linkFailed": "ページの管理は申請しましたが、まとめの申請はできませんでした。「同じ人物のページ」から、もう一度まとめる申請をしてください。",
   "page.external.edit.billing.linked.newPage.requested": "申請しました。運営の確認が終わると、まとめたページでも有料機能が使えるようになります。",
   "page.external.edit.billing.linked.cancelNotice": "有料プランが終わると、まとめたほかのページでも有料機能が使えなくなり、ページのまとめも解除されます。",
   "page.external.edit.billing.coveredBy": "このページは「{name}」（{type}）の有料プランに含まれています。お支払いの管理と解約は、まとめたどのページの「管理」タブからでもできます。",

@@ -887,6 +887,7 @@
   "page.external.edit.billing.linked.newPage.confirm.title": "Kas taotleda lehte „{name}“ ja liita see selle lehe tasulise paketiga?",
   "page.external.edit.billing.linked.newPage.confirm.description": "Meie meeskond kontrollib, et esindad seda isikut ja et tegemist on sama isikuga. Pärast kinnitamist saab liidetud lehel kasutada tasulisi funktsioone.",
   "page.external.edit.billing.linked.newPage.exists": "Sellel isikul on juba leht olemas.",
+  "page.external.edit.billing.linked.newPage.linkFailed": "Saatsime lehe taotluse, kuid liitmist ei õnnestunud taotleda. Palun taotle liitmist uuesti jaotisest „Sama inimese lehed“.",
   "page.external.edit.billing.linked.newPage.requested": "Taotlus saadetud. Kui meie meeskond selle kinnitab, saab liidetud lehel kasutada tasulisi funktsioone.",
   "page.external.edit.billing.linked.cancelNotice": "Kui tasuline pakett lõpeb, lõpevad tasulised funktsioonid ka teistel ühendatud lehtedel ja lehtede ühendamine tühistatakse.",
   "page.external.edit.billing.coveredBy": "See leht kuulub lehe {name} ({type}) tasulisse paketti. Makseid saad hallata ja paketi tühistada iga ühendatud lehe vahekaardil „Administraator“.",

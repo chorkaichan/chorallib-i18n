@@ -887,6 +887,7 @@
   "page.external.edit.billing.linked.newPage.confirm.title": "¿Solicitar la página de «{name}» y combinarla con el plan de pago de esta página?",
   "page.external.edit.billing.linked.newPage.confirm.description": "Nuestro equipo confirmará que representas a esta persona y que es la misma persona. Una vez aprobada, las funciones de pago estarán disponibles en la página combinada.",
   "page.external.edit.billing.linked.newPage.exists": "Esta persona ya tiene una página.",
+  "page.external.edit.billing.linked.newPage.linkFailed": "Enviamos la solicitud de la página, pero no pudimos solicitar la combinación. Vuelve a solicitarla desde «Páginas de la misma persona».",
   "page.external.edit.billing.linked.newPage.requested": "Solicitud enviada. Cuando nuestro equipo la confirme, las funciones de pago estarán disponibles en la página combinada.",
   "page.external.edit.billing.linked.cancelNotice": "Cuando termine el plan de pago, las funciones de pago también se detendrán en las demás páginas unidas y las páginas dejarán de estar unidas.",
   "page.external.edit.billing.coveredBy": "Esta página está incluida en el plan de pago de {name} ({type}). Puedes gestionar el pago o cancelar el plan desde la pestaña «Administración» de cualquier página combinada.",

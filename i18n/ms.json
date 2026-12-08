@@ -887,6 +887,7 @@
   "page.external.edit.billing.linked.newPage.confirm.title": "Mohon halaman \"{name}\" dan gabungkannya dengan pelan berbayar halaman ini?",
   "page.external.edit.billing.linked.newPage.confirm.description": "Pasukan kami akan mengesahkan bahawa anda mewakili individu ini dan bahawa ia individu yang sama. Selepas diluluskan, ciri berbayar tersedia pada halaman yang digabungkan.",
   "page.external.edit.billing.linked.newPage.exists": "Individu ini sudah mempunyai halaman.",
+  "page.external.edit.billing.linked.newPage.linkFailed": "Kami telah menghantar permohonan halaman, tetapi tidak dapat memohon penggabungan. Sila mohon penggabungan semula daripada \"Halaman orang yang sama\".",
   "page.external.edit.billing.linked.newPage.requested": "Permohonan dihantar. Selepas pasukan kami mengesahkannya, ciri berbayar tersedia pada halaman yang digabungkan.",
   "page.external.edit.billing.linked.cancelNotice": "Apabila pelan berbayar tamat, ciri berbayar juga akan berhenti di halaman lain yang digabungkan, dan penggabungan halaman akan dibatalkan.",
   "page.external.edit.billing.coveredBy": "Halaman ini termasuk dalam pelan berbayar {name} ({type}). Anda boleh mengurus pembayaran atau membatalkan pelan dari tab Pentadbir mana-mana halaman yang digabungkan.",

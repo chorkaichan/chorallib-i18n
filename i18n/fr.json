@@ -887,6 +887,7 @@
   "page.external.edit.billing.linked.newPage.confirm.title": "Demander la page de « {name} » et la regrouper avec l’offre payante de cette page ?",
   "page.external.edit.billing.linked.newPage.confirm.description": "Notre équipe vérifiera que vous représentez cette personne et qu’il s’agit de la même personne. Une fois approuvée, les fonctionnalités payantes seront disponibles sur la page regroupée.",
   "page.external.edit.billing.linked.newPage.exists": "Cette personne a déjà une page.",
+  "page.external.edit.billing.linked.newPage.linkFailed": "Nous avons envoyé la demande de page, mais la demande de regroupement n'a pas pu être faite. Refaites la demande depuis « Pages de la même personne ».",
   "page.external.edit.billing.linked.newPage.requested": "Demande envoyée. Une fois confirmée par notre équipe, les fonctionnalités payantes seront disponibles sur la page regroupée.",
   "page.external.edit.billing.linked.cancelNotice": "À la fin de l’offre payante, les fonctionnalités payantes s’arrêteront aussi sur les autres pages regroupées, et les pages ne seront plus regroupées.",
   "page.external.edit.billing.coveredBy": "Cette page est incluse dans le forfait payant de {name} ({type}). Vous pouvez gérer la facturation ou résilier le forfait depuis l'onglet « Administration » de n'importe quelle page regroupée.",

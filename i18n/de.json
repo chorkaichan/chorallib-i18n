@@ -887,6 +887,7 @@
   "page.external.edit.billing.linked.newPage.confirm.title": "Die Seite für „{name}“ beantragen und mit dem kostenpflichtigen Tarif dieser Seite zusammenfassen?",
   "page.external.edit.billing.linked.newPage.confirm.description": "Unser Team prüft, ob du diese Person vertrittst und ob es dieselbe Person ist. Nach der Freigabe stehen die kostenpflichtigen Funktionen auch auf der zusammengefassten Seite zur Verfügung.",
   "page.external.edit.billing.linked.newPage.exists": "Für diese Person gibt es bereits eine Seite.",
+  "page.external.edit.billing.linked.newPage.linkFailed": "Wir haben die Seitenanfrage gesendet, konnten das Zusammenfassen aber nicht beantragen. Bitte beantrage es erneut unter „Seiten derselben Person“.",
   "page.external.edit.billing.linked.newPage.requested": "Beantragt. Sobald unser Team es bestätigt, stehen die kostenpflichtigen Funktionen auch auf der zusammengefassten Seite zur Verfügung.",
   "page.external.edit.billing.linked.cancelNotice": "Wenn der kostenpflichtige Plan endet, enden die kostenpflichtigen Funktionen auch auf den anderen aufgenommenen Seiten, und die Zusammenfassung der Seiten wird aufgehoben.",
   "page.external.edit.billing.coveredBy": "Diese Seite ist im kostenpflichtigen Plan von {name} ({type}) enthalten. Abrechnung und Kündigung kannst du im Tab „Administration“ jeder zusammengelegten Seite verwalten.",

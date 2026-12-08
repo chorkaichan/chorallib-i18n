@@ -887,6 +887,7 @@
   "page.external.edit.billing.linked.newPage.confirm.title": "هل تريد طلب صفحة \"{name}\" وضمها إلى الخطة المدفوعة لهذه الصفحة؟",
   "page.external.edit.billing.linked.newPage.confirm.description": "سيتحقق فريقنا من أنك تمثل هذا الشخص وأنه الشخص نفسه. بعد الموافقة، تصبح الميزات المدفوعة متاحة في الصفحة المضمومة.",
   "page.external.edit.billing.linked.newPage.exists": "لهذا الشخص صفحة بالفعل.",
+  "page.external.edit.billing.linked.newPage.linkFailed": "أرسلنا طلب الصفحة، لكن تعذّر طلب دمجها. يُرجى طلب دمجها مرة أخرى من «صفحات الشخص نفسه».",
   "page.external.edit.billing.linked.newPage.requested": "تم إرسال الطلب. بعد أن يتحقق فريقنا منه، تصبح الميزات المدفوعة متاحة في الصفحة المضمومة.",
   "page.external.edit.billing.linked.cancelNotice": "عند انتهاء الخطة المدفوعة، ستتوقف الميزات المدفوعة أيضًا في الصفحات المضمومة الأخرى، وسيُلغى ضم الصفحات.",
   "page.external.edit.billing.coveredBy": "هذه الصفحة مضمّنة في الخطة المدفوعة لـ {name} ({type}). يمكنك إدارة الدفع أو إلغاء الخطة من علامة تبويب الإدارة في أي صفحة مضمومة.",

@@ -887,6 +887,7 @@
   "page.external.edit.billing.linked.newPage.confirm.title": "Ajukan halaman \"{name}\" dan gabungkan dengan paket berbayar halaman ini?",
   "page.external.edit.billing.linked.newPage.confirm.description": "Tim kami akan memastikan bahwa Anda mewakili orang ini dan bahwa itu orang yang sama. Setelah disetujui, fitur berbayar tersedia di halaman yang digabungkan.",
   "page.external.edit.billing.linked.newPage.exists": "Orang ini sudah punya halaman.",
+  "page.external.edit.billing.linked.newPage.linkFailed": "Kami telah mengirim permintaan halaman, tetapi tidak dapat meminta penggabungan. Silakan ajukan penggabungan lagi dari \"Halaman orang yang sama\".",
   "page.external.edit.billing.linked.newPage.requested": "Pengajuan terkirim. Setelah tim kami mengonfirmasinya, fitur berbayar tersedia di halaman yang digabungkan.",
   "page.external.edit.billing.linked.cancelNotice": "Saat paket berbayar berakhir, fitur berbayar juga akan berhenti di halaman lain yang digabungkan, dan penggabungan halaman akan dibatalkan.",
   "page.external.edit.billing.coveredBy": "Halaman ini termasuk dalam paket berbayar {name} ({type}). Anda dapat mengelola pembayaran atau membatalkan paket dari tab Admin di halaman gabungan mana pun.",

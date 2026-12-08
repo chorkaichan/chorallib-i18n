@@ -887,6 +887,7 @@
   "page.external.edit.billing.linked.newPage.confirm.title": "要申请“{name}”的页面管理，并将其合并到此页面的付费方案中吗？",
   "page.external.edit.billing.linked.newPage.confirm.description": "运营团队将确认你是代表者，并确认是同一人物。获批后，合并的页面也可以使用付费功能。",
   "page.external.edit.billing.linked.newPage.exists": "此人物已有页面。",
+  "page.external.edit.billing.linked.newPage.linkFailed": "已提交页面申请，但未能申请合并。请在“同一人物的页面”中重新申请合并。",
   "page.external.edit.billing.linked.newPage.requested": "已提交申请。运营团队确认后，合并的页面也可以使用付费功能。",
   "page.external.edit.billing.linked.cancelNotice": "付费方案结束后，合并的其他页面也将无法使用付费功能，页面的合并也会解除。",
   "page.external.edit.billing.coveredBy": "本页面包含在「{name}」（{type}）的付费方案中。可以在任一合并页面的「管理」标签页中管理付款或取消方案。",

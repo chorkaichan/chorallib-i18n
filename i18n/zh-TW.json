@@ -887,6 +887,7 @@
   "page.external.edit.billing.linked.newPage.confirm.title": "要申請「{name}」的頁面管理，並將其合併到此頁面的付費方案嗎？",
   "page.external.edit.billing.linked.newPage.confirm.description": "營運團隊將確認你是代表者，並確認是同一人物。核准後，合併的頁面也能使用付費功能。",
   "page.external.edit.billing.linked.newPage.exists": "此人物已有頁面。",
+  "page.external.edit.billing.linked.newPage.linkFailed": "已提交頁面申請，但未能申請合併。請在「同一人物的頁面」中重新申請合併。",
   "page.external.edit.billing.linked.newPage.requested": "已提出申請。營運團隊確認後，合併的頁面也能使用付費功能。",
   "page.external.edit.billing.linked.cancelNotice": "付費方案結束後，合併的其他頁面也將無法使用付費功能，頁面的合併也會解除。",
   "page.external.edit.billing.coveredBy": "本頁面包含在「{name}」（{type}）的付費方案中。可以在任一合併頁面的「管理」分頁中管理付款或取消方案。",
