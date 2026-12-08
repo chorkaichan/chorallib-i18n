@@ -777,7 +777,7 @@
   "pages.external.empty": "لا توجد صفحات رسمية بعد. يمكنك طلب صفحة رسمية من صفحات تفاصيل الجوقة أو الفنان أو الملحن أو كاتب الكلمات.",
   "pages.external.viewPublic": "عرض الصفحة العامة",
   "pages.external.view": "عرض",
-  "page.external.previewBanner": "هذه الصفحة خاصة. يمكن لأعضاء هذه الصفحة وفريق ChoralLib فقط رؤية هذه المعاينة.",
+  "page.external.previewBanner": "هذه الصفحة خاصة. يمكن لأعضاء هذه الصفحة فقط رؤية هذه المعاينة.",
   "page.external.preview.unpublished": "هذه الصفحة غير منشورة",
   "pages.entityType.choir": "جوقة",
   "pages.entityType.artist": "فنان",

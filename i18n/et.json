@@ -777,7 +777,7 @@
   "pages.external.empty": "Ametlikke lehti veel pole. Ametlikku lehte saate taotleda koori, esitaja, helilooja või sõnade autori detaillehelt.",
   "pages.external.viewPublic": "Vaata avalikku lehte",
   "pages.external.view": "Vaata",
-  "page.external.previewBanner": "See leht on privaatne. Seda eelvaadet näevad ainult selle lehe liikmed ja ChoralLibi meeskond.",
+  "page.external.previewBanner": "See leht on privaatne. Seda eelvaadet näevad ainult selle lehe liikmed.",
   "page.external.preview.unpublished": "See leht pole avaldatud",
   "pages.entityType.choir": "Koor",
   "pages.entityType.artist": "Esitaja",
