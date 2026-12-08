@@ -777,7 +777,7 @@
   "pages.external.empty": "No official pages yet. You can request an official page from the choir, artist, composer, or lyricist detail pages.",
   "pages.external.viewPublic": "View public page",
   "pages.external.view": "View",
-  "page.external.previewBanner": "This page is private. Only members of this page and the ChoralLib team can see this preview.",
+  "page.external.previewBanner": "This page is private. Only members of this page can see this preview.",
   "page.external.preview.unpublished": "This page is not published",
   "pages.entityType.choir": "Choir",
   "pages.entityType.artist": "Artist",
