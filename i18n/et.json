@@ -1676,7 +1676,7 @@
   "tickets.staff.conflicts": "Võrguühenduseta skannitud piletid, mille sissepääsu server ei kinnitanud",
   "tickets.staff.offlineNote": "Kuni see leht on avatud, saate skannimist jätkata ka ilma ühenduseta (piletite nimekiri on salvestatud selles seadmes). Kui avate lehe uuesti kohas, kus levi pole, ei saa seda laadida, seega avage see kohas, kus ühendus on olemas. Sissepääsud saadetakse, kui olete taas võrgus. Võrguühenduseta ei saa te teada, kas sama piletit on skannitud mõnes teises seadmes.",
   "tickets.staffLinks.title": "Töötajate lingid sissepääsu kontrolliks",
-  "tickets.staffLinks.description": "Andke see link vastuvõtu töötajatele. Nad saavad QR-koode skannida ja sissepääsu kinnitada ilma sisse logimata. Töötajad näevad ainult nimesid (kui ostja on nõustunud), piletitüüpe ja piletite numbreid, mitte e-posti aadresse. Lingid kehtivad kontserdile järgneva päevani.",
+  "tickets.staffLinks.description": "Andke see link vastuvõtu töötajatele. Nad saavad QR-koode skannida ja sissepääsu kinnitada ilma sisse logimata. Töötajad näevad ainult nimesid, piletitüüpe ja piletite numbreid, mitte e-posti aadresse. Lingid kehtivad kontserdile järgneva päevani.",
   "tickets.staffLinks.label": "Lingi nimi",
   "tickets.staffLinks.labelPlaceholder": "Vastuvõtt A jne",
   "tickets.staffLinks.create": "Loo",

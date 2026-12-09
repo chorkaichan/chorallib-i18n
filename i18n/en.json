@@ -1676,7 +1676,7 @@
   "tickets.staff.conflicts": "Tickets scanned while offline that the server did not check in",
   "tickets.staff.offlineNote": "As long as this page stays open, you can keep scanning without a connection (the ticket list is saved on this device). If you reopen the page where there is no signal, it can't load, so open it where you have a connection. Check-ins are sent once you are online. While offline, you cannot tell if the same ticket was scanned on another device.",
   "tickets.staffLinks.title": "Staff links for entry check",
-  "tickets.staffLinks.description": "Give this link to reception staff. They can scan QR codes and check people in without logging in. Staff see only names (when the purchaser agreed), ticket types and ticket numbers, not email addresses. Links are valid until the day after the performance.",
+  "tickets.staffLinks.description": "Give this link to reception staff. They can scan QR codes and check people in without logging in. Staff see only names, ticket types and ticket numbers, not email addresses. Links are valid until the day after the performance.",
   "tickets.staffLinks.label": "Link name",
   "tickets.staffLinks.labelPlaceholder": "Reception A, etc.",
   "tickets.staffLinks.create": "Create",

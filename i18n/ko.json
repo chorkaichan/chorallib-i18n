@@ -1676,7 +1676,7 @@
   "tickets.staff.conflicts": "오프라인 중에 스캔한 티켓 중 서버가 입장 처리하지 않은 티켓",
   "tickets.staff.offlineNote": "이 페이지를 열어 두면 연결이 없는 동안에도 스캔할 수 있습니다(티켓 목록은 이 단말에 저장됩니다). 신호가 없는 곳에서 페이지를 다시 열면 표시되지 않으므로, 연결이 되는 곳에서 미리 열어 두세요. 입장 기록은 연결되면 전송됩니다. 오프라인 중에는 같은 티켓이 다른 단말에서 스캔되어도 알 수 없습니다.",
   "tickets.staffLinks.title": "입장 확인용 스태프 링크",
-  "tickets.staffLinks.description": "접수처 스태프에게 전달하는 링크입니다. 로그인 없이 QR 코드를 스캔하고 입장 처리를 할 수 있습니다. 스태프에게는 이름(구매자가 동의한 경우에만), 티켓 종류, 티켓 번호만 보이며 이메일 주소는 보이지 않습니다. 유효 기간은 공연 다음 날까지입니다.",
+  "tickets.staffLinks.description": "접수처 스태프에게 전달하는 링크입니다. 로그인 없이 QR 코드를 스캔하고 입장 처리를 할 수 있습니다. 스태프에게는 이름, 티켓 종류, 티켓 번호만 보이며 이메일 주소는 보이지 않습니다. 유효 기간은 공연 다음 날까지입니다.",
   "tickets.staffLinks.label": "링크 이름",
   "tickets.staffLinks.labelPlaceholder": "예: 접수처 A",
   "tickets.staffLinks.create": "발급",
