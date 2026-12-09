@@ -948,6 +948,7 @@
   "page.external.edit.members.removeConfirm": "Möchten Sie dieses Mitglied wirklich entfernen?",
   "page.external.edit.members.transfer": "Eigentümerschaft übertragen",
   "page.external.edit.members.transferConfirm": "Möchten Sie die Eigentümerschaft wirklich an dieses Mitglied übertragen?\nNach der Übertragung werden einige Admin-Funktionen wie Mitgliederverwaltung, Abrechnung und Seitenlöschung in Ihrem Konto ausgeblendet und vom neuen Eigentümer kontrolliert.",
+  "page.external.edit.members.transferError": "Die Eigentümerschaft konnte nicht übertragen werden. Bitte laden Sie die Seite neu und versuchen Sie es erneut.",
   "page.external.edit.members.pendingInvitations": "Ausstehende Einladungen",
   "page.external.edit.members.cancelInvitation": "Einladung zurückziehen",
   "page.external.edit.members.invitedBy": "Eingeladen von {name}",

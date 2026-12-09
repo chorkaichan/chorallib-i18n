@@ -948,6 +948,7 @@
   "page.external.edit.members.removeConfirm": "このメンバーを削除しますか？",
   "page.external.edit.members.transfer": "オーナー権限を移譲",
   "page.external.edit.members.transferConfirm": "このメンバーにオーナー権限を移譲しますか？\n移譲後、あなたの管理タブではメンバー管理・お支払い・ページ削除などの一部機能が非表示になり、新しいオーナーに管理権限が移ります。",
+  "page.external.edit.members.transferError": "オーナー権限を移譲できませんでした。ページを再読み込みして、もう一度お試しください。",
   "page.external.edit.members.pendingInvitations": "保留中の招待",
   "page.external.edit.members.cancelInvitation": "招待を取り消し",
   "page.external.edit.members.invitedBy": "{name} が招待",

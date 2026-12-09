@@ -948,6 +948,7 @@
   "page.external.edit.members.removeConfirm": "Kas soovite kindlasti selle liikme eemaldada?",
   "page.external.edit.members.transfer": "Anna omandiõigus üle",
   "page.external.edit.members.transferConfirm": "Kas soovite kindlasti sellele liikmele omandiõiguse üle anda?\nPärast üleandmist peidetakse teie kontolt osa haldusfunktsioone, nagu liikmete haldus, arveldus ja lehe kustutamine, ning neid haldab uus omanik.",
+  "page.external.edit.members.transferError": "Omandiõigust ei õnnestunud üle anda. Laadige leht uuesti ja proovige uuesti.",
   "page.external.edit.members.pendingInvitations": "Ootel kutsed",
   "page.external.edit.members.cancelInvitation": "Tühista kutse",
   "page.external.edit.members.invitedBy": "Kutsus {name}",
