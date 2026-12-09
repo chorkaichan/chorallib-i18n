@@ -1676,7 +1676,7 @@
   "tickets.staff.conflicts": "Offline gescannte Tickets, die der Server nicht eingecheckt hat",
   "tickets.staff.offlineNote": "Solange diese Seite geöffnet bleibt, kannst du auch ohne Verbindung weiter scannen (die Ticketliste wird auf diesem Gerät gespeichert). Wenn du die Seite ohne Empfang neu öffnest, kann sie nicht geladen werden – öffne sie daher an einem Ort mit Verbindung. Check-ins werden gesendet, sobald du online bist. Offline erkennst du nicht, ob dasselbe Ticket auf einem anderen Gerät gescannt wurde.",
   "tickets.staffLinks.title": "Staff-Links für die Einlasskontrolle",
-  "tickets.staffLinks.description": "Gib diesen Link an das Personal am Einlass weiter. Damit können QR-Codes ohne Anmeldung gescannt und Gäste eingecheckt werden. Das Personal sieht nur Namen (nur mit Einwilligung der Käufer), Ticketarten und Ticketnummern, keine E-Mail-Adressen. Die Links sind bis zum Tag nach der Aufführung gültig.",
+  "tickets.staffLinks.description": "Gib diesen Link an das Personal am Einlass weiter. Damit können QR-Codes ohne Anmeldung gescannt und Gäste eingecheckt werden. Das Personal sieht nur Namen, Ticketarten und Ticketnummern, keine E-Mail-Adressen. Die Links sind bis zum Tag nach der Aufführung gültig.",
   "tickets.staffLinks.label": "Name des Links",
   "tickets.staffLinks.labelPlaceholder": "z. B. Einlass A",
   "tickets.staffLinks.create": "Erstellen",

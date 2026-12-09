@@ -1676,7 +1676,7 @@
   "tickets.staff.conflicts": "离线时扫描但服务器未完成入场处理的门票",
   "tickets.staff.offlineNote": "只要保持此页面打开，没有网络时也可以继续扫描（票务列表保存在此设备上）。如果在没有信号的地方重新打开页面，将无法显示，请在有网络的地方提前打开。入场记录会在联网后发送。离线期间，无法得知同一张票是否已在其他设备上被扫描。",
   "tickets.staffLinks.title": "入场检票的工作人员链接",
-  "tickets.staffLinks.description": "请将此链接交给接待处的工作人员。无需登录即可扫描 QR 码并办理入场。工作人员只能看到姓名（仅限购票者同意时）、票种和票号，看不到电子邮件地址。链接有效期至演出次日。",
+  "tickets.staffLinks.description": "请将此链接交给接待处的工作人员。无需登录即可扫描 QR 码并办理入场。工作人员只能看到姓名、票种和票号，看不到电子邮件地址。链接有效期至演出次日。",
   "tickets.staffLinks.label": "链接名称",
   "tickets.staffLinks.labelPlaceholder": "例如：接待处 A",
   "tickets.staffLinks.create": "生成",

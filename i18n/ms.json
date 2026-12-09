@@ -1676,7 +1676,7 @@
   "tickets.staff.conflicts": "Tiket yang dipindai semasa luar talian dan tidak didaftar masuk pelayan",
   "tickets.staff.offlineNote": "Selagi halaman ini kekal terbuka, anda boleh terus mengimbas tanpa sambungan (senarai tiket disimpan pada peranti ini). Jika anda membuka semula halaman di tempat tanpa isyarat, halaman tidak dapat dimuatkan, jadi bukalah di tempat yang ada sambungan. Rekod masuk dihantar apabila anda dalam talian. Semasa luar talian, anda tidak dapat mengetahui sama ada tiket yang sama diimbas pada peranti lain.",
   "tickets.staffLinks.title": "Pautan staf untuk semakan masuk",
-  "tickets.staffLinks.description": "Berikan pautan ini kepada staf penerimaan tetamu. Mereka boleh mengimbas kod QR dan mendaftar masuk tanpa log masuk. Staf hanya melihat nama (hanya jika pembeli bersetuju), jenis tiket dan nombor tiket, bukan alamat e-mel. Pautan sah sehingga sehari selepas persembahan.",
+  "tickets.staffLinks.description": "Berikan pautan ini kepada staf penerimaan tetamu. Mereka boleh mengimbas kod QR dan mendaftar masuk tanpa log masuk. Staf hanya melihat nama, jenis tiket dan nombor tiket, bukan alamat e-mel. Pautan sah sehingga sehari selepas persembahan.",
   "tickets.staffLinks.label": "Nama pautan",
   "tickets.staffLinks.labelPlaceholder": "Cth. Penerimaan A",
   "tickets.staffLinks.create": "Cipta",
