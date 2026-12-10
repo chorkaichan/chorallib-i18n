@@ -2096,8 +2096,6 @@
   "subscription.section.official.featureWidget": "Vidinad (lisamine oma veebisaidile)",
   "page.external.edit.widget.hint": "Kleepige manustamiskood kohta, kus teie sait lubab HTML-i lisada, näiteks WordPressi plokki „Kohandatud HTML“.\n\nMõned saidid ei luba skripte (<script>). Sel juhul lülitage enne koodi kopeerimist välja „Sobita kõrgus sisuga“.\n\nVidin näitab ChoralLibi registreeritud teavet. Kui uuendate seda ChoralLibis, jõuab muudatus vidinasse umbes tunni jooksul.",
   "tickets.transfer.start": "Anna see pilet edasi",
-  "tickets.transfer.description": "Loo link, et anda see pilet kellelegi teisele. Inimene, kes lingi avab ja selle oma ChoralLibi kontoga vastu võtab, saab pileti omanikuks. Seni saad seda piletit edasi kasutada.",
-  "tickets.transfer.create": "Loo üleandmise link",
   "tickets.transfer.recreate": "Loo uus link",
   "tickets.transfer.cancel": "Katkesta üleandmine",
   "tickets.transfer.linkReady": "Saada see link inimesele, kellele pileti annad.",

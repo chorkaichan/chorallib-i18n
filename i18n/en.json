@@ -2096,8 +2096,6 @@
   "subscription.section.official.featureWidget": "Widgets (embed on your own website)",
   "page.external.edit.widget.hint": "Paste the embed code where your site lets you add HTML, such as the \"Custom HTML\" block in WordPress.\n\nSome sites do not allow scripts (<script>). If yours does not, turn off \"Fit the height to the content\" before copying the code.\n\nThe widget shows the information registered on ChoralLib. When you update it on ChoralLib, the widget reflects the change within about an hour.",
   "tickets.transfer.start": "Transfer this ticket",
-  "tickets.transfer.description": "Create a link to give this ticket to someone else. Whoever opens the link and accepts it with their ChoralLib account becomes the holder. Until then, you can keep using this ticket.",
-  "tickets.transfer.create": "Create a transfer link",
   "tickets.transfer.recreate": "Create a new link",
   "tickets.transfer.cancel": "Stop the transfer",
   "tickets.transfer.linkReady": "Send this link to the person you are giving the ticket to.",

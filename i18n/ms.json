@@ -2096,8 +2096,6 @@
   "subscription.section.official.featureWidget": "Widget (benam dalam laman web anda sendiri)",
   "page.external.edit.widget.hint": "Tampal kod benam di tempat laman anda membenarkan HTML, contohnya blok \"HTML Tersuai\" dalam WordPress.\n\nSesetengah laman tidak membenarkan skrip (<script>). Jika begitu, matikan \"Sesuaikan ketinggian dengan kandungan\" sebelum menyalin kod.\n\nWidget memaparkan maklumat yang didaftarkan di ChoralLib. Apabila anda mengemas kininya di ChoralLib, widget akan menunjukkan perubahan dalam kira-kira sejam.",
   "tickets.transfer.start": "Pindahkan tiket ini",
-  "tickets.transfer.description": "Cipta pautan untuk memberikan tiket ini kepada orang lain. Orang yang membuka pautan dan menerimanya dengan akaun ChoralLib akan menjadi pemegang tiket. Sehingga itu, anda masih boleh menggunakan tiket ini.",
-  "tickets.transfer.create": "Cipta pautan pemindahan",
   "tickets.transfer.recreate": "Cipta pautan baharu",
   "tickets.transfer.cancel": "Batalkan pemindahan",
   "tickets.transfer.linkReady": "Hantar pautan ini kepada orang yang akan menerima tiket.",

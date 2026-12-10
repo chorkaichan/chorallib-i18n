@@ -2096,8 +2096,6 @@
   "subscription.section.official.featureWidget": "小部件（嵌入到自己的网站）",
   "page.external.edit.widget.hint": "请将嵌入代码粘贴到网站可以添加 HTML 的位置，例如 WordPress 的“自定义 HTML”区块。\n\n有些网站不允许使用脚本（<script>）。这种情况下，请先关闭“高度随内容自动调整”，再复制代码。\n\n小部件显示的是在 ChoralLib 上登记的信息。在 ChoralLib 上更新后，大约一小时内会反映到小部件中。",
   "tickets.transfer.start": "转让这张门票",
-  "tickets.transfer.description": "创建一个链接，把这张门票交给其他人。打开链接并用 ChoralLib 账号接收的人将成为门票的持有人。在对方接收之前，您仍可照常使用这张门票。",
-  "tickets.transfer.create": "创建转让链接",
   "tickets.transfer.recreate": "重新创建链接",
   "tickets.transfer.cancel": "取消转让",
   "tickets.transfer.linkReady": "请把此链接发送给您要转让门票的人。",

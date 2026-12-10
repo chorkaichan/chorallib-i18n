@@ -2096,8 +2096,6 @@
   "subscription.section.official.featureWidget": "الأدوات المضمنة (التضمين في موقعك الإلكتروني)",
   "page.external.edit.widget.hint": "الصق رمز التضمين في المكان الذي يتيح فيه موقعك إضافة HTML، مثل كتلة \"HTML مخصص\" في WordPress.\n\nبعض المواقع لا تسمح بالسكربتات (<script>). إذا كان موقعك كذلك، فأوقف خيار \"مطابقة الارتفاع مع المحتوى\" قبل نسخ الرمز.\n\nتعرض الأداة المعلومات المسجلة في ChoralLib. عند تحديثها في ChoralLib، يظهر التغيير في الأداة خلال ساعة تقريبًا.",
   "tickets.transfer.start": "نقل هذه التذكرة",
-  "tickets.transfer.description": "أنشئ رابطًا لإعطاء هذه التذكرة لشخص آخر. يصبح من يفتح الرابط ويقبله بحسابه في ChoralLib هو حامل التذكرة. وحتى ذلك الحين، يمكنك الاستمرار في استخدام هذه التذكرة.",
-  "tickets.transfer.create": "إنشاء رابط النقل",
   "tickets.transfer.recreate": "إنشاء رابط جديد",
   "tickets.transfer.cancel": "إلغاء النقل",
   "tickets.transfer.linkReady": "أرسل هذا الرابط إلى الشخص الذي ستعطيه التذكرة.",

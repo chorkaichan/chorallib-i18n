@@ -2096,8 +2096,6 @@
   "subscription.section.official.featureWidget": "Widget (sematkan di situs web Anda sendiri)",
   "page.external.edit.widget.hint": "Tempelkan kode sematan di tempat situs Anda mengizinkan HTML, misalnya blok \"HTML Khusus\" di WordPress.\n\nBeberapa situs tidak mengizinkan skrip (<script>). Jika demikian, matikan \"Sesuaikan tinggi dengan isi\" sebelum menyalin kode.\n\nWidget menampilkan informasi yang terdaftar di ChoralLib. Saat Anda memperbaruinya di ChoralLib, widget akan menampilkan perubahan dalam sekitar satu jam.",
   "tickets.transfer.start": "Alihkan tiket ini",
-  "tickets.transfer.description": "Buat tautan untuk memberikan tiket ini kepada orang lain. Orang yang membuka tautan dan menerimanya dengan akun ChoralLib akan menjadi pemegang tiket. Sampai saat itu, Anda masih dapat menggunakan tiket ini.",
-  "tickets.transfer.create": "Buat tautan pengalihan",
   "tickets.transfer.recreate": "Buat tautan baru",
   "tickets.transfer.cancel": "Batalkan pengalihan",
   "tickets.transfer.linkReady": "Kirim tautan ini kepada orang yang akan menerima tiket.",

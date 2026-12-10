@@ -2096,8 +2096,6 @@
   "subscription.section.official.featureWidget": "ウィジェット（自分のサイトへの埋め込み）",
   "page.external.edit.widget.hint": "埋め込みコードは、サイトの HTML を書ける場所に貼り付けてください。WordPress なら「カスタム HTML」ブロックが使えます。\n\nサイトによってはスクリプト（<script>）を貼れません。その場合は「高さを中身に合わせる」を外してから、コードをコピーしてください。\n\nウィジェットには、ChoralLib に登録されている情報が表示されます。ChoralLib で情報を更新すると、1 時間ほどでウィジェットにも反映されます。",
   "tickets.transfer.start": "このチケットを譲る",
-  "tickets.transfer.description": "チケットを譲る相手に渡すリンクを作ります。リンクを開いて ChoralLib のアカウントで受け取った人が、このチケットの持ち主になります。受け取られるまではこのチケットをそのまま使えます。",
-  "tickets.transfer.create": "譲渡のリンクを作る",
   "tickets.transfer.recreate": "リンクを作り直す",
   "tickets.transfer.cancel": "譲渡をやめる",
   "tickets.transfer.linkReady": "このリンクを、チケットを譲る相手に送ってください。",
