@@ -2110,6 +2110,7 @@
   "tickets.survey.error.duplicateOption": "Ada pilihan yang sama",
   "tickets.survey.error.limit": "Jumlah pertanyaan sudah mencapai batas",
   "tickets.survey.error.canceled": "Survei acara yang dibatalkan tidak dapat diubah",
+  "tickets.survey.error.reload": "Pertanyaan tidak dapat disimpan. Muat ulang halaman lalu coba lagi",
   "embed.unavailable": "Widget ini tidak tersedia.",
   "embed.viewOnChoralLib": "Lihat di ChoralLib",
   "embed.pagination": "Halaman",

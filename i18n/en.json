@@ -2110,6 +2110,7 @@
   "tickets.survey.error.duplicateOption": "The same option appears more than once",
   "tickets.survey.error.limit": "You have reached the maximum number of questions",
   "tickets.survey.error.canceled": "You cannot change the survey of a canceled event",
+  "tickets.survey.error.reload": "The question could not be saved. Reload the page and try again",
   "embed.unavailable": "This widget is not available.",
   "embed.viewOnChoralLib": "View on ChoralLib",
   "embed.pagination": "Pages",

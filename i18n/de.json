@@ -2110,6 +2110,7 @@
   "tickets.survey.error.duplicateOption": "Dieselbe Option kommt mehrfach vor",
   "tickets.survey.error.limit": "Die maximale Anzahl an Fragen ist erreicht",
   "tickets.survey.error.canceled": "Die Umfrage einer abgesagten Veranstaltung kann nicht geändert werden",
+  "tickets.survey.error.reload": "Die Frage konnte nicht gespeichert werden. Lade die Seite neu und versuche es erneut",
   "embed.unavailable": "Dieses Widget ist nicht verfügbar.",
   "embed.viewOnChoralLib": "Auf ChoralLib ansehen",
   "embed.pagination": "Seiten",

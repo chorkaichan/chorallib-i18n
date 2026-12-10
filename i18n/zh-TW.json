@@ -2110,6 +2110,7 @@
   "tickets.survey.error.duplicateOption": "有重複的選項",
   "tickets.survey.error.limit": "問題數量已達上限",
   "tickets.survey.error.canceled": "已取消的活動無法修改問卷",
+  "tickets.survey.error.reload": "無法儲存問題。請重新載入頁面後再試",
   "embed.unavailable": "此小工具無法顯示。",
   "embed.viewOnChoralLib": "在 ChoralLib 上檢視",
   "embed.pagination": "分頁",

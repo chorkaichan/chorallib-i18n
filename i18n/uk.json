@@ -2110,6 +2110,7 @@
   "tickets.survey.error.duplicateOption": "Той самий варіант повторюється",
   "tickets.survey.error.limit": "Досягнуто максимальної кількості запитань",
   "tickets.survey.error.canceled": "Не можна змінити опитування скасованої події",
+  "tickets.survey.error.reload": "Не вдалося зберегти запитання. Перезавантажте сторінку та спробуйте ще раз",
   "embed.unavailable": "Цей віджет недоступний.",
   "embed.viewOnChoralLib": "Переглянути на ChoralLib",
   "embed.pagination": "Сторінки",

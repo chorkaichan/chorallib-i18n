@@ -2110,6 +2110,7 @@
   "tickets.survey.error.duplicateOption": "Sama valik esineb mitu korda",
   "tickets.survey.error.limit": "Küsimuste arvu ülempiir on täis",
   "tickets.survey.error.canceled": "Tühistatud ürituse küsitlust ei saa muuta",
+  "tickets.survey.error.reload": "Küsimust ei õnnestunud salvestada. Laadi leht uuesti ja proovi uuesti",
   "embed.unavailable": "See vidin ei ole saadaval.",
   "embed.viewOnChoralLib": "Vaata ChoralLibis",
   "embed.pagination": "Lehed",

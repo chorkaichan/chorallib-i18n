@@ -2110,6 +2110,7 @@
   "tickets.survey.error.duplicateOption": "يتكرر الخيار نفسه أكثر من مرة",
   "tickets.survey.error.limit": "وصلت إلى الحد الأقصى لعدد الأسئلة",
   "tickets.survey.error.canceled": "لا يمكن تغيير استبيان فعالية ملغاة",
+  "tickets.survey.error.reload": "تعذّر حفظ السؤال. أعد تحميل الصفحة وحاول مرة أخرى",
   "embed.unavailable": "هذه الأداة غير متاحة.",
   "embed.viewOnChoralLib": "العرض على ChoralLib",
   "embed.pagination": "الصفحات",

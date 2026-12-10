@@ -2110,6 +2110,7 @@
   "tickets.survey.error.duplicateOption": "Hay opciones repetidas",
   "tickets.survey.error.limit": "Has alcanzado el número máximo de preguntas",
   "tickets.survey.error.canceled": "No se puede cambiar la encuesta de un evento cancelado",
+  "tickets.survey.error.reload": "No se pudo guardar la pregunta. Vuelve a cargar la página e inténtalo de nuevo",
   "embed.unavailable": "Este widget no está disponible.",
   "embed.viewOnChoralLib": "Ver en ChoralLib",
   "embed.pagination": "Páginas",

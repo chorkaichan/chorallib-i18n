@@ -2110,6 +2110,7 @@
   "tickets.survey.error.duplicateOption": "同じ選択肢が重なっています",
   "tickets.survey.error.limit": "質問の数が上限に達しました",
   "tickets.survey.error.canceled": "中止したイベントのアンケートは変えられません",
+  "tickets.survey.error.reload": "質問を保存できませんでした。ページを読み込み直してから、もう一度お試しください",
   "embed.unavailable": "このウィジェットは表示できません",
   "embed.viewOnChoralLib": "ChoralLib で見る",
   "embed.pagination": "ページ",

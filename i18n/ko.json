@@ -2110,6 +2110,7 @@
   "tickets.survey.error.duplicateOption": "같은 선택지가 중복되어 있습니다",
   "tickets.survey.error.limit": "질문 수가 상한에 도달했습니다",
   "tickets.survey.error.canceled": "취소된 이벤트의 설문은 변경할 수 없습니다",
+  "tickets.survey.error.reload": "질문을 저장하지 못했습니다. 페이지를 새로고침한 후 다시 시도해 주세요",
   "embed.unavailable": "이 위젯은 표시할 수 없습니다.",
   "embed.viewOnChoralLib": "ChoralLib에서 보기",
   "embed.pagination": "페이지",

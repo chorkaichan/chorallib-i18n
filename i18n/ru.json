@@ -2110,6 +2110,7 @@
   "tickets.survey.error.duplicateOption": "Один и тот же вариант повторяется",
   "tickets.survey.error.limit": "Достигнуто максимальное число вопросов",
   "tickets.survey.error.canceled": "Нельзя изменить опрос отменённого мероприятия",
+  "tickets.survey.error.reload": "Не удалось сохранить вопрос. Перезагрузите страницу и попробуйте снова",
   "embed.unavailable": "Этот виджет недоступен.",
   "embed.viewOnChoralLib": "Смотреть на ChoralLib",
   "embed.pagination": "Страницы",
