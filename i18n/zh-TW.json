@@ -948,6 +948,7 @@
   "page.external.edit.members.removeConfirm": "確認移除此成員？",
   "page.external.edit.members.transfer": "轉讓擁有權",
   "page.external.edit.members.transferConfirm": "確認將擁有權轉讓給此成員？\n轉讓後，成員管理、帳單和頁面刪除等管理功能將從您的帳號中隱藏，由新擁有者管理。",
+  "page.external.edit.members.transferError": "無法轉讓擁有權。請重新整理頁面後再試一次。",
   "page.external.edit.members.pendingInvitations": "待處理的邀請",
   "page.external.edit.members.cancelInvitation": "取消邀請",
   "page.external.edit.members.invitedBy": "由 {name} 邀請",

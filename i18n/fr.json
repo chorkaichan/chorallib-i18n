@@ -948,6 +948,7 @@
   "page.external.edit.members.removeConfirm": "Voulez-vous vraiment supprimer ce membre ?",
   "page.external.edit.members.transfer": "Transférer la propriété",
   "page.external.edit.members.transferConfirm": "Voulez-vous vraiment transférer la propriété à ce membre ?\nAprès le transfert, certaines fonctions d'administration comme la gestion des membres, la facturation et la suppression de page seront masquées de votre compte et contrôlées par le nouveau propriétaire.",
+  "page.external.edit.members.transferError": "Impossible de transférer la propriété. Veuillez recharger la page et réessayer.",
   "page.external.edit.members.pendingInvitations": "Invitations en attente",
   "page.external.edit.members.cancelInvitation": "Annuler l'invitation",
   "page.external.edit.members.invitedBy": "Invité par {name}",

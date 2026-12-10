@@ -948,6 +948,7 @@
   "page.external.edit.members.removeConfirm": "Are you sure you want to remove this member?",
   "page.external.edit.members.transfer": "Transfer Ownership",
   "page.external.edit.members.transferConfirm": "Are you sure you want to transfer ownership to this member?\nAfter the transfer, some admin features such as member management, billing, and page deletion will be hidden from your account and controlled by the new owner.",
+  "page.external.edit.members.transferError": "Could not transfer ownership. Please reload the page and try again.",
   "page.external.edit.members.pendingInvitations": "Pending Invitations",
   "page.external.edit.members.cancelInvitation": "Cancel Invitation",
   "page.external.edit.members.invitedBy": "Invited by {name}",

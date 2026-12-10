@@ -948,6 +948,7 @@
   "page.external.edit.members.removeConfirm": "هل أنت متأكد من إزالة هذا العضو؟",
   "page.external.edit.members.transfer": "نقل الملكية",
   "page.external.edit.members.transferConfirm": "هل أنت متأكد من نقل الملكية إلى هذا العضو؟\nبعد النقل، ستُخفى بعض وظائف الإدارة مثل إدارة الأعضاء والفوترة وحذف الصفحة من حسابك وسيتحكم بها المالك الجديد.",
+  "page.external.edit.members.transferError": "تعذّر نقل الملكية. يُرجى إعادة تحميل الصفحة والمحاولة مرة أخرى.",
   "page.external.edit.members.pendingInvitations": "الدعوات المعلقة",
   "page.external.edit.members.cancelInvitation": "إلغاء الدعوة",
   "page.external.edit.members.invitedBy": "بدعوة من {name}",

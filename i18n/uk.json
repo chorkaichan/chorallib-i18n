@@ -948,6 +948,7 @@
   "page.external.edit.members.removeConfirm": "Ви впевнені, що хочете видалити цього учасника?",
   "page.external.edit.members.transfer": "Передати право власності",
   "page.external.edit.members.transferConfirm": "Ви впевнені, що хочете передати право власності цьому учаснику?\nПісля передачі деякі функції адміністратора, такі як керування учасниками, оплата та видалення сторінки, будуть приховані з вашого облікового запису та перейдуть до нового власника.",
+  "page.external.edit.members.transferError": "Не вдалося передати право власності. Оновіть сторінку та спробуйте ще раз.",
   "page.external.edit.members.pendingInvitations": "Очікувані запрошення",
   "page.external.edit.members.cancelInvitation": "Скасувати запрошення",
   "page.external.edit.members.invitedBy": "Запросив: {name}",

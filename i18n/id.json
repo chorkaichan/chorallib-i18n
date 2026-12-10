@@ -948,6 +948,7 @@
   "page.external.edit.members.removeConfirm": "Apakah Anda yakin ingin menghapus anggota ini?",
   "page.external.edit.members.transfer": "Transfer Kepemilikan",
   "page.external.edit.members.transferConfirm": "Apakah Anda yakin ingin mentransfer kepemilikan ke anggota ini?\nSetelah transfer, beberapa fitur admin seperti manajemen anggota, tagihan, dan penghapusan halaman akan disembunyikan dari akun Anda dan dikendalikan oleh pemilik baru.",
+  "page.external.edit.members.transferError": "Tidak dapat mentransfer kepemilikan. Muat ulang halaman, lalu coba lagi.",
   "page.external.edit.members.pendingInvitations": "Undangan Menunggu",
   "page.external.edit.members.cancelInvitation": "Batalkan Undangan",
   "page.external.edit.members.invitedBy": "Diundang oleh {name}",

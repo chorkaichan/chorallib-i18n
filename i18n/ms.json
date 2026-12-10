@@ -948,6 +948,7 @@
   "page.external.edit.members.removeConfirm": "Adakah anda pasti mahu membuang ahli ini?",
   "page.external.edit.members.transfer": "Pindah Hak Milik",
   "page.external.edit.members.transferConfirm": "Adakah anda pasti mahu memindahkan hak milik kepada ahli ini?\nSelepas pemindahan, beberapa ciri pentadbir seperti pengurusan ahli, bil, dan pemadaman halaman akan disembunyikan dari akaun anda dan dikawal oleh pemilik baharu.",
+  "page.external.edit.members.transferError": "Tidak dapat memindahkan hak milik. Sila muat semula halaman dan cuba lagi.",
   "page.external.edit.members.pendingInvitations": "Jemputan Menunggu",
   "page.external.edit.members.cancelInvitation": "Batalkan Jemputan",
   "page.external.edit.members.invitedBy": "Dijemput oleh {name}",

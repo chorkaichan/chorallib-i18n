@@ -948,6 +948,7 @@
   "page.external.edit.members.removeConfirm": "确认移除此成员？",
   "page.external.edit.members.transfer": "转让所有权",
   "page.external.edit.members.transferConfirm": "确认将所有权转让给此成员？\n转让后，成员管理、账单和页面删除等管理功能将从您的账号中隐藏，由新所有者管理。",
+  "page.external.edit.members.transferError": "无法转让所有权。请刷新页面后重试。",
   "page.external.edit.members.pendingInvitations": "待处理的邀请",
   "page.external.edit.members.cancelInvitation": "取消邀请",
   "page.external.edit.members.invitedBy": "由 {name} 邀请",

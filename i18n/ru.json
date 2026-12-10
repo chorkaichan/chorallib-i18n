@@ -948,6 +948,7 @@
   "page.external.edit.members.removeConfirm": "Вы уверены, что хотите удалить этого участника?",
   "page.external.edit.members.transfer": "Передать владение",
   "page.external.edit.members.transferConfirm": "Вы уверены, что хотите передать владение этому участнику?\nПосле передачи некоторые функции администратора, такие как управление участниками, оплата и удаление страницы, будут скрыты из вашего аккаунта и перейдут к новому владельцу.",
+  "page.external.edit.members.transferError": "Не удалось передать владение. Обновите страницу и попробуйте ещё раз.",
   "page.external.edit.members.pendingInvitations": "Ожидающие приглашения",
   "page.external.edit.members.cancelInvitation": "Отменить приглашение",
   "page.external.edit.members.invitedBy": "Приглашён: {name}",
