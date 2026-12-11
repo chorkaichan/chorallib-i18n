@@ -2259,7 +2259,7 @@
   "tickets.staffFallback.loading": "加载中",
   "tickets.staffFallback.unavailable": "无法加载门票列表。备用列表从演出前一天开始准备。请检查网络后重新打开，或联系主办方。",
   "tickets.staffLinks.fallbackTitle": "故障时的备用链接",
-  "tickets.staffLinks.fallbackNote": "当因 ChoralLib 服务器故障无法打开上方链接时使用。备用页面位于另一个云平台，使用从演出前一天开始每 5 分钟更新的门票列表进行入场确认。请与上方链接一起交给工作人员。",
+  "tickets.staffLinks.fallbackNote": "当因 ChoralLib 服务器故障无法打开上方链接时使用。可以在另一个云平台上的备用页面继续进行入场确认。请与上方链接一起交给工作人员。",
   "tickets.staffLinks.fallbackCopy": "复制备用链接",
   "tickets.staffLinks.sharedDescription": "这是交给接待人员的链接。每场演出一个链接，无需登录即可扫描二维码并办理入场。工作人员只能看到姓名、票种和票号，看不到电子邮件地址。演出前一天，我们会通过电子邮件把此链接和备用链接发送给页面成员。有效期至演出次日。",
   "tickets.staffLinks.show": "显示链接",

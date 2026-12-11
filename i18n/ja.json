@@ -2259,7 +2259,7 @@
   "tickets.staffFallback.loading": "読み込み中",
   "tickets.staffFallback.unavailable": "チケットの一覧を読み込めませんでした。予備の一覧は公演の前日から用意します。電波を確かめて開き直すか、主催者に確認してください。",
   "tickets.staffLinks.fallbackTitle": "障害のときの予備のリンク",
-  "tickets.staffLinks.fallbackNote": "ChoralLib のサーバーの障害で上のリンクを開けないときに使います。別のクラウドに置いた予備の画面で、公演の前日から 5 分ごとに更新するチケットの一覧を使って入場確認ができます。上のリンクと一緒にスタッフに渡してください。",
+  "tickets.staffLinks.fallbackNote": "ChoralLib のサーバーの障害で上のリンクを開けないときに使います。別のクラウドに置いた予備の画面で入場確認ができます。上のリンクと一緒にスタッフに渡してください。",
   "tickets.staffLinks.fallbackCopy": "予備のリンクをコピー",
   "tickets.staffLinks.sharedDescription": "受付のスタッフに渡すリンクです。公演ごとに 1 つで、ログインせずに QR コードの読み取りと入場処理ができます。スタッフには氏名・券種・チケット番号だけが見え、メールアドレスは見えません。開演の前日に、このリンクと予備のリンクをページのメンバーにメールでお送りします。有効期限は公演の翌日までです。",
   "tickets.staffLinks.show": "リンクを表示する",

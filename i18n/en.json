@@ -2259,7 +2259,7 @@
   "tickets.staffFallback.loading": "Loading",
   "tickets.staffFallback.unavailable": "The ticket list could not be loaded. The backup list is prepared from the day before the event. Check your connection and reopen the page, or ask the organizer.",
   "tickets.staffLinks.fallbackTitle": "Backup link for outages",
-  "tickets.staffLinks.fallbackNote": "Use this when the link above cannot be opened because of a ChoralLib server outage. The backup page is hosted on a different cloud and checks tickets against a list updated every 5 minutes from the day before the event. Give it to your staff together with the link above.",
+  "tickets.staffLinks.fallbackNote": "Use this when the link above cannot be opened because of a ChoralLib server outage. Staff can keep checking people in on a backup page hosted on a different cloud. Give it to your staff together with the link above.",
   "tickets.staffLinks.fallbackCopy": "Copy backup link",
   "tickets.staffLinks.sharedDescription": "Give this link to reception staff. There is one link per performance, and staff can scan QR codes and check people in without logging in. Staff see only names, ticket types and ticket numbers, not email addresses. The day before the performance, we email this link and the backup link to the members of your page. The link is valid until the day after the performance.",
   "tickets.staffLinks.show": "Show link",

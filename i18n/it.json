@@ -2259,7 +2259,7 @@
   "tickets.staffFallback.loading": "Caricamento",
   "tickets.staffFallback.unavailable": "Impossibile caricare l’elenco dei biglietti. L’elenco di riserva viene preparato dal giorno prima dell’evento. Controlla la connessione e riapri la pagina, oppure chiedi all’organizzatore.",
   "tickets.staffLinks.fallbackTitle": "Link di riserva in caso di guasto",
-  "tickets.staffLinks.fallbackNote": "Usalo quando il link qui sopra non si apre per un guasto ai server di ChoralLib. La pagina di riserva si trova su un altro cloud e controlla i biglietti con un elenco aggiornato ogni 5 minuti dal giorno prima dell’evento. Consegnalo allo staff insieme al link qui sopra.",
+  "tickets.staffLinks.fallbackNote": "Usalo quando il link qui sopra non si apre per un guasto ai server di ChoralLib. Permette di continuare a controllare i biglietti su una pagina di riserva ospitata su un altro cloud. Consegnalo allo staff insieme al link qui sopra.",
   "tickets.staffLinks.fallbackCopy": "Copia il link di riserva",
   "tickets.staffLinks.sharedDescription": "Dai questo link al personale all'ingresso. C'è un link per ogni spettacolo e permette di scansionare i codici QR e registrare gli ingressi senza accedere. Il personale vede solo nomi, tipi di biglietto e numeri di biglietto, non gli indirizzi email. Il giorno prima dello spettacolo inviamo questo link e il link di riserva via email ai membri della tua pagina. Il link è valido fino al giorno dopo lo spettacolo.",
   "tickets.staffLinks.show": "Mostra link",

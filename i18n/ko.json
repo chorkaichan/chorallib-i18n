@@ -2259,7 +2259,7 @@
   "tickets.staffFallback.loading": "불러오는 중",
   "tickets.staffFallback.unavailable": "티켓 목록을 불러오지 못했습니다. 예비 목록은 공연 전날부터 준비됩니다. 연결을 확인하고 다시 열거나 주최자에게 문의하세요.",
   "tickets.staffLinks.fallbackTitle": "장애 시 예비 링크",
-  "tickets.staffLinks.fallbackNote": "ChoralLib 서버 장애로 위 링크가 열리지 않을 때 사용합니다. 예비 화면은 다른 클라우드에 있으며, 공연 전날부터 5분마다 갱신되는 티켓 목록으로 입장을 확인할 수 있습니다. 위 링크와 함께 스태프에게 전달하세요.",
+  "tickets.staffLinks.fallbackNote": "ChoralLib 서버 장애로 위 링크가 열리지 않을 때 사용합니다. 다른 클라우드에 있는 예비 화면에서 입장을 확인할 수 있습니다. 위 링크와 함께 스태프에게 전달하세요.",
   "tickets.staffLinks.fallbackCopy": "예비 링크 복사",
   "tickets.staffLinks.sharedDescription": "접수 스태프에게 전달하는 링크입니다. 공연마다 하나이며, 로그인하지 않고 QR 코드를 읽고 입장 처리를 할 수 있습니다. 스태프에게는 이름·티켓 종류·티켓 번호만 보이고 이메일 주소는 보이지 않습니다. 공연 전날에 이 링크와 예비 링크를 페이지 멤버에게 이메일로 보내 드립니다. 유효 기간은 공연 다음 날까지입니다.",
   "tickets.staffLinks.show": "링크 표시",

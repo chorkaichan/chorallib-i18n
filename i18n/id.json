@@ -2259,7 +2259,7 @@
   "tickets.staffFallback.loading": "Memuat",
   "tickets.staffFallback.unavailable": "Daftar tiket tidak bisa dimuat. Daftar cadangan disiapkan mulai sehari sebelum acara. Periksa koneksi lalu buka ulang halaman, atau tanyakan kepada penyelenggara.",
   "tickets.staffLinks.fallbackTitle": "Tautan cadangan saat gangguan",
-  "tickets.staffLinks.fallbackNote": "Gunakan ini jika tautan di atas tidak bisa dibuka karena gangguan server ChoralLib. Halaman cadangan berada di cloud lain dan memeriksa tiket dengan daftar yang diperbarui setiap 5 menit mulai sehari sebelum acara. Berikan kepada staf bersama tautan di atas.",
+  "tickets.staffLinks.fallbackNote": "Gunakan ini jika tautan di atas tidak bisa dibuka karena gangguan server ChoralLib. Pemeriksaan tiket bisa dilanjutkan di halaman cadangan yang berada di cloud lain. Berikan kepada staf bersama tautan di atas.",
   "tickets.staffLinks.fallbackCopy": "Salin tautan cadangan",
   "tickets.staffLinks.sharedDescription": "Berikan tautan ini kepada staf penerima tamu. Ada satu tautan untuk setiap pertunjukan, dan staf dapat memindai kode QR serta mencatat kedatangan tanpa masuk akun. Staf hanya melihat nama, jenis tiket, dan nomor tiket, bukan alamat email. Sehari sebelum pertunjukan, kami mengirim tautan ini dan tautan cadangan melalui email kepada anggota halaman Anda. Tautan berlaku sampai sehari setelah pertunjukan.",
   "tickets.staffLinks.show": "Tampilkan tautan",
