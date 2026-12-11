@@ -1676,7 +1676,7 @@
   "tickets.staff.result.canceled": "Tiket telah dibatalkan",
   "tickets.staff.result.undone": "Check-in ini telah dibatalkan",
   "tickets.staff.conflicts": "Tiket yang dipindai saat offline dan tidak di-check-in server",
-  "tickets.staff.offlineNote": "Selama halaman ini tetap terbuka, Anda dapat terus memindai tanpa koneksi (daftar tiket disimpan di perangkat ini). Jika halaman dibuka ulang di tempat tanpa sinyal, halaman tidak dapat dimuat, jadi bukalah di tempat yang ada koneksi. Catatan masuk dikirim setelah online. Saat offline, Anda tidak dapat mengetahui apakah tiket yang sama dipindai di perangkat lain.",
+  "tickets.staff.offlineNote": "Anda tetap bisa memindai tanpa koneksi (daftar tiket disimpan di perangkat ini). Halaman yang pernah dibuka di perangkat ini bisa dibuka lagi tanpa koneksi. Buka halaman ini pertama kali di tempat yang ada sinyal. Data masuk dikirim saat Anda kembali online. Saat offline, Anda tidak bisa tahu apakah tiket yang sama sudah dipindai di perangkat lain.",
   "tickets.staffLinks.title": "Tautan staf untuk cek masuk",
   "tickets.staffLinks.description": "Berikan tautan ini kepada staf resepsi. Mereka dapat memindai kode QR dan mencatat kehadiran tanpa login. Staf hanya melihat nama, jenis tiket, dan nomor tiket, bukan alamat email. Tautan berlaku sampai sehari setelah pertunjukan.",
   "tickets.staffLinks.label": "Nama tautan",
@@ -2146,5 +2146,13 @@
   "tickets.transfer.organizer.disabled": "Pengalihan tiket dinonaktifkan untuk acara ini.",
   "tickets.transfer.organizer.description": "Saat tiket dialihkan, kode QR-nya berubah dan pemegang sebelumnya tidak dapat menggunakannya lagi. Pengembalian dana diberikan kepada orang yang pertama kali membeli tiket.",
   "tickets.transfer.organizer.disable": "Nonaktifkan pengalihan",
-  "tickets.transfer.organizer.enable": "Terima pengalihan"
+  "tickets.transfer.organizer.enable": "Terima pengalihan",
+  "tickets.staff.fallbackNote": "Jika halaman ini tidak bisa dibuka karena gangguan server ChoralLib, Anda bisa memakai halaman cadangan.",
+  "tickets.staff.fallbackLink": "Buka halaman cadangan",
+  "tickets.staff.snapshotNotice": "Server ChoralLib tidak bisa dihubungi, jadi tiket diperiksa dengan daftar cadangan per {time}. Tiket yang dibeli setelah itu dan data masuk di perangkat lain tidak ada di daftar ini. Data masuk dikirim saat server bisa dihubungi lagi.",
+  "tickets.staffFallback.loading": "Memuat",
+  "tickets.staffFallback.unavailable": "Daftar tiket tidak bisa dimuat. Daftar cadangan disiapkan mulai sehari sebelum acara. Periksa koneksi lalu buka ulang halaman, atau tanyakan kepada penyelenggara.",
+  "tickets.staffLinks.fallbackTitle": "Tautan cadangan saat gangguan",
+  "tickets.staffLinks.fallbackNote": "Gunakan ini jika tautan di atas tidak bisa dibuka karena gangguan server ChoralLib. Halaman cadangan berada di cloud lain dan memeriksa tiket dengan daftar yang diperbarui setiap 5 menit mulai sehari sebelum acara. Berikan kepada staf bersama tautan di atas.",
+  "tickets.staffLinks.fallbackCopy": "Salin tautan cadangan"
 }

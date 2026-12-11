@@ -1676,7 +1676,7 @@
   "tickets.staff.result.canceled": "Biglietto annullato",
   "tickets.staff.result.undone": "Questo ingresso è stato annullato",
   "tickets.staff.conflicts": "Biglietti scansionati offline che il server non ha registrato",
-  "tickets.staff.offlineNote": "Finché questa pagina resta aperta, puoi continuare a scansionare senza connessione (l'elenco dei biglietti è salvato su questo dispositivo). Se riapri la pagina dove non c'è segnale, non potrà caricarsi, quindi aprila dove hai connessione. Gli ingressi vengono inviati quando sei online. Offline non puoi sapere se lo stesso biglietto è stato scansionato su un altro dispositivo.",
+  "tickets.staff.offlineNote": "Puoi continuare a scansionare anche senza connessione (l’elenco dei biglietti è salvato su questo dispositivo). Se hai già aperto questa pagina su questo dispositivo, puoi riaprirla anche senza connessione. Aprila la prima volta in un luogo con connessione. Gli ingressi vengono inviati quando torni online. Offline non puoi sapere se lo stesso biglietto è stato scansionato su un altro dispositivo.",
   "tickets.staffLinks.title": "Link per lo staff del controllo ingressi",
   "tickets.staffLinks.description": "Consegna questo link al personale dell'accoglienza. Permette di scansionare i codici QR e registrare gli ingressi senza accedere. Lo staff vede solo i nomi, i tipi di biglietto e i numeri dei biglietti, mai gli indirizzi e-mail. I link sono validi fino al giorno dopo lo spettacolo.",
   "tickets.staffLinks.label": "Nome del link",
@@ -2146,5 +2146,13 @@
   "tickets.transfer.organizer.disabled": "Il trasferimento dei biglietti è disattivato per questo evento.",
   "tickets.transfer.organizer.description": "Quando un biglietto viene trasferito, il suo codice QR cambia e il titolare precedente non può più usarlo. I rimborsi vanno alla persona che ha acquistato il biglietto originariamente.",
   "tickets.transfer.organizer.disable": "Disattiva i trasferimenti",
-  "tickets.transfer.organizer.enable": "Accetta i trasferimenti"
+  "tickets.transfer.organizer.enable": "Accetta i trasferimenti",
+  "tickets.staff.fallbackNote": "Se questa pagina non si apre per un guasto ai server di ChoralLib, puoi usare la pagina di riserva.",
+  "tickets.staff.fallbackLink": "Apri la pagina di riserva",
+  "tickets.staff.snapshotNotice": "Il server di ChoralLib non è raggiungibile, quindi i biglietti vengono controllati con l’elenco di riserva aggiornato alle {time}. I biglietti acquistati dopo e gli ingressi registrati su altri dispositivi non sono in questo elenco. Gli ingressi verranno inviati quando il server sarà raggiungibile.",
+  "tickets.staffFallback.loading": "Caricamento",
+  "tickets.staffFallback.unavailable": "Impossibile caricare l’elenco dei biglietti. L’elenco di riserva viene preparato dal giorno prima dell’evento. Controlla la connessione e riapri la pagina, oppure chiedi all’organizzatore.",
+  "tickets.staffLinks.fallbackTitle": "Link di riserva in caso di guasto",
+  "tickets.staffLinks.fallbackNote": "Usalo quando il link qui sopra non si apre per un guasto ai server di ChoralLib. La pagina di riserva si trova su un altro cloud e controlla i biglietti con un elenco aggiornato ogni 5 minuti dal giorno prima dell’evento. Consegnalo allo staff insieme al link qui sopra.",
+  "tickets.staffLinks.fallbackCopy": "Copia il link di riserva"
 }

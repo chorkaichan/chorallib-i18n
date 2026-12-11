@@ -1676,7 +1676,7 @@
   "tickets.staff.result.canceled": "This ticket has been canceled",
   "tickets.staff.result.undone": "This check-in was undone",
   "tickets.staff.conflicts": "Tickets scanned while offline that the server did not check in",
-  "tickets.staff.offlineNote": "As long as this page stays open, you can keep scanning without a connection (the ticket list is saved on this device). If you reopen the page where there is no signal, it can't load, so open it where you have a connection. Check-ins are sent once you are online. While offline, you cannot tell if the same ticket was scanned on another device.",
+  "tickets.staff.offlineNote": "You can keep scanning without a connection (the ticket list is saved on this device). Once this page has been opened on this device, it can be reopened without a connection. Open it for the first time where you have a connection. Check-ins are sent once you are online. While offline, you cannot tell if the same ticket was scanned on another device.",
   "tickets.staffLinks.title": "Staff links for entry check",
   "tickets.staffLinks.description": "Give this link to reception staff. They can scan QR codes and check people in without logging in. Staff see only names, ticket types and ticket numbers, not email addresses. Links are valid until the day after the performance.",
   "tickets.staffLinks.label": "Link name",
@@ -2146,5 +2146,13 @@
   "tickets.transfer.organizer.disabled": "Ticket transfers are turned off for this event.",
   "tickets.transfer.organizer.description": "When a ticket is transferred, its QR code changes and the previous holder can no longer use it. Refunds go to the person who originally bought the ticket.",
   "tickets.transfer.organizer.disable": "Turn off transfers",
-  "tickets.transfer.organizer.enable": "Accept transfers"
+  "tickets.transfer.organizer.enable": "Accept transfers",
+  "tickets.staff.fallbackNote": "If this page cannot be opened because of a ChoralLib server outage, you can use the backup page.",
+  "tickets.staff.fallbackLink": "Open the backup page",
+  "tickets.staff.snapshotNotice": "ChoralLib’s server cannot be reached, so tickets are checked against the backup list as of {time}. Tickets bought after that and check-ins on other devices are not in this list. Check-ins are sent once the server can be reached.",
+  "tickets.staffFallback.loading": "Loading",
+  "tickets.staffFallback.unavailable": "The ticket list could not be loaded. The backup list is prepared from the day before the event. Check your connection and reopen the page, or ask the organizer.",
+  "tickets.staffLinks.fallbackTitle": "Backup link for outages",
+  "tickets.staffLinks.fallbackNote": "Use this when the link above cannot be opened because of a ChoralLib server outage. The backup page is hosted on a different cloud and checks tickets against a list updated every 5 minutes from the day before the event. Give it to your staff together with the link above.",
+  "tickets.staffLinks.fallbackCopy": "Copy backup link"
 }

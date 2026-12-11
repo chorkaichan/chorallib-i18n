@@ -1676,7 +1676,7 @@
   "tickets.staff.result.canceled": "Tiket telah dibatalkan",
   "tickets.staff.result.undone": "Daftar masuk ini telah dibatalkan",
   "tickets.staff.conflicts": "Tiket yang dipindai semasa luar talian dan tidak didaftar masuk pelayan",
-  "tickets.staff.offlineNote": "Selagi halaman ini kekal terbuka, anda boleh terus mengimbas tanpa sambungan (senarai tiket disimpan pada peranti ini). Jika anda membuka semula halaman di tempat tanpa isyarat, halaman tidak dapat dimuatkan, jadi bukalah di tempat yang ada sambungan. Rekod masuk dihantar apabila anda dalam talian. Semasa luar talian, anda tidak dapat mengetahui sama ada tiket yang sama diimbas pada peranti lain.",
+  "tickets.staff.offlineNote": "Anda boleh terus mengimbas tanpa sambungan (senarai tiket disimpan pada peranti ini). Halaman yang pernah dibuka pada peranti ini boleh dibuka semula tanpa sambungan. Buka halaman ini kali pertama di tempat yang ada liputan. Rekod masuk dihantar apabila anda kembali dalam talian. Semasa luar talian, anda tidak dapat tahu sama ada tiket yang sama telah diimbas pada peranti lain.",
   "tickets.staffLinks.title": "Pautan staf untuk semakan masuk",
   "tickets.staffLinks.description": "Berikan pautan ini kepada staf penerimaan tetamu. Mereka boleh mengimbas kod QR dan mendaftar masuk tanpa log masuk. Staf hanya melihat nama, jenis tiket dan nombor tiket, bukan alamat e-mel. Pautan sah sehingga sehari selepas persembahan.",
   "tickets.staffLinks.label": "Nama pautan",
@@ -2146,5 +2146,13 @@
   "tickets.transfer.organizer.disabled": "Pemindahan tiket dimatikan untuk acara ini.",
   "tickets.transfer.organizer.description": "Apabila tiket dipindahkan, kod QR-nya berubah dan pemegang sebelumnya tidak boleh menggunakannya lagi. Bayaran balik diberikan kepada orang yang mula-mula membeli tiket.",
   "tickets.transfer.organizer.disable": "Matikan pemindahan",
-  "tickets.transfer.organizer.enable": "Terima pemindahan"
+  "tickets.transfer.organizer.enable": "Terima pemindahan",
+  "tickets.staff.fallbackNote": "Jika halaman ini tidak dapat dibuka kerana gangguan pelayan ChoralLib, anda boleh menggunakan halaman sandaran.",
+  "tickets.staff.fallbackLink": "Buka halaman sandaran",
+  "tickets.staff.snapshotNotice": "Pelayan ChoralLib tidak dapat dihubungi, jadi tiket disemak dengan senarai sandaran setakat {time}. Tiket yang dibeli selepas itu dan rekod masuk pada peranti lain tiada dalam senarai ini. Rekod masuk dihantar apabila pelayan dapat dihubungi semula.",
+  "tickets.staffFallback.loading": "Memuatkan",
+  "tickets.staffFallback.unavailable": "Senarai tiket tidak dapat dimuatkan. Senarai sandaran disediakan mulai sehari sebelum acara. Semak sambungan dan buka semula halaman, atau tanya penganjur.",
+  "tickets.staffLinks.fallbackTitle": "Pautan sandaran semasa gangguan",
+  "tickets.staffLinks.fallbackNote": "Gunakan ini jika pautan di atas tidak dapat dibuka kerana gangguan pelayan ChoralLib. Halaman sandaran berada di awan lain dan menyemak tiket dengan senarai yang dikemas kini setiap 5 minit mulai sehari sebelum acara. Berikan kepada kakitangan bersama pautan di atas.",
+  "tickets.staffLinks.fallbackCopy": "Salin pautan sandaran"
 }

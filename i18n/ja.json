@@ -1676,7 +1676,7 @@
   "tickets.staff.result.canceled": "取り消されたチケットです",
   "tickets.staff.result.undone": "入場が取り消されています",
   "tickets.staff.conflicts": "電波がない間に読み取ったチケットのうち、サーバーで入場にできなかったもの",
-  "tickets.staff.offlineNote": "このページを開いたままなら、電波がない間も読み取れます（チケットの一覧はこの端末に保存します）。電波のない場所でページを開き直すと表示できないので、電波のある場所で開いておいてください。入場の記録はつながったときに送ります。電波がない間は、ほかの端末で同じチケットが読み取られても分かりません。",
+  "tickets.staff.offlineNote": "電波がない間も読み取れます（チケットの一覧はこの端末に保存します）。この端末で一度開いたページは、電波がなくても開き直せます。初めて開くときは、電波のある場所で開いてください。入場の記録はつながったときに送ります。電波がない間は、ほかの端末で同じチケットが読み取られても分かりません。",
   "tickets.staffLinks.title": "入場確認のスタッフ用リンク",
   "tickets.staffLinks.description": "受付のスタッフに渡すリンクです。ログインせずに QR コードの読み取りと入場処理ができます。スタッフには氏名・券種・チケット番号だけが見え、メールアドレスは見えません。有効期限は公演の翌日までです。",
   "tickets.staffLinks.label": "リンクの名前",
@@ -2146,5 +2146,13 @@
   "tickets.transfer.organizer.disabled": "このイベントではチケットの譲渡を止めています。",
   "tickets.transfer.organizer.description": "譲渡されたチケットは QR コードが変わり、前の持ち主は使えなくなります。払い戻しの代金は、はじめに購入した人に戻ります。",
   "tickets.transfer.organizer.disable": "譲渡を止める",
-  "tickets.transfer.organizer.enable": "譲渡を受け付ける"
+  "tickets.transfer.organizer.enable": "譲渡を受け付ける",
+  "tickets.staff.fallbackNote": "ChoralLib のサーバーの障害でこのページを開けないときは、予備の画面を使えます。",
+  "tickets.staff.fallbackLink": "予備の画面を開く",
+  "tickets.staff.snapshotNotice": "ChoralLib のサーバーにつながらないため、{time} 時点の予備の一覧で判定しています。その後に購入されたチケットや、ほかの端末での入場はこの一覧に入っていません。入場の記録は、つながったときに送ります。",
+  "tickets.staffFallback.loading": "読み込み中",
+  "tickets.staffFallback.unavailable": "チケットの一覧を読み込めませんでした。予備の一覧は公演の前日から用意します。電波を確かめて開き直すか、主催者に確認してください。",
+  "tickets.staffLinks.fallbackTitle": "障害のときの予備のリンク",
+  "tickets.staffLinks.fallbackNote": "ChoralLib のサーバーの障害で上のリンクを開けないときに使います。別のクラウドに置いた予備の画面で、公演の前日から 5 分ごとに更新するチケットの一覧を使って入場確認ができます。上のリンクと一緒にスタッフに渡してください。",
+  "tickets.staffLinks.fallbackCopy": "予備のリンクをコピー"
 }

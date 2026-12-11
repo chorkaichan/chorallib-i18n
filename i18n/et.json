@@ -1676,7 +1676,7 @@
   "tickets.staff.result.canceled": "See pilet on tühistatud",
   "tickets.staff.result.undone": "See sissepääs võeti tagasi",
   "tickets.staff.conflicts": "Võrguühenduseta skannitud piletid, mille sissepääsu server ei kinnitanud",
-  "tickets.staff.offlineNote": "Kuni see leht on avatud, saate skannimist jätkata ka ilma ühenduseta (piletite nimekiri on salvestatud selles seadmes). Kui avate lehe uuesti kohas, kus levi pole, ei saa seda laadida, seega avage see kohas, kus ühendus on olemas. Sissepääsud saadetakse, kui olete taas võrgus. Võrguühenduseta ei saa te teada, kas sama piletit on skannitud mõnes teises seadmes.",
+  "tickets.staff.offlineNote": "Saad skannimist jätkata ka ilma ühenduseta (piletite nimekiri salvestatakse sellesse seadmesse). Kui oled selle lehe selles seadmes korra avanud, saad selle ka ilma ühenduseta uuesti avada. Ava see esimest korda kohas, kus on ühendus. Sisenemised saadetakse, kui oled taas võrgus. Võrguühenduseta ei näe sa, kas sama piletit skanniti mõnes teises seadmes.",
   "tickets.staffLinks.title": "Töötajate lingid sissepääsu kontrolliks",
   "tickets.staffLinks.description": "Andke see link vastuvõtu töötajatele. Nad saavad QR-koode skannida ja sissepääsu kinnitada ilma sisse logimata. Töötajad näevad ainult nimesid, piletitüüpe ja piletite numbreid, mitte e-posti aadresse. Lingid kehtivad kontserdile järgneva päevani.",
   "tickets.staffLinks.label": "Lingi nimi",
@@ -2146,5 +2146,13 @@
   "tickets.transfer.organizer.disabled": "Selle sündmuse piletite edasiandmine on välja lülitatud.",
   "tickets.transfer.organizer.description": "Kui pilet antakse edasi, muutub selle QR-kood ja eelmine omanik ei saa seda enam kasutada. Raha tagastatakse inimesele, kes pileti algselt ostis.",
   "tickets.transfer.organizer.disable": "Lülita edasiandmine välja",
-  "tickets.transfer.organizer.enable": "Luba edasiandmine"
+  "tickets.transfer.organizer.enable": "Luba edasiandmine",
+  "tickets.staff.fallbackNote": "Kui see leht ei avane ChoralLibi serverite rikke tõttu, saad kasutada varulehte.",
+  "tickets.staff.fallbackLink": "Ava varuleht",
+  "tickets.staff.snapshotNotice": "ChoralLibi serveriga ei saa ühendust, seega kontrollitakse pileteid varunimekirja järgi seisuga {time}. Pärast seda ostetud pileteid ja teistes seadmetes tehtud sisenemisi selles nimekirjas pole. Sisenemised saadetakse, kui serveriga saab taas ühenduse.",
+  "tickets.staffFallback.loading": "Laadimine",
+  "tickets.staffFallback.unavailable": "Piletite nimekirja ei õnnestunud laadida. Varunimekiri valmib üritusele eelneval päeval. Kontrolli ühendust ja ava leht uuesti või küsi korraldajalt.",
+  "tickets.staffLinks.fallbackTitle": "Varulink rikete puhuks",
+  "tickets.staffLinks.fallbackNote": "Kasuta seda, kui ülalolev link ei avane ChoralLibi serverite rikke tõttu. Varuleht asub teises pilves ja kontrollib pileteid nimekirja järgi, mida uuendatakse alates üritusele eelnevast päevast iga 5 minuti järel. Anna see töötajatele koos ülaloleva lingiga.",
+  "tickets.staffLinks.fallbackCopy": "Kopeeri varulink"
 }

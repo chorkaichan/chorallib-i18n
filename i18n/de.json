@@ -1676,7 +1676,7 @@
   "tickets.staff.result.canceled": "Dieses Ticket wurde storniert",
   "tickets.staff.result.undone": "Dieser Check-in wurde zurückgenommen",
   "tickets.staff.conflicts": "Offline gescannte Tickets, die der Server nicht eingecheckt hat",
-  "tickets.staff.offlineNote": "Solange diese Seite geöffnet bleibt, kannst du auch ohne Verbindung weiter scannen (die Ticketliste wird auf diesem Gerät gespeichert). Wenn du die Seite ohne Empfang neu öffnest, kann sie nicht geladen werden – öffne sie daher an einem Ort mit Verbindung. Check-ins werden gesendet, sobald du online bist. Offline erkennst du nicht, ob dasselbe Ticket auf einem anderen Gerät gescannt wurde.",
+  "tickets.staff.offlineNote": "Du kannst auch ohne Verbindung weiter scannen (die Ticketliste wird auf diesem Gerät gespeichert). Wurde diese Seite auf diesem Gerät schon einmal geöffnet, lässt sie sich auch ohne Verbindung erneut öffnen. Öffne sie beim ersten Mal an einem Ort mit Verbindung. Check-ins werden gesendet, sobald du online bist. Offline erkennst du nicht, ob dasselbe Ticket auf einem anderen Gerät gescannt wurde.",
   "tickets.staffLinks.title": "Staff-Links für die Einlasskontrolle",
   "tickets.staffLinks.description": "Gib diesen Link an das Personal am Einlass weiter. Damit können QR-Codes ohne Anmeldung gescannt und Gäste eingecheckt werden. Das Personal sieht nur Namen, Ticketarten und Ticketnummern, keine E-Mail-Adressen. Die Links sind bis zum Tag nach der Aufführung gültig.",
   "tickets.staffLinks.label": "Name des Links",
@@ -2146,5 +2146,13 @@
   "tickets.transfer.organizer.disabled": "Ticketübertragungen sind für diese Veranstaltung deaktiviert.",
   "tickets.transfer.organizer.description": "Wenn ein Ticket übertragen wird, ändert sich sein QR-Code und der vorherige Inhaber kann es nicht mehr verwenden. Erstattungen gehen an die Person, die das Ticket ursprünglich gekauft hat.",
   "tickets.transfer.organizer.disable": "Übertragungen deaktivieren",
-  "tickets.transfer.organizer.enable": "Übertragungen zulassen"
+  "tickets.transfer.organizer.enable": "Übertragungen zulassen",
+  "tickets.staff.fallbackNote": "Wenn sich diese Seite wegen einer Störung der ChoralLib-Server nicht öffnen lässt, kannst du die Ersatzseite verwenden.",
+  "tickets.staff.fallbackLink": "Ersatzseite öffnen",
+  "tickets.staff.snapshotNotice": "Der ChoralLib-Server ist nicht erreichbar. Tickets werden daher mit der Ersatzliste vom Stand {time} geprüft. Danach gekaufte Tickets und Check-ins auf anderen Geräten sind darin nicht enthalten. Check-ins werden gesendet, sobald der Server wieder erreichbar ist.",
+  "tickets.staffFallback.loading": "Wird geladen",
+  "tickets.staffFallback.unavailable": "Die Ticketliste konnte nicht geladen werden. Die Ersatzliste wird ab dem Vortag der Veranstaltung bereitgestellt. Prüfe deine Verbindung und öffne die Seite erneut oder frage den Veranstalter.",
+  "tickets.staffLinks.fallbackTitle": "Ersatzlink bei Störungen",
+  "tickets.staffLinks.fallbackNote": "Verwende diesen Link, wenn sich der Link oben wegen einer Störung der ChoralLib-Server nicht öffnen lässt. Die Ersatzseite liegt in einer anderen Cloud und prüft Tickets mit einer Liste, die ab dem Vortag der Veranstaltung alle 5 Minuten aktualisiert wird. Gib ihn deinem Team zusammen mit dem Link oben.",
+  "tickets.staffLinks.fallbackCopy": "Ersatzlink kopieren"
 }

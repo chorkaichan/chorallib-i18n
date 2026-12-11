@@ -1676,7 +1676,7 @@
   "tickets.staff.result.canceled": "Entrada cancelada",
   "tickets.staff.result.undone": "Este acceso fue anulado",
   "tickets.staff.conflicts": "Entradas escaneadas sin conexión que el servidor no registró",
-  "tickets.staff.offlineNote": "Mientras esta página siga abierta, puedes seguir escaneando sin conexión (la lista de entradas se guarda en este dispositivo). Si vuelves a abrir la página donde no hay cobertura, no se cargará, así que ábrela donde tengas conexión. Las validaciones se envían cuando vuelvas a estar en línea. Sin conexión, no sabrás si la misma entrada se escaneó en otro dispositivo.",
+  "tickets.staff.offlineNote": "Puedes seguir escaneando sin conexión (la lista de entradas se guarda en este dispositivo). Si ya abriste esta página en este dispositivo, puedes volver a abrirla sin conexión. Ábrela por primera vez en un lugar con conexión. Los registros de entrada se envían cuando vuelves a estar en línea. Sin conexión, no puedes saber si la misma entrada se escaneó en otro dispositivo.",
   "tickets.staffLinks.title": "Enlaces para el personal del control de acceso",
   "tickets.staffLinks.description": "Entrega este enlace al personal de recepción. Pueden escanear códigos QR y validar entradas sin iniciar sesión. El personal solo ve nombres, tipos de entrada y números de entrada, nunca correos electrónicos. Los enlaces son válidos hasta el día siguiente a la función.",
   "tickets.staffLinks.label": "Nombre del enlace",
@@ -2146,5 +2146,13 @@
   "tickets.transfer.organizer.disabled": "La transferencia de entradas está desactivada para este evento.",
   "tickets.transfer.organizer.description": "Cuando se transfiere una entrada, su código QR cambia y el titular anterior ya no puede usarla. Los reembolsos se envían a la persona que compró la entrada originalmente.",
   "tickets.transfer.organizer.disable": "Desactivar transferencias",
-  "tickets.transfer.organizer.enable": "Aceptar transferencias"
+  "tickets.transfer.organizer.enable": "Aceptar transferencias",
+  "tickets.staff.fallbackNote": "Si esta página no se puede abrir por una caída de los servidores de ChoralLib, puedes usar la página de respaldo.",
+  "tickets.staff.fallbackLink": "Abrir la página de respaldo",
+  "tickets.staff.snapshotNotice": "No se puede conectar con el servidor de ChoralLib, así que las entradas se comprueban con la lista de respaldo de las {time}. Las entradas compradas después y los registros de otros dispositivos no están en esta lista. Los registros de entrada se envían cuando se pueda conectar con el servidor.",
+  "tickets.staffFallback.loading": "Cargando",
+  "tickets.staffFallback.unavailable": "No se pudo cargar la lista de entradas. La lista de respaldo está disponible desde el día anterior al evento. Comprueba tu conexión y vuelve a abrir la página, o consulta al organizador.",
+  "tickets.staffLinks.fallbackTitle": "Enlace de respaldo para caídas",
+  "tickets.staffLinks.fallbackNote": "Úsalo cuando el enlace de arriba no se pueda abrir por una caída de los servidores de ChoralLib. La página de respaldo está en otra nube y comprueba las entradas con una lista que se actualiza cada 5 minutos desde el día anterior al evento. Dáselo a tu equipo junto con el enlace de arriba.",
+  "tickets.staffLinks.fallbackCopy": "Copiar enlace de respaldo"
 }
