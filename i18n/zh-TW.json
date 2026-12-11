@@ -2259,7 +2259,7 @@
   "tickets.staffFallback.loading": "載入中",
   "tickets.staffFallback.unavailable": "無法載入票券清單。備用清單會從演出前一天開始準備。請檢查網路後重新開啟，或聯絡主辦單位。",
   "tickets.staffLinks.fallbackTitle": "故障時的備用連結",
-  "tickets.staffLinks.fallbackNote": "當因 ChoralLib 伺服器故障無法開啟上方連結時使用。備用頁面位於另一個雲端平台，使用從演出前一天開始每 5 分鐘更新的票券清單進行入場確認。請與上方連結一起交給工作人員。",
+  "tickets.staffLinks.fallbackNote": "當因 ChoralLib 伺服器故障無法開啟上方連結時使用。可以在另一個雲端平台上的備用頁面繼續進行入場確認。請與上方連結一起交給工作人員。",
   "tickets.staffLinks.fallbackCopy": "複製備用連結",
   "tickets.staffLinks.sharedDescription": "這是交給接待人員的連結。每場演出一個連結，不需登入即可掃描 QR 碼並辦理入場。工作人員只會看到姓名、票種和票號，看不到電子郵件地址。演出前一天，我們會以電子郵件將此連結和備用連結寄給頁面成員。有效期限至演出隔天。",
   "tickets.staffLinks.show": "顯示連結",

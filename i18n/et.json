@@ -2259,7 +2259,7 @@
   "tickets.staffFallback.loading": "Laadimine",
   "tickets.staffFallback.unavailable": "Piletite nimekirja ei õnnestunud laadida. Varunimekiri valmib üritusele eelneval päeval. Kontrolli ühendust ja ava leht uuesti või küsi korraldajalt.",
   "tickets.staffLinks.fallbackTitle": "Varulink rikete puhuks",
-  "tickets.staffLinks.fallbackNote": "Kasuta seda, kui ülalolev link ei avane ChoralLibi serverite rikke tõttu. Varuleht asub teises pilves ja kontrollib pileteid nimekirja järgi, mida uuendatakse alates üritusele eelnevast päevast iga 5 minuti järel. Anna see töötajatele koos ülaloleva lingiga.",
+  "tickets.staffLinks.fallbackNote": "Kasuta seda, kui ülalolev link ei avane ChoralLibi serverite rikke tõttu. Teises pilves asuval varulehel saab pileteid edasi kontrollida. Anna see töötajatele koos ülaloleva lingiga.",
   "tickets.staffLinks.fallbackCopy": "Kopeeri varulink",
   "tickets.staffLinks.sharedDescription": "Anna see link vastuvõtu töötajatele. Igal etendusel on üks link, millega saab QR-koode skannida ja külalisi sisse lasta ilma sisse logimata. Töötajad näevad ainult nimesid, piletitüüpe ja piletinumbreid, mitte e-posti aadresse. Etendusele eelneval päeval saadame selle lingi ja varulingi e-postiga sinu lehe liikmetele. Link kehtib etendusele järgneva päevani.",
   "tickets.staffLinks.show": "Näita linki",

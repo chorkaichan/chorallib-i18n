@@ -2259,7 +2259,7 @@
   "tickets.staffFallback.loading": "Wird geladen",
   "tickets.staffFallback.unavailable": "Die Ticketliste konnte nicht geladen werden. Die Ersatzliste wird ab dem Vortag der Veranstaltung bereitgestellt. Prüfe deine Verbindung und öffne die Seite erneut oder frage den Veranstalter.",
   "tickets.staffLinks.fallbackTitle": "Ersatzlink bei Störungen",
-  "tickets.staffLinks.fallbackNote": "Verwende diesen Link, wenn sich der Link oben wegen einer Störung der ChoralLib-Server nicht öffnen lässt. Die Ersatzseite liegt in einer anderen Cloud und prüft Tickets mit einer Liste, die ab dem Vortag der Veranstaltung alle 5 Minuten aktualisiert wird. Gib ihn deinem Team zusammen mit dem Link oben.",
+  "tickets.staffLinks.fallbackNote": "Verwende diesen Link, wenn sich der Link oben wegen einer Störung der ChoralLib-Server nicht öffnen lässt. Auf einer Ersatzseite in einer anderen Cloud kann der Einlass weiter geprüft werden. Gib ihn deinem Team zusammen mit dem Link oben.",
   "tickets.staffLinks.fallbackCopy": "Ersatzlink kopieren",
   "tickets.staffLinks.sharedDescription": "Gib diesen Link an das Personal am Einlass weiter. Es gibt einen Link pro Aufführung. Damit können QR-Codes ohne Anmeldung gescannt und Gäste eingecheckt werden. Das Personal sieht nur Namen, Ticketarten und Ticketnummern, keine E-Mail-Adressen. Am Tag vor der Aufführung senden wir diesen Link und den Ersatzlink per E-Mail an die Mitglieder deiner Seite. Der Link ist bis zum Tag nach der Aufführung gültig.",
   "tickets.staffLinks.show": "Link anzeigen",
