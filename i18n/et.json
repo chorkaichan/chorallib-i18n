@@ -2160,7 +2160,7 @@
   "tickets.staffLinks.show": "Näita linki",
   "tickets.staffLinks.prepareError": "Linki ei õnnestunud ette valmistada. Proovi uuesti.",
   "tickets.staffLinks.regenerate": "Loo uus link",
-  "tickets.staffLinks.regenerateConfirm": "Kas luua uus link? Praegune link ja varulink lakkavad töötamast. Kui e-kirja saatmise aeg on möödas, saadame uue lingi kohe sinu lehe liikmetele.",
+  "tickets.staffLinks.regenerateConfirm": "Kas luua uus link? Praegune link ja varulink lakkavad töötamast ning praegust linki kasutavates seadmetes veel saatmata sissepääse ei saa enam saata. Loo uus link alles siis, kui kõik vastuvõtu seadmed on saatmise lõpetanud. Kui e-kirja saatmise aeg on möödas, saadame uue lingi sinu lehe liikmetele umbes 5 minuti jooksul.",
   "tickets.staffLinks.regenerated": "Uus link loodud",
   "tickets.staffLinks.emailedAt": "Saadetud e-postiga sinu lehe liikmetele {date}",
   "tickets.staffLinks.emailScheduled": "Saadetakse e-postiga sinu lehe liikmetele umbes {date}",

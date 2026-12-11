@@ -2160,7 +2160,7 @@
   "tickets.staffLinks.show": "Afficher le lien",
   "tickets.staffLinks.prepareError": "Impossible de préparer le lien. Veuillez réessayer.",
   "tickets.staffLinks.regenerate": "Créer un nouveau lien",
-  "tickets.staffLinks.regenerateConfirm": "Créer un nouveau lien ? Le lien actuel et le lien de secours ne fonctionneront plus. Si l'heure d'envoi de l'e-mail est passée, nous enverrons immédiatement le nouveau lien par e-mail aux membres de votre page.",
+  "tickets.staffLinks.regenerateConfirm": "Créer un nouveau lien ? Le lien actuel et le lien de secours ne fonctionneront plus, et les entrées pas encore envoyées depuis les appareils utilisant le lien actuel ne pourront plus l'être. Ne créez un nouveau lien qu'une fois que tous les appareils de l'accueil ont fini d'envoyer. Si l'heure d'envoi de l'e-mail est passée, nous enverrons le nouveau lien aux membres de votre page d'ici 5 minutes environ.",
   "tickets.staffLinks.regenerated": "Nouveau lien créé",
   "tickets.staffLinks.emailedAt": "Envoyé par e-mail aux membres de votre page le {date}",
   "tickets.staffLinks.emailScheduled": "Sera envoyé par e-mail aux membres de votre page vers le {date}",

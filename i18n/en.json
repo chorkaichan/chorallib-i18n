@@ -2160,7 +2160,7 @@
   "tickets.staffLinks.show": "Show link",
   "tickets.staffLinks.prepareError": "Could not prepare the link. Please try again.",
   "tickets.staffLinks.regenerate": "Create a new link",
-  "tickets.staffLinks.regenerateConfirm": "Create a new link? The current link and backup link will stop working. If the email time has passed, we will email the new link to the members of your page right away.",
+  "tickets.staffLinks.regenerateConfirm": "Create a new link? The current link and backup link will stop working, and check-ins not yet sent from devices using the current link can no longer be sent. Create a new link only after every reception device has finished sending. If the email time has passed, we will email the new link to the members of your page within about 5 minutes.",
   "tickets.staffLinks.regenerated": "Created a new link",
   "tickets.staffLinks.emailedAt": "Emailed to the members of your page on {date}",
   "tickets.staffLinks.emailScheduled": "Will be emailed to the members of your page around {date}",

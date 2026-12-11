@@ -2160,10 +2160,10 @@
   "tickets.staffLinks.show": "Link anzeigen",
   "tickets.staffLinks.prepareError": "Der Link konnte nicht vorbereitet werden. Bitte versuche es erneut.",
   "tickets.staffLinks.regenerate": "Neuen Link erstellen",
-  "tickets.staffLinks.regenerateConfirm": "Neuen Link erstellen? Der aktuelle Link und der Ersatzlink funktionieren dann nicht mehr. Ist der Zeitpunkt der E-Mail schon vorbei, senden wir den neuen Link sofort per E-Mail an die Mitglieder deiner Seite.",
+  "tickets.staffLinks.regenerateConfirm": "Neuen Link erstellen? Der aktuelle Link und der Ersatzlink funktionieren dann nicht mehr, und noch nicht gesendete Check-ins auf Geräten mit dem aktuellen Link können nicht mehr gesendet werden. Erstelle einen neuen Link erst, wenn alle Geräte am Einlass alles gesendet haben. Ist der Zeitpunkt der E-Mail schon vorbei, senden wir den neuen Link in etwa 5 Minuten per E-Mail an die Mitglieder deiner Seite.",
   "tickets.staffLinks.regenerated": "Neuer Link erstellt",
   "tickets.staffLinks.emailedAt": "Am {date} per E-Mail an die Mitglieder deiner Seite gesendet",
-  "tickets.staffLinks.emailScheduled": "Wird um {date} per E-Mail an die Mitglieder deiner Seite gesendet",
+  "tickets.staffLinks.emailScheduled": "Wird gegen {date} per E-Mail an die Mitglieder deiner Seite gesendet",
   "tickets.staffLinks.legacyTitle": "Links mit Namen",
   "tickets.staffLinks.legacyNote": "Früher erstellte Links. Sie können bis zum Ablauf verwendet werden."
 }

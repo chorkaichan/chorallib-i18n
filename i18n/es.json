@@ -2160,7 +2160,7 @@
   "tickets.staffLinks.show": "Mostrar enlace",
   "tickets.staffLinks.prepareError": "No se pudo preparar el enlace. Inténtalo de nuevo.",
   "tickets.staffLinks.regenerate": "Crear un enlace nuevo",
-  "tickets.staffLinks.regenerateConfirm": "¿Crear un enlace nuevo? El enlace actual y el de respaldo dejarán de funcionar. Si ya pasó la hora del correo, enviaremos de inmediato el enlace nuevo a los miembros de tu página.",
+  "tickets.staffLinks.regenerateConfirm": "¿Crear un enlace nuevo? El enlace actual y el de respaldo dejarán de funcionar, y las entradas que aún no se hayan enviado desde los dispositivos con el enlace actual ya no se podrán enviar. Crea un enlace nuevo solo cuando todos los dispositivos de recepción hayan terminado de enviar. Si ya pasó la hora del correo, enviaremos el enlace nuevo a los miembros de tu página en unos 5 minutos.",
   "tickets.staffLinks.regenerated": "Enlace nuevo creado",
   "tickets.staffLinks.emailedAt": "Enviado por correo a los miembros de tu página el {date}",
   "tickets.staffLinks.emailScheduled": "Se enviará por correo a los miembros de tu página hacia el {date}",

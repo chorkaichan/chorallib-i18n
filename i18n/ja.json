@@ -2160,7 +2160,7 @@
   "tickets.staffLinks.show": "リンクを表示する",
   "tickets.staffLinks.prepareError": "リンクを用意できませんでした。もう一度お試しください。",
   "tickets.staffLinks.regenerate": "リンクを作り直す",
-  "tickets.staffLinks.regenerateConfirm": "リンクを作り直しますか？いまのリンクと予備のリンクは使えなくなります。メールを送る時刻を過ぎていれば、新しいリンクをページのメンバーにすぐメールでお送りします。",
+  "tickets.staffLinks.regenerateConfirm": "リンクを作り直しますか？いまのリンクと予備のリンクは使えなくなり、いまのリンクの端末でまだ送れていない入場の記録も送れなくなります。受付の端末がすべて送り終えてから作り直してください。メールを送る時刻を過ぎていれば、5 分ほどで新しいリンクをページのメンバーにメールでお送りします。",
   "tickets.staffLinks.regenerated": "リンクを作り直しました",
   "tickets.staffLinks.emailedAt": "{date} にページのメンバーへメールで送りました",
   "tickets.staffLinks.emailScheduled": "{date} ごろにページのメンバーへメールで送ります",

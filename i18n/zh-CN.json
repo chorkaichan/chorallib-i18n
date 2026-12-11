@@ -2160,7 +2160,7 @@
   "tickets.staffLinks.show": "显示链接",
   "tickets.staffLinks.prepareError": "无法准备链接，请重试。",
   "tickets.staffLinks.regenerate": "重新生成链接",
-  "tickets.staffLinks.regenerateConfirm": "要重新生成链接吗？当前链接和备用链接将无法使用。如果已过发送邮件的时间，我们会立即通过电子邮件把新链接发送给页面成员。",
+  "tickets.staffLinks.regenerateConfirm": "要重新生成链接吗？当前链接和备用链接将无法使用，使用当前链接的设备上尚未发送的入场记录也将无法发送。请在所有接待设备都发送完毕后再重新生成。如果已过发送邮件的时间，我们会在约 5 分钟内通过电子邮件把新链接发送给页面成员。",
   "tickets.staffLinks.regenerated": "已重新生成链接",
   "tickets.staffLinks.emailedAt": "已于 {date} 通过电子邮件发送给页面成员",
   "tickets.staffLinks.emailScheduled": "将于 {date} 左右通过电子邮件发送给页面成员",
