@@ -1669,6 +1669,7 @@
   "tickets.staff.result.ok": "Può entrare",
   "tickets.staff.result.already": "Già registrato",
   "tickets.staff.result.alreadyDetail": "Registrato alle {time} da {by}",
+  "tickets.staff.result.alreadyDetailAt": "Ingresso registrato alle {time}",
   "tickets.staff.result.notFound": "Non è un biglietto di questo evento",
   "tickets.staff.result.notTicket": "Non è un codice QR di biglietto",
   "tickets.staff.result.invalid": "Biglietto non valido",
@@ -2154,5 +2155,15 @@
   "tickets.staffFallback.unavailable": "Impossibile caricare l’elenco dei biglietti. L’elenco di riserva viene preparato dal giorno prima dell’evento. Controlla la connessione e riapri la pagina, oppure chiedi all’organizzatore.",
   "tickets.staffLinks.fallbackTitle": "Link di riserva in caso di guasto",
   "tickets.staffLinks.fallbackNote": "Usalo quando il link qui sopra non si apre per un guasto ai server di ChoralLib. La pagina di riserva si trova su un altro cloud e controlla i biglietti con un elenco aggiornato ogni 5 minuti dal giorno prima dell’evento. Consegnalo allo staff insieme al link qui sopra.",
-  "tickets.staffLinks.fallbackCopy": "Copia il link di riserva"
+  "tickets.staffLinks.fallbackCopy": "Copia il link di riserva",
+  "tickets.staffLinks.sharedDescription": "Dai questo link al personale all'ingresso. C'è un link per ogni spettacolo e permette di scansionare i codici QR e registrare gli ingressi senza accedere. Il personale vede solo nomi, tipi di biglietto e numeri di biglietto, non gli indirizzi email. Il giorno prima dello spettacolo inviamo questo link e il link di riserva via email ai membri della tua pagina. Il link è valido fino al giorno dopo lo spettacolo.",
+  "tickets.staffLinks.show": "Mostra link",
+  "tickets.staffLinks.prepareError": "Impossibile preparare il link. Riprova.",
+  "tickets.staffLinks.regenerate": "Crea un nuovo link",
+  "tickets.staffLinks.regenerateConfirm": "Creare un nuovo link? Il link attuale e quello di riserva smetteranno di funzionare. Se l'orario dell'email è già passato, invieremo subito il nuovo link via email ai membri della tua pagina.",
+  "tickets.staffLinks.regenerated": "Nuovo link creato",
+  "tickets.staffLinks.emailedAt": "Inviato via email ai membri della tua pagina il {date}",
+  "tickets.staffLinks.emailScheduled": "Sarà inviato via email ai membri della tua pagina verso il {date}",
+  "tickets.staffLinks.legacyTitle": "Link con nome",
+  "tickets.staffLinks.legacyNote": "Link creati in precedenza. Si possono usare fino alla scadenza."
 }

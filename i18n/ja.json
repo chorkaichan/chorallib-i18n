@@ -1669,6 +1669,7 @@
   "tickets.staff.result.ok": "入場できます",
   "tickets.staff.result.already": "入場済みです",
   "tickets.staff.result.alreadyDetail": "{time} に {by} で入場済み",
+  "tickets.staff.result.alreadyDetailAt": "{time} に入場済み",
   "tickets.staff.result.notFound": "このイベントのチケットではありません",
   "tickets.staff.result.notTicket": "チケットの QR コードではありません",
   "tickets.staff.result.invalid": "使えないチケットです",
@@ -2154,5 +2155,15 @@
   "tickets.staffFallback.unavailable": "チケットの一覧を読み込めませんでした。予備の一覧は公演の前日から用意します。電波を確かめて開き直すか、主催者に確認してください。",
   "tickets.staffLinks.fallbackTitle": "障害のときの予備のリンク",
   "tickets.staffLinks.fallbackNote": "ChoralLib のサーバーの障害で上のリンクを開けないときに使います。別のクラウドに置いた予備の画面で、公演の前日から 5 分ごとに更新するチケットの一覧を使って入場確認ができます。上のリンクと一緒にスタッフに渡してください。",
-  "tickets.staffLinks.fallbackCopy": "予備のリンクをコピー"
+  "tickets.staffLinks.fallbackCopy": "予備のリンクをコピー",
+  "tickets.staffLinks.sharedDescription": "受付のスタッフに渡すリンクです。公演ごとに 1 つで、ログインせずに QR コードの読み取りと入場処理ができます。スタッフには氏名・券種・チケット番号だけが見え、メールアドレスは見えません。開演の前日に、このリンクと予備のリンクをページのメンバーにメールでお送りします。有効期限は公演の翌日までです。",
+  "tickets.staffLinks.show": "リンクを表示する",
+  "tickets.staffLinks.prepareError": "リンクを用意できませんでした。もう一度お試しください。",
+  "tickets.staffLinks.regenerate": "リンクを作り直す",
+  "tickets.staffLinks.regenerateConfirm": "リンクを作り直しますか？いまのリンクと予備のリンクは使えなくなります。メールを送る時刻を過ぎていれば、新しいリンクをページのメンバーにすぐメールでお送りします。",
+  "tickets.staffLinks.regenerated": "リンクを作り直しました",
+  "tickets.staffLinks.emailedAt": "{date} にページのメンバーへメールで送りました",
+  "tickets.staffLinks.emailScheduled": "{date} ごろにページのメンバーへメールで送ります",
+  "tickets.staffLinks.legacyTitle": "名前を付けて発行したリンク",
+  "tickets.staffLinks.legacyNote": "以前に発行したリンクです。有効期限まで使えます。"
 }

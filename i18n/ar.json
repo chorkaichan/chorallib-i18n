@@ -1669,6 +1669,7 @@
   "tickets.staff.result.ok": "يمكنه الدخول",
   "tickets.staff.result.already": "تم الدخول مسبقًا",
   "tickets.staff.result.alreadyDetail": "دخل في {time} بواسطة {by}",
+  "tickets.staff.result.alreadyDetailAt": "تم تسجيل الدخول في {time}",
   "tickets.staff.result.notFound": "ليست تذكرة لهذه الفعالية",
   "tickets.staff.result.notTicket": "ليس رمز QR لتذكرة",
   "tickets.staff.result.invalid": "تذكرة غير صالحة",
@@ -2154,5 +2155,15 @@
   "tickets.staffFallback.unavailable": "تعذّر تحميل قائمة التذاكر. تُجهَّز القائمة الاحتياطية بدءًا من اليوم السابق للفعالية. تحقّق من الاتصال وأعد فتح الصفحة، أو تواصل مع المنظّم.",
   "tickets.staffLinks.fallbackTitle": "رابط احتياطي عند الأعطال",
   "tickets.staffLinks.fallbackNote": "استخدمه عندما يتعذّر فتح الرابط أعلاه بسبب عطل في خوادم ChoralLib. الصفحة الاحتياطية مستضافة على سحابة أخرى وتفحص التذاكر وفق قائمة تُحدَّث كل 5 دقائق بدءًا من اليوم السابق للفعالية. أعطه لفريق العمل مع الرابط أعلاه.",
-  "tickets.staffLinks.fallbackCopy": "نسخ الرابط الاحتياطي"
+  "tickets.staffLinks.fallbackCopy": "نسخ الرابط الاحتياطي",
+  "tickets.staffLinks.sharedDescription": "أعطِ هذا الرابط لفريق الاستقبال. لكل عرض رابط واحد، ويمكن به مسح رموز QR وتسجيل دخول الحضور دون تسجيل الدخول إلى حساب. يرى الفريق الأسماء وأنواع التذاكر وأرقامها فقط، ولا يرى عناوين البريد الإلكتروني. قبل العرض بيوم نرسل هذا الرابط والرابط الاحتياطي بالبريد الإلكتروني إلى أعضاء صفحتك. الرابط صالح حتى اليوم التالي للعرض.",
+  "tickets.staffLinks.show": "عرض الرابط",
+  "tickets.staffLinks.prepareError": "تعذّر تجهيز الرابط. يُرجى المحاولة مرة أخرى.",
+  "tickets.staffLinks.regenerate": "إنشاء رابط جديد",
+  "tickets.staffLinks.regenerateConfirm": "هل تريد إنشاء رابط جديد؟ سيتوقف الرابط الحالي والرابط الاحتياطي عن العمل. إذا كان وقت إرسال البريد قد مضى، فسنرسل الرابط الجديد فورًا إلى أعضاء صفحتك.",
+  "tickets.staffLinks.regenerated": "تم إنشاء رابط جديد",
+  "tickets.staffLinks.emailedAt": "أُرسل بالبريد الإلكتروني إلى أعضاء صفحتك في {date}",
+  "tickets.staffLinks.emailScheduled": "سيُرسل بالبريد الإلكتروني إلى أعضاء صفحتك نحو {date}",
+  "tickets.staffLinks.legacyTitle": "روابط بأسماء",
+  "tickets.staffLinks.legacyNote": "روابط صدرت من قبل. يمكن استخدامها حتى انتهاء صلاحيتها."
 }
