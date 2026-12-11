@@ -1653,6 +1653,7 @@
   "tickets.roster.status.refunded": "Tagasi makstud",
   "tickets.staff.title": "Sissepääsu kontroll",
   "tickets.staff.invalidLink": "Seda linki ei saa kasutada. See on aegunud või korraldaja on selle tühistanud. Küsige korraldajalt uut linki.",
+  "tickets.staff.unsentKeptForNewLink": "Sellest seadmest veel saatmata sissepääsud: {count}. Ava korraldaja uus link selles seadmes, et need saata.",
   "tickets.staff.count": "Sisenenud: {checked} / {total}",
   "tickets.staff.pending": "Saatmata: {count}",
   "tickets.staff.startCamera": "Skanni QR-kood",
@@ -1669,6 +1670,7 @@
   "tickets.staff.result.ok": "Võib siseneda",
   "tickets.staff.result.already": "Juba sisenenud",
   "tickets.staff.result.alreadyDetail": "Sisenes {time}, kinnitas {by}",
+  "tickets.staff.result.alreadyDetailAt": "Sisse lastud kell {time}",
   "tickets.staff.result.notFound": "Pole selle ürituse pilet",
   "tickets.staff.result.notTicket": "Pole pileti QR-kood",
   "tickets.staff.result.invalid": "Seda piletit ei saa kasutada",
@@ -2154,5 +2156,15 @@
   "tickets.staffFallback.unavailable": "Piletite nimekirja ei õnnestunud laadida. Varunimekiri valmib üritusele eelneval päeval. Kontrolli ühendust ja ava leht uuesti või küsi korraldajalt.",
   "tickets.staffLinks.fallbackTitle": "Varulink rikete puhuks",
   "tickets.staffLinks.fallbackNote": "Kasuta seda, kui ülalolev link ei avane ChoralLibi serverite rikke tõttu. Varuleht asub teises pilves ja kontrollib pileteid nimekirja järgi, mida uuendatakse alates üritusele eelnevast päevast iga 5 minuti järel. Anna see töötajatele koos ülaloleva lingiga.",
-  "tickets.staffLinks.fallbackCopy": "Kopeeri varulink"
+  "tickets.staffLinks.fallbackCopy": "Kopeeri varulink",
+  "tickets.staffLinks.sharedDescription": "Anna see link vastuvõtu töötajatele. Igal etendusel on üks link, millega saab QR-koode skannida ja külalisi sisse lasta ilma sisse logimata. Töötajad näevad ainult nimesid, piletitüüpe ja piletinumbreid, mitte e-posti aadresse. Etendusele eelneval päeval saadame selle lingi ja varulingi e-postiga sinu lehe liikmetele. Link kehtib etendusele järgneva päevani.",
+  "tickets.staffLinks.show": "Näita linki",
+  "tickets.staffLinks.prepareError": "Linki ei õnnestunud ette valmistada. Proovi uuesti.",
+  "tickets.staffLinks.regenerate": "Loo uus link",
+  "tickets.staffLinks.regenerateConfirm": "Kas luua uus link? Praegune link ja varulink lakkavad töötamast. Praegust linki kasutavas seadmes veel saatmata sissepääsud saadetakse, kui selles seadmes avatakse uus link. Kui e-kirja saatmise aeg on möödas, saadame uue lingi sinu lehe liikmetele umbes 5 minuti jooksul.",
+  "tickets.staffLinks.regenerated": "Uus link loodud",
+  "tickets.staffLinks.emailedAt": "Saadetud e-postiga sinu lehe liikmetele {date}",
+  "tickets.staffLinks.emailScheduled": "Saadetakse e-postiga sinu lehe liikmetele umbes {date}",
+  "tickets.staffLinks.legacyTitle": "Nimega lingid",
+  "tickets.staffLinks.legacyNote": "Varem väljastatud lingid. Neid saab kasutada kuni aegumiseni."
 }

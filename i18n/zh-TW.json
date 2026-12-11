@@ -1653,6 +1653,7 @@
   "tickets.roster.status.refunded": "已退款",
   "tickets.staff.title": "入場驗票",
   "tickets.staff.invalidLink": "此連結無法使用。它已過期，或已被主辦方撤銷。請向主辦方索取新連結。",
+  "tickets.staff.unsentKeptForNewLink": "此裝置上尚未送出的入場紀錄：{count} 筆。在此裝置上開啟主辦單位的新連結即可送出。",
   "tickets.staff.count": "已入場 {checked} / {total} 張",
   "tickets.staff.pending": "{count} 筆未傳送",
   "tickets.staff.startCamera": "掃描 QR 碼",
@@ -1669,6 +1670,7 @@
   "tickets.staff.result.ok": "可以入場",
   "tickets.staff.result.already": "已入場",
   "tickets.staff.result.alreadyDetail": "{by} 於 {time} 辦理入場",
+  "tickets.staff.result.alreadyDetailAt": "{time} 已入場",
   "tickets.staff.result.notFound": "不是本活動的票券",
   "tickets.staff.result.notTicket": "不是票券的 QR 碼",
   "tickets.staff.result.invalid": "此票券無法使用",
@@ -2154,5 +2156,15 @@
   "tickets.staffFallback.unavailable": "無法載入票券清單。備用清單會從演出前一天開始準備。請檢查網路後重新開啟，或聯絡主辦單位。",
   "tickets.staffLinks.fallbackTitle": "故障時的備用連結",
   "tickets.staffLinks.fallbackNote": "當因 ChoralLib 伺服器故障無法開啟上方連結時使用。備用頁面位於另一個雲端平台，使用從演出前一天開始每 5 分鐘更新的票券清單進行入場確認。請與上方連結一起交給工作人員。",
-  "tickets.staffLinks.fallbackCopy": "複製備用連結"
+  "tickets.staffLinks.fallbackCopy": "複製備用連結",
+  "tickets.staffLinks.sharedDescription": "這是交給接待人員的連結。每場演出一個連結，不需登入即可掃描 QR 碼並辦理入場。工作人員只會看到姓名、票種和票號，看不到電子郵件地址。演出前一天，我們會以電子郵件將此連結和備用連結寄給頁面成員。有效期限至演出隔天。",
+  "tickets.staffLinks.show": "顯示連結",
+  "tickets.staffLinks.prepareError": "無法準備連結，請再試一次。",
+  "tickets.staffLinks.regenerate": "重新產生連結",
+  "tickets.staffLinks.regenerateConfirm": "要重新產生連結嗎？目前的連結和備用連結將無法使用。使用目前連結的裝置上尚未送出的入場紀錄，會在該裝置上開啟新連結時送出。如果已過寄送郵件的時間，我們會在約 5 分鐘內以電子郵件將新連結寄給頁面成員。",
+  "tickets.staffLinks.regenerated": "已重新產生連結",
+  "tickets.staffLinks.emailedAt": "已於 {date} 以電子郵件寄給頁面成員",
+  "tickets.staffLinks.emailScheduled": "將於 {date} 左右以電子郵件寄給頁面成員",
+  "tickets.staffLinks.legacyTitle": "有名稱的連結",
+  "tickets.staffLinks.legacyNote": "先前發放的連結，在有效期限內仍可使用。"
 }

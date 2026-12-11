@@ -1653,6 +1653,7 @@
   "tickets.roster.status.refunded": "Erstattet",
   "tickets.staff.title": "Einlasskontrolle",
   "tickets.staff.invalidLink": "Dieser Link ist nicht nutzbar. Er ist abgelaufen oder wurde vom Veranstalter widerrufen. Bitte den Veranstalter um einen neuen Link.",
+  "tickets.staff.unsentKeptForNewLink": "Noch nicht gesendete Check-ins auf diesem Gerät: {count}. Öffne den neuen Link des Veranstalters auf diesem Gerät, um sie zu senden.",
   "tickets.staff.count": "Eingecheckt: {checked} / {total}",
   "tickets.staff.pending": "{count} noch nicht gesendet",
   "tickets.staff.startCamera": "QR-Code scannen",
@@ -1669,6 +1670,7 @@
   "tickets.staff.result.ok": "Einlass OK",
   "tickets.staff.result.already": "Bereits eingecheckt",
   "tickets.staff.result.alreadyDetail": "Eingecheckt um {time} von {by}",
+  "tickets.staff.result.alreadyDetailAt": "Eingecheckt um {time}",
   "tickets.staff.result.notFound": "Kein Ticket für diese Veranstaltung",
   "tickets.staff.result.notTicket": "Kein Ticket-QR-Code",
   "tickets.staff.result.invalid": "Dieses Ticket ist ungültig",
@@ -2154,5 +2156,15 @@
   "tickets.staffFallback.unavailable": "Die Ticketliste konnte nicht geladen werden. Die Ersatzliste wird ab dem Vortag der Veranstaltung bereitgestellt. Prüfe deine Verbindung und öffne die Seite erneut oder frage den Veranstalter.",
   "tickets.staffLinks.fallbackTitle": "Ersatzlink bei Störungen",
   "tickets.staffLinks.fallbackNote": "Verwende diesen Link, wenn sich der Link oben wegen einer Störung der ChoralLib-Server nicht öffnen lässt. Die Ersatzseite liegt in einer anderen Cloud und prüft Tickets mit einer Liste, die ab dem Vortag der Veranstaltung alle 5 Minuten aktualisiert wird. Gib ihn deinem Team zusammen mit dem Link oben.",
-  "tickets.staffLinks.fallbackCopy": "Ersatzlink kopieren"
+  "tickets.staffLinks.fallbackCopy": "Ersatzlink kopieren",
+  "tickets.staffLinks.sharedDescription": "Gib diesen Link an das Personal am Einlass weiter. Es gibt einen Link pro Aufführung. Damit können QR-Codes ohne Anmeldung gescannt und Gäste eingecheckt werden. Das Personal sieht nur Namen, Ticketarten und Ticketnummern, keine E-Mail-Adressen. Am Tag vor der Aufführung senden wir diesen Link und den Ersatzlink per E-Mail an die Mitglieder deiner Seite. Der Link ist bis zum Tag nach der Aufführung gültig.",
+  "tickets.staffLinks.show": "Link anzeigen",
+  "tickets.staffLinks.prepareError": "Der Link konnte nicht vorbereitet werden. Bitte versuche es erneut.",
+  "tickets.staffLinks.regenerate": "Neuen Link erstellen",
+  "tickets.staffLinks.regenerateConfirm": "Neuen Link erstellen? Der aktuelle Link und der Ersatzlink funktionieren dann nicht mehr. Noch nicht gesendete Check-ins auf einem Gerät mit dem aktuellen Link werden gesendet, sobald der neue Link auf diesem Gerät geöffnet wird. Ist der Zeitpunkt der E-Mail schon vorbei, senden wir den neuen Link in etwa 5 Minuten per E-Mail an die Mitglieder deiner Seite.",
+  "tickets.staffLinks.regenerated": "Neuer Link erstellt",
+  "tickets.staffLinks.emailedAt": "Am {date} per E-Mail an die Mitglieder deiner Seite gesendet",
+  "tickets.staffLinks.emailScheduled": "Wird gegen {date} per E-Mail an die Mitglieder deiner Seite gesendet",
+  "tickets.staffLinks.legacyTitle": "Links mit Namen",
+  "tickets.staffLinks.legacyNote": "Früher erstellte Links. Sie können bis zum Ablauf verwendet werden."
 }
