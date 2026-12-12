@@ -1174,6 +1174,7 @@
   "subscription.section.official.feature7": "إنشاء فعاليات",
   "subscription.section.official.featureTickets": "بيع تذاكر الفعاليات",
   "subscription.section.official.featureTickets.note": "مع تذاكر إلكترونية وتسجيل الدخول عند الباب. تُفرض رسوم على كل عملية بيع",
+  "subscription.section.official.featureTickets.countries": "متاح في: {countries}",
   "subscription.section.official.feature8": "نموذج الاتصال",
   "subscription.section.official.feature9": "ميزة المتابعة",
   "subscription.section.official.feature9.note": "يمكن للمستخدمين المسجلين متابعة صفحتك وتلقي إشعارات تلقائية عبر البريد الإلكتروني عند نشر المدوّنات أو الفعاليات",

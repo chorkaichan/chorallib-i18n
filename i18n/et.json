@@ -1174,6 +1174,7 @@
   "subscription.section.official.feature7": "Ürituste loomine",
   "subscription.section.official.featureTickets": "Ürituste piletimüük",
   "subscription.section.official.featureTickets.note": "E-piletite ja kohapealse sissepääsukontrolliga. Iga müügi pealt võetakse tasu",
+  "subscription.section.official.featureTickets.countries": "Saadaval riikides ja piirkondades: {countries}",
   "subscription.section.official.feature8": "Kontaktivorm",
   "subscription.section.official.feature9": "Jälgimise funktsioon",
   "subscription.section.official.feature9.note": "Sisselogitud kasutajad saavad teie lehte jälgida ja saavad automaatse e-posti teavituse, kui avaldate blogipostituse või ürituse",

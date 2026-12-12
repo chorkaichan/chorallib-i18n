@@ -1174,6 +1174,7 @@
   "subscription.section.official.feature7": "이벤트 만들기",
   "subscription.section.official.featureTickets": "이벤트 티켓 판매",
   "subscription.section.official.featureTickets.note": "전자 티켓과 현장 입장 확인 제공. 판매 금액에 따라 수수료가 부과됩니다",
+  "subscription.section.official.featureTickets.countries": "지원 국가 및 지역: {countries}",
   "subscription.section.official.feature8": "문의 양식",
   "subscription.section.official.feature9": "팔로우 기능",
   "subscription.section.official.feature9.note": "로그인한 사용자가 페이지를 팔로우하면 블로그 또는 이벤트 게시 시 자동으로 이메일 알림을 받을 수 있습니다",

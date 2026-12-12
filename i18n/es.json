@@ -1174,6 +1174,7 @@
   "subscription.section.official.feature7": "Crear eventos",
   "subscription.section.official.featureTickets": "Venta de entradas para eventos",
   "subscription.section.official.featureTickets.note": "Con entradas electrónicas y control de acceso en la puerta. Se cobra una comisión por cada venta",
+  "subscription.section.official.featureTickets.countries": "Disponible en: {countries}",
   "subscription.section.official.feature8": "Formulario de contacto",
   "subscription.section.official.feature9": "Función de seguimiento",
   "subscription.section.official.feature9.note": "Los usuarios registrados pueden seguir tu página y recibir notificaciones automáticas por correo electrónico cuando publiques blogs o eventos",
