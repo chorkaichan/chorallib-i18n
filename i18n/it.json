@@ -1445,6 +1445,7 @@
   "competition.entry.form.pieces": "Repertorio",
   "competition.entry.form.setPiece.select": "Scegli un brano d'obbligo",
   "competition.entry.form.artists": "Direttori e accompagnatori",
+  "competition.entry.form.artistRole": "Ruolo di {name}",
   "competition.entry.form.artistsMerged": "Le righe di {name} sono state unite in una, quindi il ruolo «{role}» è stato rimosso.",
   "competition.entry.form.artistsMerged.undo": "Annulla",
   "competition.entry.form.error.award": "Alcuni dei premi selezionati non sono disponibili",
