@@ -86,6 +86,8 @@
   "consent.reject": "すべて拒否",
   "consent.acceptAll": "すべて同意",
   "consent.accept": "選択した内容で保存",
+  "consent.customize": "詳しく設定",
+  "consent.back": "戻る",
   "consent.settings": "プライバシー設定",
   "top.title": "ChoralLib",
   "top.lead": "今日なに歌う？",

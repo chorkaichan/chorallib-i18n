@@ -86,6 +86,8 @@
   "consent.reject": "모두 거부",
   "consent.acceptAll": "모두 동의",
   "consent.accept": "선택한 내용 저장",
+  "consent.customize": "세부 설정",
+  "consent.back": "뒤로",
   "consent.settings": "개인정보 설정",
   "top.title": "ChoralLib",
   "top.lead": "오늘은 뭘 부를까?",

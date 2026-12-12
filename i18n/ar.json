@@ -86,6 +86,8 @@
   "consent.reject": "رفض الكل",
   "consent.acceptAll": "قبول الكل",
   "consent.accept": "حفظ اختياراتي",
+  "consent.customize": "تخصيص",
+  "consent.back": "رجوع",
   "consent.settings": "إعدادات الخصوصية",
   "top.title": "ChoralLib",
   "top.lead": "إيش تغني اليوم؟",
