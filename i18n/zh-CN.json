@@ -77,7 +77,7 @@
   "footer.privacy": "隐私政策",
   "footer.organization": "关于我们",
   "consent.title": "隐私保护",
-  "consent.description": "请允许我们收集使用情况和错误信息，帮助我们改进 ChoralLib。除提供服务所必需的信息外，我们只收集您同意的项目。您可以随时通过页面底部的“隐私设置”更改选择。详情请参阅我们的<a href='/privacy' target='_blank' rel='noreferrer noopener' class='text-primary underline'>隐私政策</a>。",
+  "consent.description": "本服务可能会收集以下数据以改善用户体验。除提供服务所必需的信息外，我们只收集您同意的项目。您可以随时通过页面底部的“隐私设置”更改选择。有关数据收集和处理的详情，请参阅我们的<a href='/privacy' target='_blank' rel='noreferrer noopener' class='text-primary underline'>隐私政策</a>。",
   "consent.system": "服务运营所需信息",
   "consent.mixpanel": "用户分析数据（提供给：Mixpanel）",
   "consent.mixpanel.purpose": "统计常用的页面和功能，以及您通过哪些链接或广告访问本站，用于改进服务。",
