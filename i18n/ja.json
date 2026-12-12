@@ -1174,6 +1174,7 @@
   "subscription.section.official.feature7": "イベントの作成",
   "subscription.section.official.featureTickets": "イベントのチケット販売",
   "subscription.section.official.featureTickets.note": "電子チケットと当日の入場確認つき。チケットの売上に応じた手数料がかかります",
+  "subscription.section.official.featureTickets.countries": "対応している国と地域: {countries}",
   "subscription.section.official.feature8": "お問い合わせフォーム",
   "subscription.section.official.feature9": "フォロー機能",
   "subscription.section.official.feature9.note": "ログインユーザーがフォローでき、ブログ・イベント公開時にフォロワーへ自動メール送信",

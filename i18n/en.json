@@ -1174,6 +1174,7 @@
   "subscription.section.official.feature7": "Create events",
   "subscription.section.official.featureTickets": "Ticket sales for events",
   "subscription.section.official.featureTickets.note": "With e-tickets and check-in at the door. A fee is charged on each sale",
+  "subscription.section.official.featureTickets.countries": "Available in: {countries}",
   "subscription.section.official.feature8": "Contact form",
   "subscription.section.official.feature9": "Follow feature",
   "subscription.section.official.feature9.note": "Logged-in users can follow your page and receive automatic email notifications when you publish blogs or events",

@@ -1174,6 +1174,7 @@
   "subscription.section.official.feature7": "Создание мероприятий",
   "subscription.section.official.featureTickets": "Продажа билетов на мероприятия",
   "subscription.section.official.featureTickets.note": "С электронными билетами и проверкой на входе. С каждой продажи взимается комиссия",
+  "subscription.section.official.featureTickets.countries": "Доступно в странах и регионах: {countries}",
   "subscription.section.official.feature8": "Контактная форма",
   "subscription.section.official.feature9": "Функция подписки",
   "subscription.section.official.feature9.note": "Зарегистрированные пользователи могут подписаться на вашу страницу и получать автоматические уведомления по электронной почте при публикации блогов или мероприятий",
