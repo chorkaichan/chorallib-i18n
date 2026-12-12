@@ -86,6 +86,8 @@
   "consent.reject": "全部拒絕",
   "consent.acceptAll": "全部同意",
   "consent.accept": "儲存所選內容",
+  "consent.customize": "自訂設定",
+  "consent.back": "返回",
   "consent.settings": "隱私設定",
   "top.title": "ChoralLib",
   "top.lead": "今天想唱什麼呢？",

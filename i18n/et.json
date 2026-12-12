@@ -86,6 +86,8 @@
   "consent.reject": "Keeldu kõigist",
   "consent.acceptAll": "Nõustu kõigiga",
   "consent.accept": "Salvesta minu valik",
+  "consent.customize": "Kohanda",
+  "consent.back": "Tagasi",
   "consent.settings": "Privaatsusseaded",
   "top.title": "ChoralLib",
   "top.lead": "Mida täna laulad?",

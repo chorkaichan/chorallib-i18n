@@ -86,6 +86,8 @@
   "consent.reject": "Reject all",
   "consent.acceptAll": "Accept all",
   "consent.accept": "Save my choices",
+  "consent.customize": "Customize",
+  "consent.back": "Back",
   "consent.settings": "Privacy settings",
   "top.title": "ChoralLib",
   "top.lead": "What's your song today?",

@@ -86,6 +86,8 @@
   "consent.reject": "Відхилити все",
   "consent.acceptAll": "Прийняти все",
   "consent.accept": "Зберегти вибір",
+  "consent.customize": "Налаштувати",
+  "consent.back": "Назад",
   "consent.settings": "Налаштування конфіденційності",
   "top.title": "ChoralLib",
   "top.lead": "Що заспіваємо сьогодні?",

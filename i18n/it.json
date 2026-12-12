@@ -86,6 +86,8 @@
   "consent.reject": "Rifiuta tutto",
   "consent.acceptAll": "Accetta tutto",
   "consent.accept": "Salva le mie scelte",
+  "consent.customize": "Personalizza",
+  "consent.back": "Indietro",
   "consent.settings": "Impostazioni privacy",
   "top.title": "ChoralLib",
   "top.lead": "Cosa cantiamo oggi?",
