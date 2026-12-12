@@ -1445,6 +1445,7 @@
   "competition.entry.form.pieces": "Repertorio",
   "competition.entry.form.setPiece.select": "Elegir obra obligatoria",
   "competition.entry.form.artists": "Directores y acompañantes",
+  "competition.entry.form.artistRole": "Función de {name}",
   "competition.entry.form.artistsMerged": "Las filas de {name} se combinaron en una, por lo que se quitó el rol «{role}».",
   "competition.entry.form.artistsMerged.undo": "Deshacer",
   "competition.entry.form.error.award": "Algunos de los premios seleccionados no están disponibles",
