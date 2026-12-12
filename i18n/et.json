@@ -77,7 +77,7 @@
   "footer.privacy": "Privaatsuspoliitika",
   "footer.organization": "Meist",
   "consent.title": "Teie privaatsuse kaitseks",
-  "consent.description": "Aidake meil ChoralLibi paremaks muuta ja lubage meil koguda kasutus- ja veaandmeid. Peale teenuse toimimiseks vajaliku kogume ainult neid andmeid, millega nõustute. Saate oma valikut igal ajal muuta lehe allosas olevast lingist „Privaatsusseaded“. Lähemalt lugege meie <a href='/privacy' target='_blank' rel='noreferrer noopener' class='text-primary underline'>privaatsuspoliitikast</a>.",
+  "consent.description": "See teenus võib kasutuskogemuse parandamiseks koguda järgmisi andmeid. Peale teenuse osutamiseks vajaliku kogume ainult neid andmeid, millega nõustute. Saate oma valikut igal ajal muuta lehe allosas olevast lingist „Privaatsusseaded“. Andmete kogumise ja käsitlemise kohta lugege lähemalt meie <a href='/privacy' target='_blank' rel='noreferrer noopener' class='text-primary underline'>privaatsuspoliitikast</a>.",
   "consent.system": "Teenuse toimimiseks vajalik teave",
   "consent.mixpanel": "Kasutajaanalüütika andmed (edastatakse: Mixpanel)",
   "consent.mixpanel.purpose": "Loendab, milliseid lehti ja funktsioone kasutatakse ning millise lingi või reklaami kaudu tulite, et teenust parandada.",

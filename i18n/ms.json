@@ -77,7 +77,7 @@
   "footer.privacy": "Dasar Privasi",
   "footer.organization": "Tentang Kami",
   "consent.title": "Untuk Privasi Anda",
-  "consent.description": "Bantu kami menambah baik ChoralLib dengan membenarkan kami mengumpul data penggunaan dan ralat. Selain yang diperlukan untuk menjalankan perkhidmatan, kami hanya mengumpul item yang anda persetujui. Anda boleh menukar pilihan pada bila-bila masa melalui \"Tetapan privasi\" di bahagian bawah halaman. Sila lihat <a href='/privacy' target='_blank' rel='noreferrer noopener' class='text-primary underline'>Dasar Privasi</a> kami untuk butiran.",
+  "consent.description": "Perkhidmatan ini mungkin mengumpul data berikut untuk meningkatkan pengalaman pengguna. Selain yang diperlukan untuk menyediakan perkhidmatan, kami hanya mengumpul item yang anda persetujui. Anda boleh menukar pilihan pada bila-bila masa melalui \"Tetapan privasi\" di bahagian bawah halaman. Sila lihat <a href='/privacy' target='_blank' rel='noreferrer noopener' class='text-primary underline'>Dasar Privasi</a> kami untuk butiran mengenai pengumpulan dan pengendalian data.",
   "consent.system": "Maklumat yang diperlukan untuk operasi perkhidmatan",
   "consent.mixpanel": "Data analitik pengguna (disediakan kepada: Mixpanel)",
   "consent.mixpanel.purpose": "Mengira halaman dan ciri yang digunakan serta pautan atau iklan yang membawa anda ke sini, untuk menambah baik perkhidmatan.",

@@ -77,7 +77,7 @@
   "footer.privacy": "Politique de confidentialité",
   "footer.organization": "À propos",
   "consent.title": "Protection de vos données",
-  "consent.description": "Aidez-nous à améliorer ChoralLib en nous autorisant à collecter des données d'utilisation et d'erreurs. En dehors de ce qui est nécessaire au fonctionnement du service, nous ne collectons que les éléments que vous acceptez. Vous pouvez modifier votre choix à tout moment via « Paramètres de confidentialité » en bas de page. Consultez notre <a href='/privacy' target='_blank' rel='noreferrer noopener' class='text-primary underline'>Politique de confidentialité</a> pour plus de détails.",
+  "consent.description": "Ce service peut collecter les données suivantes pour améliorer l'expérience utilisateur. En dehors de ce qui est nécessaire à la fourniture du service, nous ne collectons que les éléments que vous acceptez. Vous pouvez modifier votre choix à tout moment via « Paramètres de confidentialité » en bas de page. Consultez notre <a href='/privacy' target='_blank' rel='noreferrer noopener' class='text-primary underline'>Politique de confidentialité</a> pour plus de détails.",
   "consent.system": "Informations nécessaires au fonctionnement du service",
   "consent.mixpanel": "Données d'analyse utilisateur (fournies à : Mixpanel)",
   "consent.mixpanel.purpose": "Compte les pages et fonctionnalités utilisées, ainsi que les liens ou publicités qui vous ont amené ici, afin d'améliorer le service.",
