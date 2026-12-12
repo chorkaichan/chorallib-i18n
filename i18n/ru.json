@@ -1451,6 +1451,7 @@
   "competition.entry.form.pieces": "Исполненные произведения",
   "competition.entry.form.setPiece.select": "Выбрать обязательное произведение",
   "competition.entry.form.artists": "Дирижёры и концертмейстеры",
+  "competition.entry.form.artistRole": "Роль: {name}",
   "competition.entry.form.artistsMerged": "Строки «{name}» объединены в одну, поэтому роль «{role}» удалена.",
   "competition.entry.form.artistsMerged.undo": "Отменить",
   "competition.entry.form.error.award": "Некоторые из выбранных наград недоступны",

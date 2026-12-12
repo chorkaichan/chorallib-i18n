@@ -1451,6 +1451,7 @@
   "competition.entry.form.pieces": "Répertoire",
   "competition.entry.form.setPiece.select": "Choisir une pièce imposée",
   "competition.entry.form.artists": "Chefs de chœur et accompagnateurs",
+  "competition.entry.form.artistRole": "Rôle de {name}",
   "competition.entry.form.artistsMerged": "Les lignes de {name} ont été fusionnées : le rôle « {role} » a été retiré.",
   "competition.entry.form.artistsMerged.undo": "Annuler",
   "competition.entry.form.error.award": "Certains des prix sélectionnés ne sont pas disponibles",

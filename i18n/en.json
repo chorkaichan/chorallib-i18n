@@ -1451,6 +1451,7 @@
   "competition.entry.form.pieces": "Repertoire",
   "competition.entry.form.setPiece.select": "Choose a set piece",
   "competition.entry.form.artists": "Conductors and accompanists",
+  "competition.entry.form.artistRole": "Role of {name}",
   "competition.entry.form.artistsMerged": "{name}'s rows were merged into one, so the {role} role was removed.",
   "competition.entry.form.artistsMerged.undo": "Undo",
   "competition.entry.form.error.award": "Some of the selected awards are not available",
