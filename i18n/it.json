@@ -809,7 +809,7 @@
   "settings.account.delete.result.success": "Account eliminato",
   "settings.account.delete.result.error": "Impossibile eliminare l'account",
   "settings.account.delete.hasPages": "Non puoi eliminare il tuo account mentre gestisci delle pagine. Elimina prima tutte le tue pagine.",
-  "settings.account.delete.hasTickets": "Non puoi eliminare l'account finché possiedi biglietti, inclusi quelli in attesa di pagamento, per spettacoli non ancora terminati. Eliminalo dopo la fine degli spettacoli.",
+  "settings.account.delete.hasTickets": "Non puoi eliminare l'account finché possiedi biglietti, inclusi quelli in attesa di pagamento, per spettacoli non ancora terminati. Eliminalo dopo la fine degli spettacoli o dopo aver trasferito i biglietti.",
   "pages.title": "Gestione pagine",
   "pages.personal.title": "La mia pagina",
   "pages.personal.viewPublic": "Visualizza pagina pubblica",

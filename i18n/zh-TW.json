@@ -809,7 +809,7 @@
   "settings.account.delete.result.success": "帳號已刪除",
   "settings.account.delete.result.error": "刪除帳號失敗",
   "settings.account.delete.hasPages": "管理頁面期間無法刪除帳號。請先刪除所有頁面。",
-  "settings.account.delete.hasTickets": "持有尚未結束的演出的票券（包含待付款的票券）期間，無法刪除帳號。請在演出結束後再刪除。",
+  "settings.account.delete.hasTickets": "持有尚未結束的演出的票券（包含待付款的票券）期間，無法刪除帳號。請在演出結束或轉讓票券後再刪除。",
   "pages.title": "頁面管理",
   "pages.personal.title": "我的頁面",
   "pages.personal.viewPublic": "查看公開頁面",

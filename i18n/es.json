@@ -809,7 +809,7 @@
   "settings.account.delete.result.success": "Cuenta eliminada",
   "settings.account.delete.result.error": "Error al eliminar la cuenta",
   "settings.account.delete.hasPages": "No puedes eliminar tu cuenta mientras administras páginas. Elimina todas tus páginas primero.",
-  "settings.account.delete.hasTickets": "No puedes eliminar tu cuenta mientras tengas entradas, incluidas las pendientes de pago, para funciones que aún no han terminado. Elimínala cuando terminen las funciones.",
+  "settings.account.delete.hasTickets": "No puedes eliminar tu cuenta mientras tengas entradas, incluidas las pendientes de pago, para funciones que aún no han terminado. Elimínala cuando terminen las funciones o después de transferir las entradas.",
   "pages.title": "Gestión de páginas",
   "pages.personal.title": "Mi página",
   "pages.personal.viewPublic": "Ver página pública",

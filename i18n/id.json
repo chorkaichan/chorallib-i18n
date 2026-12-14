@@ -809,7 +809,7 @@
   "settings.account.delete.result.success": "Akun dihapus",
   "settings.account.delete.result.error": "Gagal menghapus akun",
   "settings.account.delete.hasPages": "Anda tidak dapat menghapus akun saat mengelola halaman. Silakan hapus semua halaman Anda terlebih dahulu.",
-  "settings.account.delete.hasTickets": "Anda tidak dapat menghapus akun selama masih memegang tiket, termasuk yang menunggu pembayaran, untuk pertunjukan yang belum berakhir. Hapus akun setelah pertunjukan berakhir.",
+  "settings.account.delete.hasTickets": "Anda tidak dapat menghapus akun selama masih memegang tiket, termasuk yang menunggu pembayaran, untuk pertunjukan yang belum berakhir. Hapus akun setelah pertunjukan berakhir atau setelah Anda mengalihkan tiketnya.",
   "pages.title": "Manajemen Halaman",
   "pages.personal.title": "Halaman Saya",
   "pages.personal.viewPublic": "Lihat Halaman Publik",

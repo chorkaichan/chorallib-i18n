@@ -809,7 +809,7 @@
   "settings.account.delete.result.success": "Compte supprimé",
   "settings.account.delete.result.error": "Échec de la suppression du compte",
   "settings.account.delete.hasPages": "Vous ne pouvez pas supprimer votre compte tant que vous gérez des pages. Veuillez d'abord supprimer toutes vos pages.",
-  "settings.account.delete.hasTickets": "Vous ne pouvez pas supprimer votre compte tant que vous détenez des billets, y compris en attente de paiement, pour des représentations qui ne sont pas terminées. Veuillez le supprimer une fois les représentations terminées.",
+  "settings.account.delete.hasTickets": "Vous ne pouvez pas supprimer votre compte tant que vous détenez des billets, y compris en attente de paiement, pour des représentations qui ne sont pas terminées. Veuillez le supprimer une fois les représentations terminées ou après avoir transféré les billets.",
   "pages.title": "Gestion des pages",
   "pages.personal.title": "Ma page",
   "pages.personal.viewPublic": "Voir la page publique",

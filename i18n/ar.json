@@ -809,7 +809,7 @@
   "settings.account.delete.result.success": "تم حذف الحساب",
   "settings.account.delete.result.error": "فشل حذف الحساب",
   "settings.account.delete.hasPages": "لا يمكنك حذف حسابك أثناء إدارة الصفحات. يرجى حذف جميع صفحاتك أولاً.",
-  "settings.account.delete.hasTickets": "لا يمكنك حذف حسابك ما دمت تحمل تذاكر، بما فيها التذاكر التي تنتظر الدفع، لعروض لم تنتهِ بعد. يُرجى حذفه بعد انتهاء العروض.",
+  "settings.account.delete.hasTickets": "لا يمكنك حذف حسابك ما دمت تحمل تذاكر، بما فيها التذاكر التي تنتظر الدفع، لعروض لم تنتهِ بعد. يُرجى حذفه بعد انتهاء العروض أو بعد نقل التذاكر.",
   "pages.title": "إدارة الصفحات",
   "pages.personal.title": "صفحتي",
   "pages.personal.viewPublic": "عرض الصفحة العامة",

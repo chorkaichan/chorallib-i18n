@@ -809,7 +809,7 @@
   "settings.account.delete.result.success": "Akaun telah dipadam",
   "settings.account.delete.result.error": "Gagal memadam akaun",
   "settings.account.delete.hasPages": "Anda tidak boleh memadam akaun semasa mengurus halaman. Sila padam semua halaman anda terlebih dahulu.",
-  "settings.account.delete.hasTickets": "Anda tidak boleh memadam akaun selagi anda memegang tiket, termasuk yang menunggu pembayaran, untuk persembahan yang belum tamat. Sila padamkannya selepas persembahan tamat.",
+  "settings.account.delete.hasTickets": "Anda tidak boleh memadam akaun selagi anda memegang tiket, termasuk yang menunggu pembayaran, untuk persembahan yang belum tamat. Sila padamkannya selepas persembahan tamat atau selepas anda memindahkan tiket.",
   "pages.title": "Pengurusan Halaman",
   "pages.personal.title": "Halaman Saya",
   "pages.personal.viewPublic": "Lihat Halaman Awam",

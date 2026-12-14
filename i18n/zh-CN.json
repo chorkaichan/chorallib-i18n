@@ -809,7 +809,7 @@
   "settings.account.delete.result.success": "账号已删除",
   "settings.account.delete.result.error": "删除账号失败",
   "settings.account.delete.hasPages": "管理页面期间无法删除账号。请先删除所有页面。",
-  "settings.account.delete.hasTickets": "持有尚未结束的演出的门票（包括待付款的门票）期间，无法删除账户。请在演出结束后再删除。",
+  "settings.account.delete.hasTickets": "持有尚未结束的演出的门票（包括待付款的门票）期间，无法删除账户。请在演出结束或转让门票后再删除。",
   "pages.title": "页面管理",
   "pages.personal.title": "我的页面",
   "pages.personal.viewPublic": "查看公开页面",

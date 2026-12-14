@@ -809,7 +809,7 @@
   "settings.account.delete.result.success": "Konto gelöscht",
   "settings.account.delete.result.error": "Konto konnte nicht gelöscht werden",
   "settings.account.delete.hasPages": "Sie können Ihr Konto nicht löschen, solange Sie Seiten verwalten. Bitte löschen Sie zuerst alle Ihre Seiten.",
-  "settings.account.delete.hasTickets": "Du kannst dein Konto nicht löschen, solange du Tickets (auch solche, die auf Zahlung warten) für noch nicht beendete Aufführungen besitzt. Bitte lösche es nach dem Ende der Aufführungen.",
+  "settings.account.delete.hasTickets": "Du kannst dein Konto nicht löschen, solange du Tickets (auch solche, die auf Zahlung warten) für noch nicht beendete Aufführungen besitzt. Bitte lösche es nach dem Ende der Aufführungen oder nachdem du die Tickets übertragen hast.",
   "pages.title": "Seitenverwaltung",
   "pages.personal.title": "Meine Seite",
   "pages.personal.viewPublic": "Öffentliche Seite ansehen",

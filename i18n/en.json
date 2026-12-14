@@ -809,7 +809,7 @@
   "settings.account.delete.result.success": "Account deleted",
   "settings.account.delete.result.error": "Failed to delete account",
   "settings.account.delete.hasPages": "You cannot delete your account while managing pages. Please delete all your pages first.",
-  "settings.account.delete.hasTickets": "You can't delete your account while you hold tickets, including those awaiting payment, for performances that haven't ended. Please delete it after the performances end.",
+  "settings.account.delete.hasTickets": "You can't delete your account while you hold tickets, including those awaiting payment, for performances that haven't ended. Please delete it after the performances end or after you transfer the tickets.",
   "pages.title": "Page Management",
   "pages.personal.title": "My Page",
   "pages.personal.viewPublic": "View Public Page",

@@ -809,7 +809,7 @@
   "settings.account.delete.result.success": "アカウントが削除されました",
   "settings.account.delete.result.error": "アカウントの削除に失敗しました",
   "settings.account.delete.hasPages": "ページを管理している間はアカウントを削除できません。先にすべてのページを削除してください。",
-  "settings.account.delete.hasTickets": "終わっていない公演のチケット（支払待ちを含む）を持っている間は、アカウントを削除できません。公演が終わってから削除してください。",
+  "settings.account.delete.hasTickets": "終わっていない公演のチケット（支払待ちを含む）を持っている間は、アカウントを削除できません。公演が終わるか、チケットを譲渡してから削除してください。",
   "pages.title": "ページ管理",
   "pages.personal.title": "マイページ",
   "pages.personal.viewPublic": "公開ページを見る",

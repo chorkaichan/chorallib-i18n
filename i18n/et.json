@@ -809,7 +809,7 @@
   "settings.account.delete.result.success": "Konto kustutati",
   "settings.account.delete.result.error": "Konto kustutamine ebaõnnestus",
   "settings.account.delete.hasPages": "Te ei saa kontot kustutada, kui haldate lehti. Kustutage esmalt kõik oma lehed.",
-  "settings.account.delete.hasTickets": "Sa ei saa oma kontot kustutada, kuni sul on pileteid (ka makset ootavaid) etendustele, mis pole veel lõppenud. Kustuta konto pärast etenduste lõppu.",
+  "settings.account.delete.hasTickets": "Sa ei saa oma kontot kustutada, kuni sul on pileteid (ka makset ootavaid) etendustele, mis pole veel lõppenud. Kustuta konto pärast etenduste lõppu või pärast piletite üleandmist.",
   "pages.title": "Lehtede haldus",
   "pages.personal.title": "Minu leht",
   "pages.personal.viewPublic": "Vaata avalikku lehte",
