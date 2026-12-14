@@ -1974,7 +1974,7 @@
   "tickets.sales.startConfirm.scheduled": "Non sarà possibile acquistare biglietti prima dell'inizio della vendita. La vendita inizia il {date}.",
   "page.external.edit.events.deleteLockedTitle": "Impossibile eliminare questo evento",
   "page.external.edit.events.deleteLocked": "Non è possibile eliminare eventi con biglietti in vendita o con acquirenti i cui incassi non sono ancora stati versati. Per eliminarlo, sospendi la vendita nella pagina di vendita dei biglietti e attendi il versamento, oppure annulla l'evento e rimborsa gli acquirenti.",
-  "page.external.edit.events.ticketPastStart": "Per gli eventi con vendita di biglietti, la data di inizio non può essere spostata a una data passata finché i ricavi non sono stati versati.",
+  "page.external.edit.events.ticketPastStart": "Per gli eventi con vendita di biglietti, le date di inizio e di fine non possono essere anticipate a una data passata finché i ricavi non sono stati versati.",
   "page.external.edit.events.ticketPaidOut": "Dopo il versamento dei ricavi di un evento, la data di inizio non può essere spostata a una data futura. La vendita dei biglietti non riapre dopo il versamento.",
   "page.external.edit.events.ticketReschedule": "Per questo evento sono in vendita dei biglietti. Se modifichi data e ora e salvi, gli acquirenti riceveranno automaticamente un avviso via e-mail. La validità dei link per l'accoglienza verrà estesa di conseguenza e le scadenze dei bonifici bancari verranno anticipate al nuovo orario di inizio.",
   "page.external.edit.deleteBlocked.title": "Impossibile eliminare questa pagina",

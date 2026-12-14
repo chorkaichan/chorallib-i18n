@@ -1974,7 +1974,7 @@
   "tickets.sales.startConfirm.scheduled": "Vor dem Verkaufsbeginn können keine Tickets gekauft werden. Der Verkauf beginnt am {date}.",
   "page.external.edit.events.deleteLockedTitle": "Diese Veranstaltung kann nicht gelöscht werden",
   "page.external.edit.events.deleteLocked": "Veranstaltungen, deren Tickets im Verkauf sind oder deren Verkaufserlöse noch nicht ausgezahlt wurden, können nicht gelöscht werden. Pausiere zum Löschen den Verkauf auf der Ticketverkaufsseite und warte die Auszahlung ab, oder sage die Veranstaltung ab und erstatte den Käufern das Geld.",
-  "page.external.edit.events.ticketPastStart": "Bei Veranstaltungen mit Ticketverkauf kann das Startdatum erst nach der Auszahlung der Verkaufserlöse auf ein vergangenes Datum geändert werden.",
+  "page.external.edit.events.ticketPastStart": "Bei Veranstaltungen mit Ticketverkauf können Start- und Enddatum erst nach der Auszahlung der Verkaufserlöse auf ein vergangenes Datum vorverlegt werden.",
   "page.external.edit.events.ticketPaidOut": "Nach der Auszahlung der Verkaufserlöse kann das Startdatum nicht mehr auf ein zukünftiges Datum verschoben werden. Der Ticketverkauf wird nach der Auszahlung nicht wieder geöffnet.",
   "page.external.edit.events.ticketReschedule": "Für diese Veranstaltung werden Tickets verkauft. Wenn du Datum und Uhrzeit änderst und speicherst, werden die Käufer automatisch per E-Mail benachrichtigt. Die Gültigkeit der Einlasslinks wird entsprechend verlängert, und Fristen für Banküberweisungen werden auf den neuen Beginn vorgezogen.",
   "page.external.edit.deleteBlocked.title": "Diese Seite kann nicht gelöscht werden",

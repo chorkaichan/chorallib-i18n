@@ -1974,7 +1974,7 @@
   "tickets.sales.startConfirm.scheduled": "Pileteid ei saa osta enne müügi algusaega. Müük algab {date}.",
   "page.external.edit.events.deleteLockedTitle": "Seda üritust ei saa kustutada",
   "page.external.edit.events.deleteLocked": "Üritusi, mille piletid on müügil või mille ostjate müügitulu pole veel välja makstud, ei saa kustutada. Kustutamiseks peatage müük piletimüügi lehel ja oodake väljamakset või tühistage üritus ja makske ostjatele raha tagasi.",
-  "page.external.edit.events.ticketPastStart": "Piletimüügiga ürituste alguskuupäeva ei saa muuta minevikku enne, kui müügitulu on välja makstud.",
+  "page.external.edit.events.ticketPastStart": "Piletimüügiga ürituste algus- ja lõpukuupäeva ei saa varasemaks minevikku muuta enne, kui müügitulu on välja makstud.",
   "page.external.edit.events.ticketPaidOut": "Kui ürituse müügitulu on välja makstud, ei saa selle alguskuupäeva tulevikku nihutada. Pärast väljamakset piletimüük uuesti ei avane.",
   "page.external.edit.events.ticketReschedule": "Sellele üritusele müüakse pileteid. Kui muudate kuupäeva ja kellaaega ning salvestate, teavitatakse ostjaid automaatselt e-kirjaga. Töötajate linkide kehtivusaega pikendatakse vastavalt ja pangaülekannete tähtajad tuuakse uue algusaja peale ettepoole.",
   "page.external.edit.deleteBlocked.title": "Seda lehte ei saa kustutada",
