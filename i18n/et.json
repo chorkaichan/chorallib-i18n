@@ -1866,6 +1866,7 @@
   "tickets.setup.timeZone": "Ajavöönd",
   "tickets.setup.timeZoneHint": "Kontserdi kuupäevi ja piletimüügi perioode tõlgendatakse selle ajavööndi aegadena.",
   "tickets.setup.timeZoneSaved": "Ajavöönd salvestatud",
+  "tickets.setup.timeZoneLocked": "Ajavööndit ei saa muuta, sest üks piletimüügiga etendus on juba lõppenud. Muutmine nihutaks etenduste kuupäevi ja kellaaegu.",
   "tickets.events.next.resume": "Müük on peatatud. Jätkake müüki, et piletilehel saaks taas osta.",
   "tickets.events.next.connectPending": "Ootab Stripe'i kontrolli. Müüki saate alustada, kui see on lõpetatud.",
   "tickets.overview.canceledRefunding": "See kontsert tühistati. Tasulisi pileteid makstakse automaatselt tagasi (jäänud {count, plural, one {# tellimus} other {# tellimust}}).",

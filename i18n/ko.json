@@ -1866,6 +1866,7 @@
   "tickets.setup.timeZone": "시간대",
   "tickets.setup.timeZoneHint": "공연 일시와 티켓 종류의 판매 기간은 이 시간대의 시각으로 처리됩니다.",
   "tickets.setup.timeZoneSaved": "시간대를 저장했습니다",
+  "tickets.setup.timeZoneLocked": "티켓을 판매한 공연 중 끝난 공연이 있어 시간대를 변경할 수 없습니다. 변경하면 공연 일시가 바뀌기 때문입니다.",
   "tickets.events.next.resume": "판매를 중지한 상태입니다. 재개하면 구매 화면에서 다시 구매할 수 있습니다.",
   "tickets.events.next.connectPending": "Stripe의 심사를 기다리고 있습니다. 심사가 끝나면 판매를 시작할 수 있습니다.",
   "tickets.overview.canceledRefunding": "이 공연은 취소되었습니다. 결제 완료된 티켓을 자동으로 환불하고 있습니다(남은 {count}건).",

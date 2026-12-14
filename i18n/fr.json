@@ -1866,6 +1866,7 @@
   "tickets.setup.timeZone": "Fuseau horaire",
   "tickets.setup.timeZoneHint": "Les dates des concerts et les périodes de vente des types de billets sont interprétées dans ce fuseau horaire.",
   "tickets.setup.timeZoneSaved": "Fuseau horaire enregistré",
+  "tickets.setup.timeZoneLocked": "Le fuseau horaire ne peut pas être modifié, car l'une de vos représentations avec vente de billets est terminée. Le changer décalerait les dates et heures des représentations.",
   "tickets.events.next.resume": "La vente est suspendue. Reprenez-la pour que les billets puissent de nouveau être achetés sur la page de billetterie.",
   "tickets.events.next.connectPending": "En attente de la vérification de Stripe. Vous pourrez commencer la vente une fois celle-ci terminée.",
   "tickets.overview.canceledRefunding": "Ce concert a été annulé. Les billets payés sont en cours de remboursement automatique ({count, plural, one {# commande restante} other {# commandes restantes}}).",

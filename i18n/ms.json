@@ -1866,6 +1866,7 @@
   "tickets.setup.timeZone": "Zon waktu",
   "tickets.setup.timeZoneHint": "Tarikh dan masa persembahan serta tempoh jualan jenis tiket dibaca sebagai masa dalam zon waktu ini.",
   "tickets.setup.timeZoneSaved": "Zon waktu disimpan",
+  "tickets.setup.timeZoneLocked": "Zon waktu tidak boleh ditukar kerana salah satu persembahan yang mempunyai jualan tiket telah tamat. Menukarnya akan mengalihkan tarikh dan masa persembahan.",
   "tickets.events.next.resume": "Jualan sedang dihentikan. Jika disambung semula, tiket boleh dibeli lagi di halaman pembelian.",
   "tickets.events.next.connectPending": "Menunggu semakan Stripe. Setelah selesai, anda boleh memulakan jualan.",
   "tickets.overview.canceledRefunding": "Konsert ini dibatalkan. Tiket yang telah dibayar sedang dibayar balik secara automatik ({count} pesanan lagi).",

@@ -1866,6 +1866,7 @@
   "tickets.setup.timeZone": "Zona horaria",
   "tickets.setup.timeZoneHint": "Las fechas de los conciertos y los periodos de venta de los tipos de entrada se interpretan como horas de esta zona horaria.",
   "tickets.setup.timeZoneSaved": "Zona horaria guardada",
+  "tickets.setup.timeZoneLocked": "No se puede cambiar la zona horaria porque una de tus actuaciones con venta de entradas ya terminó. Cambiarla desplazaría las fechas y horas de las actuaciones.",
   "tickets.events.next.resume": "La venta está en pausa. Reanúdala para que se pueda volver a comprar en la página de entradas.",
   "tickets.events.next.connectPending": "Esperando la revisión de Stripe. Podrás empezar a vender cuando termine.",
   "tickets.overview.canceledRefunding": "Este concierto se ha cancelado. Las entradas pagadas se están reembolsando automáticamente ({count, plural, one {queda # pedido} other {quedan # pedidos}}).",

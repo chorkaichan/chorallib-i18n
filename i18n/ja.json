@@ -1866,6 +1866,7 @@
   "tickets.setup.timeZone": "タイムゾーン",
   "tickets.setup.timeZoneHint": "公演の日時と券種の販売期間は、このタイムゾーンの時刻として扱います。",
   "tickets.setup.timeZoneSaved": "タイムゾーンを保存しました",
+  "tickets.setup.timeZoneLocked": "チケットを販売した公演のうち終わったものがあるので、タイムゾーンは変えられません。変えると公演の日時がずれるためです。",
   "tickets.events.next.resume": "販売を止めています。再開すると、購入画面でまた買えるようになります。",
   "tickets.events.next.connectPending": "Stripe の確認を待っています。確認が終わると、販売を始められます。",
   "tickets.overview.canceledRefunding": "この公演は中止しました。支払済みのチケットを自動で払い戻しています（残り {count} 件）。",

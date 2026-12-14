@@ -1866,6 +1866,7 @@
   "tickets.setup.timeZone": "المنطقة الزمنية",
   "tickets.setup.timeZoneHint": "تُعامَل مواعيد العروض وفترات بيع أنواع التذاكر على أنها أوقات بهذه المنطقة الزمنية.",
   "tickets.setup.timeZoneSaved": "تم حفظ المنطقة الزمنية",
+  "tickets.setup.timeZoneLocked": "لا يمكن تغيير المنطقة الزمنية لأن أحد العروض التي بيعت لها تذاكر قد انتهى. تغييرها سيؤدي إلى إزاحة تواريخ العروض وأوقاتها.",
   "tickets.events.next.resume": "البيع متوقف. عند استئنافه يمكن الشراء من صفحة الشراء مجددًا.",
   "tickets.events.next.connectPending": "في انتظار مراجعة Stripe. يمكنك بدء البيع بعد اكتمالها.",
   "tickets.overview.canceledRefunding": "تم إلغاء هذا العرض. جارٍ استرداد قيمة التذاكر المدفوعة تلقائيًا (المتبقي: {count, plural, one {طلب واحد} two {طلبان} few {# طلبات} many {# طلبًا} other {# طلب}}).",

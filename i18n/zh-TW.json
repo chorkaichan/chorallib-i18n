@@ -1866,6 +1866,7 @@
   "tickets.setup.timeZone": "時區",
   "tickets.setup.timeZoneHint": "演出日期時間和票種的販售期間皆以此時區的時間處理。",
   "tickets.setup.timeZoneSaved": "已儲存時區",
+  "tickets.setup.timeZoneLocked": "已售出票券的演出中有已結束的演出，因此無法變更時區。變更時區會使演出的日期和時間發生偏移。",
   "tickets.events.next.resume": "販售已暫停。恢復後，購票頁面將可再次購買。",
   "tickets.events.next.connectPending": "正在等待 Stripe 審核。審核完成後即可開始販售。",
   "tickets.overview.canceledRefunding": "這場演出已取消。正在為已付款的票券自動退款（剩餘 {count} 筆）。",

@@ -1866,6 +1866,7 @@
   "tickets.setup.timeZone": "Time zone",
   "tickets.setup.timeZoneHint": "Performance dates and ticket sales periods are read as times in this time zone.",
   "tickets.setup.timeZoneSaved": "Time zone saved",
+  "tickets.setup.timeZoneLocked": "The time zone can't be changed because one of your performances with ticket sales has ended. Changing it would shift the dates and times of your performances.",
   "tickets.events.next.resume": "Sales are paused. Resume them to let people buy on the ticket page again.",
   "tickets.events.next.connectPending": "Waiting for Stripe's review. You can start selling once it is complete.",
   "tickets.overview.canceledRefunding": "This performance was canceled. Paid tickets are being refunded automatically ({count, plural, one {# order} other {# orders}} left).",

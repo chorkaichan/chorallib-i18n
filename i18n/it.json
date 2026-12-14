@@ -1866,6 +1866,7 @@
   "tickets.setup.timeZone": "Fuso orario",
   "tickets.setup.timeZoneHint": "Le date dei concerti e i periodi di vendita dei tipi di biglietto sono considerati come orari di questo fuso orario.",
   "tickets.setup.timeZoneSaved": "Fuso orario salvato",
+  "tickets.setup.timeZoneLocked": "Il fuso orario non può essere modificato perché uno degli spettacoli con vendita di biglietti è già terminato. Modificarlo sposterebbe date e orari degli spettacoli.",
   "tickets.events.next.resume": "La vendita è sospesa. Riprendila per permettere di nuovo l'acquisto nella pagina dei biglietti.",
   "tickets.events.next.connectPending": "In attesa della verifica di Stripe. Potrai iniziare la vendita quando sarà completata.",
   "tickets.overview.canceledRefunding": "Questo concerto è stato annullato. I biglietti pagati vengono rimborsati automaticamente ({count, plural, one {resta # ordine} other {restano # ordini}}).",

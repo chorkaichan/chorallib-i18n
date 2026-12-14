@@ -1866,6 +1866,7 @@
   "tickets.setup.timeZone": "Zeitzone",
   "tickets.setup.timeZoneHint": "Aufführungstermine und Verkaufszeiträume der Ticketarten werden als Uhrzeiten in dieser Zeitzone behandelt.",
   "tickets.setup.timeZoneSaved": "Zeitzone gespeichert",
+  "tickets.setup.timeZoneLocked": "Die Zeitzone kann nicht geändert werden, da eine Aufführung mit Ticketverkauf bereits vorbei ist. Eine Änderung würde Datum und Uhrzeit der Aufführungen verschieben.",
   "tickets.events.next.resume": "Der Verkauf ist pausiert. Setze ihn fort, damit auf der Ticketseite wieder gekauft werden kann.",
   "tickets.events.next.connectPending": "Warten auf die Prüfung durch Stripe. Sobald sie abgeschlossen ist, kannst du den Verkauf starten.",
   "tickets.overview.canceledRefunding": "Diese Aufführung wurde abgesagt. Bezahlte Tickets werden automatisch erstattet (noch {count, plural, one {# Bestellung} other {# Bestellungen}} offen).",
