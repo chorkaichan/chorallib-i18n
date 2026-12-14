@@ -1856,6 +1856,7 @@
   "tickets.connect.returned": "Du bist von der Registrierung bei Stripe zurück. Diese Anzeige ändert sich, sobald Stripe die Prüfung abgeschlossen hat.",
   "tickets.connect.dashboardError": "Das Stripe-Dashboard konnte nicht geöffnet werden. Bitte versuche es später erneut.",
   "tickets.connect.ownerOnly": "Nur der Inhaber der Seite kann sich bei Stripe registrieren und das Stripe-Dashboard öffnen.",
+  "tickets.legal.ownerOnly": "Nur der Inhaber der Seite kann die Angaben erstellen und bearbeiten.",
   "tickets.setup.countryConfirm": "Du registrierst dich bei Stripe mit {country} als Land des Veranstalters und {currency} als Verkaufswährung. Das Land kann später nicht geändert werden. Fortfahren?",
   "tickets.setup.timeZone": "Zeitzone",
   "tickets.setup.timeZoneHint": "Aufführungstermine und Verkaufszeiträume der Ticketarten werden als Uhrzeiten in dieser Zeitzone behandelt.",

@@ -1856,6 +1856,7 @@
   "tickets.connect.returned": "已从 Stripe 注册页面返回。Stripe 审核完成后，此处的显示会更新。",
   "tickets.connect.dashboardError": "无法打开 Stripe 控制台。请稍后再试。",
   "tickets.connect.ownerOnly": "只有页面所有者才能注册 Stripe 并打开 Stripe 控制台。",
+  "tickets.legal.ownerOnly": "只有页面所有者才能创建和编辑标示。",
   "tickets.setup.countryConfirm": "将以“{country}”作为主办方所在国家、{currency} 作为销售货币在 Stripe 注册。国家之后无法更改。确定继续吗？",
   "tickets.setup.timeZone": "时区",
   "tickets.setup.timeZoneHint": "演出日期时间和票种的销售时间均按此时区的时间处理。",
