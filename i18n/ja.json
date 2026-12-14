@@ -1860,6 +1860,7 @@
   "tickets.connect.returned": "Stripe への登録から戻りました。Stripe の確認が終わると、ここの表示が変わります。",
   "tickets.connect.dashboardError": "Stripe のダッシュボードを開けませんでした。しばらくしてからもう一度お試しください。",
   "tickets.connect.ownerOnly": "Stripe の登録とダッシュボードは、ページのオーナーだけが使えます。",
+  "tickets.legal.ownerOnly": "表記の作成と編集は、ページのオーナーだけができます。",
   "tickets.setup.countryConfirm": "主催者の国を「{country}」、販売の通貨を {currency} として Stripe に登録します。国はあとから変えられません。よろしいですか？",
   "tickets.setup.timeZone": "タイムゾーン",
   "tickets.setup.timeZoneHint": "公演の日時と券種の販売期間は、このタイムゾーンの時刻として扱います。",

@@ -1860,6 +1860,7 @@
   "tickets.connect.returned": "Anda telah kembali daripada pendaftaran Stripe. Status ini akan berubah setelah Stripe selesai membuat semakan.",
   "tickets.connect.dashboardError": "Papan pemuka Stripe tidak dapat dibuka. Sila cuba lagi nanti.",
   "tickets.connect.ownerOnly": "Hanya pemilik halaman boleh mendaftar dengan Stripe dan membuka papan pemuka Stripe.",
+  "tickets.legal.ownerOnly": "Hanya pemilik halaman boleh mencipta dan mengedit notis.",
   "tickets.setup.countryConfirm": "Anda akan mendaftar dengan Stripe dengan {country} sebagai negara penganjur dan {currency} sebagai mata wang jualan. Negara tidak boleh diubah kemudian. Teruskan?",
   "tickets.setup.timeZone": "Zon waktu",
   "tickets.setup.timeZoneHint": "Tarikh dan masa persembahan serta tempoh jualan jenis tiket dibaca sebagai masa dalam zon waktu ini.",

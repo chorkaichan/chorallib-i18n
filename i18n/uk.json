@@ -1860,6 +1860,7 @@
   "tickets.connect.returned": "Ви повернулися після реєстрації в Stripe. Цей статус зміниться, коли Stripe завершить перевірку.",
   "tickets.connect.dashboardError": "Не вдалося відкрити панель Stripe. Спробуйте ще раз пізніше.",
   "tickets.connect.ownerOnly": "Зареєструватися в Stripe і відкрити панель керування Stripe може лише власник сторінки.",
+  "tickets.legal.ownerOnly": "Створювати й редагувати повідомлення може лише власник сторінки.",
   "tickets.setup.countryConfirm": "Ви реєструєтеся в Stripe, указавши країну організатора «{country}» і валюту продажу {currency}. Країну потім змінити не можна. Продовжити?",
   "tickets.setup.timeZone": "Часовий пояс",
   "tickets.setup.timeZoneHint": "Дата й час виступів і періоди продажу типів квитків рахуються за цим часовим поясом.",

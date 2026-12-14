@@ -1860,6 +1860,7 @@
   "tickets.connect.returned": "Anda telah kembali dari pendaftaran Stripe. Status ini akan berubah setelah Stripe selesai meninjau.",
   "tickets.connect.dashboardError": "Dasbor Stripe tidak dapat dibuka. Silakan coba lagi nanti.",
   "tickets.connect.ownerOnly": "Hanya pemilik halaman yang dapat mendaftar ke Stripe dan membuka dasbor Stripe.",
+  "tickets.legal.ownerOnly": "Hanya pemilik halaman yang dapat membuat dan mengedit pemberitahuan.",
   "tickets.setup.countryConfirm": "Anda akan mendaftar ke Stripe dengan {country} sebagai negara penyelenggara dan {currency} sebagai mata uang penjualan. Negara tidak dapat diubah nanti. Lanjutkan?",
   "tickets.setup.timeZone": "Zona waktu",
   "tickets.setup.timeZoneHint": "Tanggal dan waktu konser serta periode penjualan jenis tiket dibaca sebagai waktu di zona waktu ini.",

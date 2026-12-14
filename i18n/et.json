@@ -1860,6 +1860,7 @@
   "tickets.connect.returned": "Olete Stripe'i registreerimiselt tagasi. See olek muutub, kui Stripe on kontrolli lõpetanud.",
   "tickets.connect.dashboardError": "Stripe'i juhtpaneeli ei õnnestunud avada. Proovige hiljem uuesti.",
   "tickets.connect.ownerOnly": "Ainult lehe omanik saab Stripe'is registreeruda ja Stripe'i juhtpaneeli avada.",
+  "tickets.legal.ownerOnly": "Müüja andmeid saab luua ja muuta ainult lehe omanik.",
   "tickets.setup.countryConfirm": "Registreerute Stripe'is, korraldaja riigiks {country} ja müügivaluutaks {currency}. Riiki ei saa hiljem muuta. Kas jätkata?",
   "tickets.setup.timeZone": "Ajavöönd",
   "tickets.setup.timeZoneHint": "Kontserdi kuupäevi ja piletimüügi perioode tõlgendatakse selle ajavööndi aegadena.",
