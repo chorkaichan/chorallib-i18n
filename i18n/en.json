@@ -1856,6 +1856,7 @@
   "tickets.connect.returned": "You are back from the Stripe registration. This status will change once Stripe finishes its review.",
   "tickets.connect.dashboardError": "We couldn't open the Stripe dashboard. Please try again later.",
   "tickets.connect.ownerOnly": "Only the page owner can register with Stripe and open the Stripe dashboard.",
+  "tickets.legal.ownerOnly": "Only the page owner can create and edit the notice.",
   "tickets.setup.countryConfirm": "You are about to register with Stripe with {country} as the organizer's country and {currency} as the sales currency. The country cannot be changed later. Continue?",
   "tickets.setup.timeZone": "Time zone",
   "tickets.setup.timeZoneHint": "Performance dates and ticket sales periods are read as times in this time zone.",

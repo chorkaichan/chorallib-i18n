@@ -1856,6 +1856,7 @@
   "tickets.connect.returned": "Vous êtes de retour de l'inscription à Stripe. Ce statut changera une fois la vérification de Stripe terminée.",
   "tickets.connect.dashboardError": "Impossible d'ouvrir le tableau de bord Stripe. Veuillez réessayer plus tard.",
   "tickets.connect.ownerOnly": "Seul le propriétaire de la page peut s’inscrire sur Stripe et ouvrir le tableau de bord Stripe.",
+  "tickets.legal.ownerOnly": "Seul le propriétaire de la page peut créer et modifier les mentions.",
   "tickets.setup.countryConfirm": "Vous allez vous inscrire à Stripe avec {country} comme pays de l'organisateur et {currency} comme devise de vente. Le pays ne pourra pas être modifié ensuite. Continuer ?",
   "tickets.setup.timeZone": "Fuseau horaire",
   "tickets.setup.timeZoneHint": "Les dates des concerts et les périodes de vente des types de billets sont interprétées dans ce fuseau horaire.",

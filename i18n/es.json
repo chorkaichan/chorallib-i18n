@@ -1856,6 +1856,7 @@
   "tickets.connect.returned": "Has vuelto del registro en Stripe. Este estado cambiará cuando Stripe termine su revisión.",
   "tickets.connect.dashboardError": "No se ha podido abrir el panel de Stripe. Inténtalo de nuevo más tarde.",
   "tickets.connect.ownerOnly": "Solo el propietario de la página puede registrarse en Stripe y abrir el panel de Stripe.",
+  "tickets.legal.ownerOnly": "Solo el propietario de la página puede crear y editar el aviso.",
   "tickets.setup.countryConfirm": "Vas a registrarte en Stripe con {country} como país del organizador y {currency} como moneda de venta. El país no se puede cambiar después. ¿Continuar?",
   "tickets.setup.timeZone": "Zona horaria",
   "tickets.setup.timeZoneHint": "Las fechas de los conciertos y los periodos de venta de los tipos de entrada se interpretan como horas de esta zona horaria.",
