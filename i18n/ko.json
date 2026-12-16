@@ -1072,6 +1072,7 @@
   "page.external.edit.events.past": "지난",
   "page.external.edit.events.startAt": "시작 일시",
   "page.external.edit.events.endAt": "종료 일시",
+  "page.external.edit.events.endBeforeStart": "종료 일시는 시작 일시 이후로 설정해 주세요.",
   "page.external.edit.events.location": "장소",
   "page.external.edit.events.locationPlaceholder": "이벤트 장소",
   "page.external.edit.events.externalUrl": "외부 URL",

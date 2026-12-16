@@ -1072,6 +1072,7 @@
   "page.external.edit.events.past": "Минулі",
   "page.external.edit.events.startAt": "Дата/час початку",
   "page.external.edit.events.endAt": "Дата/час завершення",
+  "page.external.edit.events.endBeforeStart": "Дата й час завершення мають бути не раніше дати й часу початку.",
   "page.external.edit.events.location": "Місце",
   "page.external.edit.events.locationPlaceholder": "Місце проведення",
   "page.external.edit.events.externalUrl": "Зовнішнє посилання",

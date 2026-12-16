@@ -1072,6 +1072,7 @@
   "page.external.edit.events.past": "過往",
   "page.external.edit.events.startAt": "開始日期/時間",
   "page.external.edit.events.endAt": "結束日期/時間",
+  "page.external.edit.events.endBeforeStart": "結束時間不能早於開始時間。",
   "page.external.edit.events.location": "地點",
   "page.external.edit.events.locationPlaceholder": "活動地點",
   "page.external.edit.events.externalUrl": "外部連結",

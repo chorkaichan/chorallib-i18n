@@ -1072,6 +1072,7 @@
   "page.external.edit.events.past": "سابقة",
   "page.external.edit.events.startAt": "تاريخ/وقت البدء",
   "page.external.edit.events.endAt": "تاريخ/وقت الانتهاء",
+  "page.external.edit.events.endBeforeStart": "يجب أن يكون تاريخ ووقت الانتهاء في وقت البدء أو بعده.",
   "page.external.edit.events.location": "الموقع",
   "page.external.edit.events.locationPlaceholder": "مكان الفعالية",
   "page.external.edit.events.externalUrl": "رابط خارجي",

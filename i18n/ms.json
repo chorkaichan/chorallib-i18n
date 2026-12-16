@@ -1072,6 +1072,7 @@
   "page.external.edit.events.past": "Sudah Berlalu",
   "page.external.edit.events.startAt": "Tarikh/masa mula",
   "page.external.edit.events.endAt": "Tarikh/masa tamat",
+  "page.external.edit.events.endBeforeStart": "Tarikh/masa tamat mestilah sama dengan atau selepas tarikh/masa mula.",
   "page.external.edit.events.location": "Lokasi",
   "page.external.edit.events.locationPlaceholder": "Tempat acara",
   "page.external.edit.events.externalUrl": "URL Luaran",

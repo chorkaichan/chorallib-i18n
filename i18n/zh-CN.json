@@ -1072,6 +1072,7 @@
   "page.external.edit.events.past": "往期",
   "page.external.edit.events.startAt": "开始日期/时间",
   "page.external.edit.events.endAt": "结束日期/时间",
+  "page.external.edit.events.endBeforeStart": "结束时间不能早于开始时间。",
   "page.external.edit.events.location": "地点",
   "page.external.edit.events.locationPlaceholder": "活动地点",
   "page.external.edit.events.externalUrl": "外部链接",
