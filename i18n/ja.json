@@ -1072,6 +1072,7 @@
   "page.external.edit.events.past": "過去",
   "page.external.edit.events.startAt": "開始日時",
   "page.external.edit.events.endAt": "終了日時",
+  "page.external.edit.events.endBeforeStart": "終了日時は開始日時以降にしてください。",
   "page.external.edit.events.location": "場所",
   "page.external.edit.events.locationPlaceholder": "イベント会場",
   "page.external.edit.events.externalUrl": "外部URL",

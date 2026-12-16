@@ -1072,6 +1072,7 @@
   "page.external.edit.events.past": "Möödunud",
   "page.external.edit.events.startAt": "Algusaeg",
   "page.external.edit.events.endAt": "Lõpuaeg",
+  "page.external.edit.events.endBeforeStart": "Lõpuaeg peab olema algusajaga sama või sellest hilisem.",
   "page.external.edit.events.location": "Toimumiskoht",
   "page.external.edit.events.locationPlaceholder": "Ürituse toimumiskoht",
   "page.external.edit.events.externalUrl": "Väline URL",

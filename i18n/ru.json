@@ -1072,6 +1072,7 @@
   "page.external.edit.events.past": "Прошедшие",
   "page.external.edit.events.startAt": "Дата/время начала",
   "page.external.edit.events.endAt": "Дата/время окончания",
+  "page.external.edit.events.endBeforeStart": "Дата и время окончания должны быть не раньше даты и времени начала.",
   "page.external.edit.events.location": "Место",
   "page.external.edit.events.locationPlaceholder": "Место проведения",
   "page.external.edit.events.externalUrl": "Внешняя ссылка",

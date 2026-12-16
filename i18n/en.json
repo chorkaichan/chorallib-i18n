@@ -1072,6 +1072,7 @@
   "page.external.edit.events.past": "Past",
   "page.external.edit.events.startAt": "Start date/time",
   "page.external.edit.events.endAt": "End date/time",
+  "page.external.edit.events.endBeforeStart": "The end date/time must be on or after the start date/time.",
   "page.external.edit.events.location": "Location",
   "page.external.edit.events.locationPlaceholder": "Event venue",
   "page.external.edit.events.externalUrl": "External URL",
