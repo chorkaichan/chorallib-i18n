@@ -956,7 +956,7 @@
   "page.external.edit.deleteTrigger": "删除此页面",
   "page.external.edit.deleteTitle": "删除此页面？",
   "page.external.edit.deleteDescription": "此操作无法撤销。",
-  "page.external.edit.settings.dangerZone": "删除页面",
+  "page.external.edit.settings.dangerZone": "危险操作",
   "page.external.edit.deleteRequireCancel": "要删除此页面，请先取消付费方案。",
   "page.external.edit.cancelScheduled": "您的付费方案取消已安排。您可以在 {date} 之前继续使用付费功能。方案到期后可删除页面。",
   "page.external.edit.deleteWithSubscriptionDescription": "此操作不可撤销。您当前的订阅将立即终止，不予退款。",

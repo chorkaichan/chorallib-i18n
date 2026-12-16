@@ -956,7 +956,7 @@
   "page.external.edit.deleteTrigger": "이 페이지 삭제",
   "page.external.edit.deleteTitle": "이 페이지를 삭제하시겠습니까?",
   "page.external.edit.deleteDescription": "이 작업은 되돌릴 수 없습니다.",
-  "page.external.edit.settings.dangerZone": "페이지 삭제",
+  "page.external.edit.settings.dangerZone": "위험 구역",
   "page.external.edit.deleteRequireCancel": "이 페이지를 삭제하려면 먼저 유료 플랜을 해지해 주세요.",
   "page.external.edit.cancelScheduled": "유료 플랜 해지가 예정되어 있습니다. {date}까지 유료 기능을 사용할 수 있습니다. 플랜 만료 후 페이지 삭제가 가능합니다.",
   "page.external.edit.deleteWithSubscriptionDescription": "이 작업은 되돌릴 수 없습니다. 현재 구독이 환불 없이 즉시 종료됩니다.",

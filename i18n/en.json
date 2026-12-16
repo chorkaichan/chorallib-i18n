@@ -956,7 +956,7 @@
   "page.external.edit.deleteTrigger": "Delete this page",
   "page.external.edit.deleteTitle": "Delete this page?",
   "page.external.edit.deleteDescription": "This action cannot be undone.",
-  "page.external.edit.settings.dangerZone": "Delete Page",
+  "page.external.edit.settings.dangerZone": "Danger Zone",
   "page.external.edit.deleteRequireCancel": "To delete this page, please cancel the paid plan first.",
   "page.external.edit.cancelScheduled": "Your paid plan cancellation is scheduled. You can use paid features until {date}. Page deletion will be available after the plan expires.",
   "page.external.edit.deleteWithSubscriptionDescription": "This action cannot be undone. Your current subscription will be immediately terminated without a refund.",

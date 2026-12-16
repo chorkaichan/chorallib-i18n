@@ -956,7 +956,7 @@
   "page.external.edit.deleteTrigger": "Supprimer cette page",
   "page.external.edit.deleteTitle": "Supprimer cette page ?",
   "page.external.edit.deleteDescription": "Cette action est irréversible.",
-  "page.external.edit.settings.dangerZone": "Supprimer la page",
+  "page.external.edit.settings.dangerZone": "Zone de danger",
   "page.external.edit.deleteRequireCancel": "Pour supprimer cette page, veuillez d'abord annuler le plan payant.",
   "page.external.edit.cancelScheduled": "L'annulation de votre plan payant est programmée. Vous pouvez utiliser les fonctionnalités payantes jusqu'au {date}. La suppression de la page sera disponible après l'expiration du plan.",
   "page.external.edit.deleteWithSubscriptionDescription": "Cette action est irréversible. Votre abonnement actuel sera immédiatement résilié sans remboursement.",

@@ -956,7 +956,7 @@
   "page.external.edit.deleteTrigger": "Hapus halaman ini",
   "page.external.edit.deleteTitle": "Hapus halaman ini?",
   "page.external.edit.deleteDescription": "Tindakan ini tidak dapat dibatalkan.",
-  "page.external.edit.settings.dangerZone": "Hapus Halaman",
+  "page.external.edit.settings.dangerZone": "Zona Berbahaya",
   "page.external.edit.deleteRequireCancel": "Untuk menghapus halaman ini, silakan batalkan paket berbayar terlebih dahulu.",
   "page.external.edit.cancelScheduled": "Pembatalan paket berbayar Anda telah dijadwalkan. Anda dapat menggunakan fitur berbayar hingga {date}. Penghapusan halaman akan tersedia setelah paket berakhir.",
   "page.external.edit.deleteWithSubscriptionDescription": "Tindakan ini tidak dapat dibatalkan. Langganan Anda saat ini akan segera dihentikan tanpa pengembalian dana.",

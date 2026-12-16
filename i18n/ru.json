@@ -956,7 +956,7 @@
   "page.external.edit.deleteTrigger": "Удалить эту страницу",
   "page.external.edit.deleteTitle": "Удалить эту страницу?",
   "page.external.edit.deleteDescription": "Это действие необратимо.",
-  "page.external.edit.settings.dangerZone": "Удалить страницу",
+  "page.external.edit.settings.dangerZone": "Опасная зона",
   "page.external.edit.deleteRequireCancel": "Чтобы удалить эту страницу, сначала отмените платный план.",
   "page.external.edit.cancelScheduled": "Отмена вашего платного плана запланирована. Вы можете использовать платные функции до {date}. Удаление страницы станет доступно после истечения плана.",
   "page.external.edit.deleteWithSubscriptionDescription": "Это действие нельзя отменить. Ваша текущая подписка будет немедленно прекращена без возврата средств.",

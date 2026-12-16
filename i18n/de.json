@@ -956,7 +956,7 @@
   "page.external.edit.deleteTrigger": "Diese Seite löschen",
   "page.external.edit.deleteTitle": "Diese Seite löschen?",
   "page.external.edit.deleteDescription": "Diese Aktion kann nicht rückgängig gemacht werden.",
-  "page.external.edit.settings.dangerZone": "Seite löschen",
+  "page.external.edit.settings.dangerZone": "Gefahrenbereich",
   "page.external.edit.deleteRequireCancel": "Um diese Seite zu löschen, kündigen Sie bitte zuerst den kostenpflichtigen Plan.",
   "page.external.edit.cancelScheduled": "Die Kündigung Ihres kostenpflichtigen Plans ist geplant. Sie können kostenpflichtige Funktionen bis {date} nutzen. Die Seitenlöschung wird nach Ablauf des Plans verfügbar.",
   "page.external.edit.deleteWithSubscriptionDescription": "Diese Aktion kann nicht rückgängig gemacht werden. Ihr aktuelles Abonnement wird sofort ohne Erstattung beendet.",

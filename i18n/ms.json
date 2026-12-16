@@ -956,7 +956,7 @@
   "page.external.edit.deleteTrigger": "Padam halaman ini",
   "page.external.edit.deleteTitle": "Padam halaman ini?",
   "page.external.edit.deleteDescription": "Tindakan ini tidak boleh dibuat asal.",
-  "page.external.edit.settings.dangerZone": "Padam Halaman",
+  "page.external.edit.settings.dangerZone": "Zon Bahaya",
   "page.external.edit.deleteRequireCancel": "Untuk memadam halaman ini, sila batalkan pelan berbayar terlebih dahulu.",
   "page.external.edit.cancelScheduled": "Pembatalan pelan berbayar anda telah dijadualkan. Anda boleh menggunakan ciri berbayar sehingga {date}. Pemadaman halaman akan tersedia selepas pelan tamat.",
   "page.external.edit.deleteWithSubscriptionDescription": "Tindakan ini tidak boleh dibuat asal. Langganan semasa anda akan ditamatkan serta-merta tanpa bayaran balik.",

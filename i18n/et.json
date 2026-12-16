@@ -956,7 +956,7 @@
   "page.external.edit.deleteTrigger": "Kustuta see leht",
   "page.external.edit.deleteTitle": "Kas kustutada see leht?",
   "page.external.edit.deleteDescription": "Seda toimingut ei saa tagasi võtta.",
-  "page.external.edit.settings.dangerZone": "Kustuta leht",
+  "page.external.edit.settings.dangerZone": "Ohtlik tsoon",
   "page.external.edit.deleteRequireCancel": "Selle lehe kustutamiseks tühistage esmalt tasuline pakett.",
   "page.external.edit.cancelScheduled": "Teie tasulise paketi tühistamine on ajastatud. Saate tasulisi funktsioone kasutada kuni {date}. Lehe saab kustutada pärast paketi lõppemist.",
   "page.external.edit.deleteWithSubscriptionDescription": "Seda toimingut ei saa tagasi võtta. Teie praegune tasuline pakett lõpetatakse kohe ilma tagasimakseta.",

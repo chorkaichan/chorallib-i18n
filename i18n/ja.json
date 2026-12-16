@@ -956,7 +956,7 @@
   "page.external.edit.deleteTrigger": "このページを削除",
   "page.external.edit.deleteTitle": "このページを削除しますか？",
   "page.external.edit.deleteDescription": "この操作は取り消せません。",
-  "page.external.edit.settings.dangerZone": "ページの削除",
+  "page.external.edit.settings.dangerZone": "危険な操作",
   "page.external.edit.deleteRequireCancel": "ページを削除するには、先に有料プランを解約してください。",
   "page.external.edit.cancelScheduled": "有料プランの解約が予約されています。{date} まで有料機能をご利用いただけます。期間終了後にページの削除が可能になります。",
   "page.external.edit.deleteWithSubscriptionDescription": "この操作は取り消せません。現在のサブスクリプションは返金なしで即時終了します。",

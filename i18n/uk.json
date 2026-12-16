@@ -956,7 +956,7 @@
   "page.external.edit.deleteTrigger": "Видалити цю сторінку",
   "page.external.edit.deleteTitle": "Видалити цю сторінку?",
   "page.external.edit.deleteDescription": "Цю дію неможливо скасувати.",
-  "page.external.edit.settings.dangerZone": "Видалити сторінку",
+  "page.external.edit.settings.dangerZone": "Небезпечна зона",
   "page.external.edit.deleteRequireCancel": "Щоб видалити цю сторінку, спочатку скасуйте платний план.",
   "page.external.edit.cancelScheduled": "Скасування вашого платного плану заплановано. Ви можете користуватися платними функціями до {date}. Видалення сторінки стане доступним після закінчення плану.",
   "page.external.edit.deleteWithSubscriptionDescription": "Цю дію не можна скасувати. Вашу поточну підписку буде негайно припинено без повернення коштів.",

@@ -956,7 +956,7 @@
   "page.external.edit.deleteTrigger": "Elimina questa pagina",
   "page.external.edit.deleteTitle": "Eliminare questa pagina?",
   "page.external.edit.deleteDescription": "Questa azione non può essere annullata.",
-  "page.external.edit.settings.dangerZone": "Elimina pagina",
+  "page.external.edit.settings.dangerZone": "Zona pericolosa",
   "page.external.edit.deleteRequireCancel": "Per eliminare questa pagina, annulla prima il piano a pagamento.",
   "page.external.edit.cancelScheduled": "La cancellazione del piano a pagamento è programmata. Puoi utilizzare le funzionalità a pagamento fino al {date}. L'eliminazione della pagina sarà disponibile dopo la scadenza del piano.",
   "page.external.edit.deleteWithSubscriptionDescription": "Questa azione non può essere annullata. Il tuo abbonamento attuale verrà immediatamente terminato senza rimborso.",

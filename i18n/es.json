@@ -956,7 +956,7 @@
   "page.external.edit.deleteTrigger": "Eliminar esta página",
   "page.external.edit.deleteTitle": "¿Eliminar esta página?",
   "page.external.edit.deleteDescription": "Esta acción no se puede deshacer.",
-  "page.external.edit.settings.dangerZone": "Eliminar página",
+  "page.external.edit.settings.dangerZone": "Zona de peligro",
   "page.external.edit.deleteRequireCancel": "Para eliminar esta página, cancele primero el plan de pago.",
   "page.external.edit.cancelScheduled": "La cancelación de su plan de pago está programada. Puede usar las funciones de pago hasta {date}. La eliminación de la página estará disponible después de que expire el plan.",
   "page.external.edit.deleteWithSubscriptionDescription": "Esta acción no se puede deshacer. Su suscripción actual se cancelará de inmediato sin reembolso.",

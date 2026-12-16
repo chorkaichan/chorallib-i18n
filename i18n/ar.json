@@ -956,7 +956,7 @@
   "page.external.edit.deleteTrigger": "حذف هذه الصفحة",
   "page.external.edit.deleteTitle": "هل تريد حذف هذه الصفحة؟",
   "page.external.edit.deleteDescription": "لا يمكن التراجع عن هذا الإجراء.",
-  "page.external.edit.settings.dangerZone": "حذف الصفحة",
+  "page.external.edit.settings.dangerZone": "منطقة الخطر",
   "page.external.edit.deleteRequireCancel": "لحذف هذه الصفحة، يرجى إلغاء الخطة المدفوعة أولاً.",
   "page.external.edit.cancelScheduled": "تم جدولة إلغاء خطتك المدفوعة. يمكنك استخدام الميزات المدفوعة حتى {date}. سيتوفر حذف الصفحة بعد انتهاء الخطة.",
   "page.external.edit.deleteWithSubscriptionDescription": "لا يمكن التراجع عن هذا الإجراء. سيتم إنهاء اشتراكك الحالي فورًا بدون استرداد.",
