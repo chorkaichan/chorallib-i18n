@@ -808,7 +808,7 @@
   "settings.account.delete.submit": "Supprimer",
   "settings.account.delete.result.success": "Compte supprimé",
   "settings.account.delete.result.error": "Échec de la suppression du compte",
-  "settings.account.delete.hasPages": "Vous ne pouvez pas supprimer votre compte tant que vous êtes propriétaire d'une page officielle. Pour une page gratuite, renoncez à la propriété ou transférez-la à un autre membre. Pour une page avec une offre payante, résiliez d'abord l'offre. Si vous souhaitez qu'une page soit fermée, contactez-nous.",
+  "settings.account.delete.hasPages": "Vous ne pouvez pas supprimer votre compte tant que vous êtes propriétaire d'une page officielle. Pour une page gratuite, renoncez à la propriété. Pour une page avec une offre payante, transférez la propriété à un autre membre, ou résiliez l'offre et renoncez à la propriété à la fin de la période de facturation. Si vous souhaitez qu'une page soit fermée, contactez-nous.",
   "settings.account.delete.hasTickets": "Vous ne pouvez pas supprimer votre compte tant que vous détenez des billets, y compris en attente de paiement, pour des représentations qui ne sont pas terminées. Veuillez le supprimer une fois les représentations terminées ou après avoir transféré les billets.",
   "pages.title": "Gestion des pages",
   "pages.personal.title": "Ma page",

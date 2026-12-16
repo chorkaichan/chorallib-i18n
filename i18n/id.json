@@ -808,7 +808,7 @@
   "settings.account.delete.submit": "Hapus",
   "settings.account.delete.result.success": "Akun dihapus",
   "settings.account.delete.result.error": "Gagal menghapus akun",
-  "settings.account.delete.hasPages": "Anda tidak dapat menghapus akun selama masih menjadi pemilik halaman resmi. Untuk halaman gratis, berhentilah menjadi pemilik atau alihkan kepemilikan ke anggota lain. Untuk halaman dengan paket berbayar, batalkan paket terlebih dahulu. Jika Anda ingin sebuah halaman ditutup, silakan hubungi kami.",
+  "settings.account.delete.hasPages": "Anda tidak dapat menghapus akun selama masih menjadi pemilik halaman resmi. Untuk halaman gratis, berhentilah menjadi pemilik. Untuk halaman dengan paket berbayar, alihkan kepemilikan ke anggota lain, atau batalkan paket lalu berhenti menjadi pemilik setelah periode tagihan berakhir. Jika Anda ingin sebuah halaman ditutup, silakan hubungi kami.",
   "settings.account.delete.hasTickets": "Anda tidak dapat menghapus akun selama masih memegang tiket, termasuk yang menunggu pembayaran, untuk pertunjukan yang belum berakhir. Hapus akun setelah pertunjukan berakhir atau setelah Anda mengalihkan tiketnya.",
   "pages.title": "Manajemen Halaman",
   "pages.personal.title": "Halaman Saya",

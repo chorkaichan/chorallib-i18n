@@ -808,7 +808,7 @@
   "settings.account.delete.submit": "Kustuta",
   "settings.account.delete.result.success": "Konto kustutati",
   "settings.account.delete.result.error": "Konto kustutamine ebaõnnestus",
-  "settings.account.delete.hasPages": "Te ei saa kontot kustutada, kuni olete ametliku lehe omanik. Tasuta lehel loobuge omaniku rollist või andke omandiõigus üle teisele liikmele. Tasulise paketiga lehel tühistage esmalt pakett. Kui soovite, et mõni leht suletaks, võtke meiega ühendust.",
+  "settings.account.delete.hasPages": "Te ei saa kontot kustutada, kuni olete ametliku lehe omanik. Tasuta lehel loobuge omaniku rollist. Tasulise paketiga lehel andke omandiõigus üle teisele liikmele või tühistage pakett ja loobuge omaniku rollist pärast arveldusperioodi lõppu. Kui soovite, et mõni leht suletaks, võtke meiega ühendust.",
   "settings.account.delete.hasTickets": "Sa ei saa oma kontot kustutada, kuni sul on pileteid (ka makset ootavaid) etendustele, mis pole veel lõppenud. Kustuta konto pärast etenduste lõppu või pärast piletite üleandmist.",
   "pages.title": "Lehtede haldus",
   "pages.personal.title": "Minu leht",

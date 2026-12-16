@@ -808,7 +808,7 @@
   "settings.account.delete.submit": "Löschen",
   "settings.account.delete.result.success": "Konto gelöscht",
   "settings.account.delete.result.error": "Konto konnte nicht gelöscht werden",
-  "settings.account.delete.hasPages": "Sie können Ihr Konto nicht löschen, solange Sie Inhaber einer offiziellen Seite sind. Treten Sie bei einer kostenlosen Seite als Inhaber zurück oder übertragen Sie die Eigentümerschaft an ein anderes Mitglied. Bei einer Seite mit kostenpflichtigem Plan kündigen Sie zuerst den Plan. Wenn eine Seite geschlossen werden soll, kontaktieren Sie uns bitte.",
+  "settings.account.delete.hasPages": "Sie können Ihr Konto nicht löschen, solange Sie Inhaber einer offiziellen Seite sind. Treten Sie bei einer kostenlosen Seite als Inhaber zurück. Bei einer Seite mit kostenpflichtigem Plan übertragen Sie die Eigentümerschaft an ein anderes Mitglied oder kündigen Sie den Plan und treten Sie nach Ende des Abrechnungszeitraums zurück. Wenn eine Seite geschlossen werden soll, kontaktieren Sie uns bitte.",
   "settings.account.delete.hasTickets": "Du kannst dein Konto nicht löschen, solange du Tickets (auch solche, die auf Zahlung warten) für noch nicht beendete Aufführungen besitzt. Bitte lösche es nach dem Ende der Aufführungen oder nachdem du die Tickets übertragen hast.",
   "pages.title": "Seitenverwaltung",
   "pages.personal.title": "Meine Seite",

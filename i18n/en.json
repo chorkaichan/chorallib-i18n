@@ -808,7 +808,7 @@
   "settings.account.delete.submit": "Delete",
   "settings.account.delete.result.success": "Account deleted",
   "settings.account.delete.result.error": "Failed to delete account",
-  "settings.account.delete.hasPages": "You cannot delete your account while you own an official page. For a free page, step down as owner or transfer ownership to another member. For a page on a paid plan, cancel the plan first. If you want a page closed, please contact us.",
+  "settings.account.delete.hasPages": "You cannot delete your account while you own an official page. For a free page, step down as owner. For a page on a paid plan, transfer ownership to another member, or cancel the plan and step down after the billing period ends. If you want a page closed, please contact us.",
   "settings.account.delete.hasTickets": "You can't delete your account while you hold tickets, including those awaiting payment, for performances that haven't ended. Please delete it after the performances end or after you transfer the tickets.",
   "pages.title": "Page Management",
   "pages.personal.title": "My Page",

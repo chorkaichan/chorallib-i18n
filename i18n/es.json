@@ -808,7 +808,7 @@
   "settings.account.delete.submit": "Eliminar",
   "settings.account.delete.result.success": "Cuenta eliminada",
   "settings.account.delete.result.error": "Error al eliminar la cuenta",
-  "settings.account.delete.hasPages": "No puedes eliminar tu cuenta mientras seas propietario de una página oficial. Si la página es gratuita, deja de ser propietario o transfiere la propiedad a otro miembro. Si la página tiene un plan de pago, cancela primero el plan. Si quieres que cerremos una página, contáctanos.",
+  "settings.account.delete.hasPages": "No puedes eliminar tu cuenta mientras seas propietario de una página oficial. Si la página es gratuita, deja de ser propietario. Si la página tiene un plan de pago, transfiere la propiedad a otro miembro, o cancela el plan y deja de ser propietario cuando termine el periodo de facturación. Si quieres que cerremos una página, contáctanos.",
   "settings.account.delete.hasTickets": "No puedes eliminar tu cuenta mientras tengas entradas, incluidas las pendientes de pago, para funciones que aún no han terminado. Elimínala cuando terminen las funciones o después de transferir las entradas.",
   "pages.title": "Gestión de páginas",
   "pages.personal.title": "Mi página",

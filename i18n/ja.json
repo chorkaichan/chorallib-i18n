@@ -808,7 +808,7 @@
   "settings.account.delete.submit": "削除する",
   "settings.account.delete.result.success": "アカウントが削除されました",
   "settings.account.delete.result.error": "アカウントの削除に失敗しました",
-  "settings.account.delete.hasPages": "公式ページのオーナーである間は、アカウントを削除できません。無料のページはオーナーを降りるか、ほかのメンバーにオーナーを譲ってください。有料プランのページは先にプランを解約してください。ページを閉じたいときは、運営にお問い合わせください。",
+  "settings.account.delete.hasPages": "公式ページのオーナーである間は、アカウントを削除できません。無料のページはオーナーを降りてください。有料プランのページは、ほかのメンバーにオーナーを譲るか、プランを解約して契約期間が終わってからオーナーを降りてください。ページを閉じたいときは、運営にお問い合わせください。",
   "settings.account.delete.hasTickets": "終わっていない公演のチケット（支払待ちを含む）を持っている間は、アカウントを削除できません。公演が終わるか、チケットを譲渡してから削除してください。",
   "pages.title": "ページ管理",
   "pages.personal.title": "マイページ",

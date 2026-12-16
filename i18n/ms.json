@@ -808,7 +808,7 @@
   "settings.account.delete.submit": "Padam",
   "settings.account.delete.result.success": "Akaun telah dipadam",
   "settings.account.delete.result.error": "Gagal memadam akaun",
-  "settings.account.delete.hasPages": "Anda tidak boleh memadam akaun selagi anda pemilik halaman rasmi. Bagi halaman percuma, berhenti menjadi pemilik atau pindahkan hak milik kepada ahli lain. Bagi halaman dengan pelan berbayar, batalkan pelan dahulu. Jika anda mahu sesuatu halaman ditutup, sila hubungi kami.",
+  "settings.account.delete.hasPages": "Anda tidak boleh memadam akaun selagi anda pemilik halaman rasmi. Bagi halaman percuma, berhenti menjadi pemilik. Bagi halaman dengan pelan berbayar, pindahkan hak milik kepada ahli lain, atau batalkan pelan dan berhenti menjadi pemilik selepas tempoh pengebilan tamat. Jika anda mahu sesuatu halaman ditutup, sila hubungi kami.",
   "settings.account.delete.hasTickets": "Anda tidak boleh memadam akaun selagi anda memegang tiket, termasuk yang menunggu pembayaran, untuk persembahan yang belum tamat. Sila padamkannya selepas persembahan tamat atau selepas anda memindahkan tiket.",
   "pages.title": "Pengurusan Halaman",
   "pages.personal.title": "Halaman Saya",

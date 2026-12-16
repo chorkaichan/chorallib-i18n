@@ -808,7 +808,7 @@
   "settings.account.delete.submit": "Elimina",
   "settings.account.delete.result.success": "Account eliminato",
   "settings.account.delete.result.error": "Impossibile eliminare l'account",
-  "settings.account.delete.hasPages": "Non puoi eliminare il tuo account finché sei proprietario di una pagina ufficiale. Per una pagina gratuita, rinuncia alla proprietà oppure trasferiscila a un altro membro. Per una pagina con un piano a pagamento, annulla prima il piano. Se vuoi che una pagina venga chiusa, contattaci.",
+  "settings.account.delete.hasPages": "Non puoi eliminare il tuo account finché sei proprietario di una pagina ufficiale. Per una pagina gratuita, rinuncia alla proprietà. Per una pagina con un piano a pagamento, trasferisci la proprietà a un altro membro, oppure annulla il piano e rinuncia alla proprietà al termine del periodo di fatturazione. Se vuoi che una pagina venga chiusa, contattaci.",
   "settings.account.delete.hasTickets": "Non puoi eliminare l'account finché possiedi biglietti, inclusi quelli in attesa di pagamento, per spettacoli non ancora terminati. Eliminalo dopo la fine degli spettacoli o dopo aver trasferito i biglietti.",
   "pages.title": "Gestione pagine",
   "pages.personal.title": "La mia pagina",

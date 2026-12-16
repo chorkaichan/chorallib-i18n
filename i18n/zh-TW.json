@@ -808,7 +808,7 @@
   "settings.account.delete.submit": "刪除",
   "settings.account.delete.result.success": "帳號已刪除",
   "settings.account.delete.result.error": "刪除帳號失敗",
-  "settings.account.delete.hasPages": "擔任官方頁面擁有者期間無法刪除帳號。免費頁面請卸任擁有者，或將擁有權轉讓給其他成員。付費方案的頁面請先取消訂閱。如需關閉頁面，請聯絡營運團隊。",
+  "settings.account.delete.hasPages": "擔任官方頁面擁有者期間無法刪除帳號。免費頁面請卸任擁有者。付費方案的頁面請將擁有權轉讓給其他成員，或取消訂閱並在計費週期結束後卸任擁有者。如需關閉頁面，請聯絡營運團隊。",
   "settings.account.delete.hasTickets": "持有尚未結束的演出的票券（包含待付款的票券）期間，無法刪除帳號。請在演出結束或轉讓票券後再刪除。",
   "pages.title": "頁面管理",
   "pages.personal.title": "我的頁面",

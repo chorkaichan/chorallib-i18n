@@ -808,7 +808,7 @@
   "settings.account.delete.submit": "删除",
   "settings.account.delete.result.success": "账号已删除",
   "settings.account.delete.result.error": "删除账号失败",
-  "settings.account.delete.hasPages": "担任官方页面所有者期间无法删除账号。免费页面请卸任所有者，或将所有权转让给其他成员。付费方案的页面请先取消订阅。如需关闭页面，请联系运营团队。",
+  "settings.account.delete.hasPages": "担任官方页面所有者期间无法删除账号。免费页面请卸任所有者。付费方案的页面请将所有权转让给其他成员，或取消订阅并在计费周期结束后卸任所有者。如需关闭页面，请联系运营团队。",
   "settings.account.delete.hasTickets": "持有尚未结束的演出的门票（包括待付款的门票）期间，无法删除账户。请在演出结束或转让门票后再删除。",
   "pages.title": "页面管理",
   "pages.personal.title": "我的页面",
