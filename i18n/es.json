@@ -852,6 +852,7 @@
   "page.public.noEvents": "Aún no hay eventos",
   "page.public.previewBanner": "Esta página es privada. Solo usted puede ver esta vista previa.",
   "page.external.section.title": "Perfil",
+  "page.external.samePerson.title": "Otras páginas de esta persona",
   "page.external.adminLink": "Editar página",
   "page.external.manage": "Gestionar página",
   "page.external.subscribePlan": "Ver planes de pago",

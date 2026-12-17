@@ -852,6 +852,7 @@
   "page.public.noEvents": "لا توجد أحداث بعد",
   "page.public.previewBanner": "هذه الصفحة خاصة. يمكنك أنت فقط رؤية هذه المعاينة.",
   "page.external.section.title": "الملف الشخصي",
+  "page.external.samePerson.title": "صفحات أخرى لهذا الشخص",
   "page.external.adminLink": "تعديل الصفحة",
   "page.external.manage": "إدارة الصفحة",
   "page.external.subscribePlan": "عرض الخطط المدفوعة",

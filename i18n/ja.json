@@ -852,6 +852,7 @@
   "page.public.noEvents": "まだイベントがありません",
   "page.public.previewBanner": "このページは非公開です。このプレビューはご本人のみ閲覧できます。",
   "page.external.section.title": "プロフィール",
+  "page.external.samePerson.title": "この人物のほかのページ",
   "page.external.adminLink": "ページを編集",
   "page.external.manage": "ページ管理",
   "page.external.subscribePlan": "有料プランを見る",

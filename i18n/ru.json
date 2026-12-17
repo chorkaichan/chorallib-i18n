@@ -852,6 +852,7 @@
   "page.public.noEvents": "Пока нет событий",
   "page.public.previewBanner": "Эта страница приватная. Только вы можете видеть этот предварительный просмотр.",
   "page.external.section.title": "Профиль",
+  "page.external.samePerson.title": "Другие страницы этого человека",
   "page.external.adminLink": "Редактировать страницу",
   "page.external.manage": "Управление страницей",
   "page.external.subscribePlan": "Посмотреть платные планы",
