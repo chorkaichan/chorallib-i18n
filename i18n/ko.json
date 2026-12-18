@@ -852,6 +852,7 @@
   "page.public.noEvents": "아직 이벤트가 없습니다",
   "page.public.previewBanner": "이 페이지는 비공개입니다. 본인만 이 미리보기를 볼 수 있습니다.",
   "page.external.section.title": "프로필",
+  "page.external.samePerson.title": "이 인물의 다른 페이지",
   "page.external.adminLink": "페이지 편집",
   "page.external.manage": "페이지 관리",
   "page.external.subscribePlan": "유료 플랜 보기",

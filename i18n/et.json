@@ -852,6 +852,7 @@
   "page.public.noEvents": "Üritusi veel pole",
   "page.public.previewBanner": "See leht on privaatne. Seda eelvaadet näete ainult teie.",
   "page.external.section.title": "Profiil",
+  "page.external.samePerson.title": "Selle isiku teised lehed",
   "page.external.adminLink": "Muuda lehte",
   "page.external.manage": "Halda lehte",
   "page.external.subscribePlan": "Vaata tasulisi pakette",

@@ -852,6 +852,7 @@
   "page.public.noEvents": "暫無活動",
   "page.public.previewBanner": "此頁面為非公開狀態，僅本人可查看此預覽。",
   "page.external.section.title": "個人資料",
+  "page.external.samePerson.title": "此人的其他頁面",
   "page.external.adminLink": "編輯頁面",
   "page.external.manage": "頁面管理",
   "page.external.subscribePlan": "查看付費方案",

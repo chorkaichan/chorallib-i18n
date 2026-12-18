@@ -852,6 +852,7 @@
   "page.public.noEvents": "暂无活动",
   "page.public.previewBanner": "此页面为非公开状态，仅本人可查看此预览。",
   "page.external.section.title": "个人资料",
+  "page.external.samePerson.title": "此人的其他页面",
   "page.external.adminLink": "编辑页面",
   "page.external.manage": "页面管理",
   "page.external.subscribePlan": "查看付费方案",
