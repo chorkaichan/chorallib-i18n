@@ -1706,7 +1706,6 @@
   "tickets.staff.undoRejectedMissing": "Этого билета больше нет в списке. Возможно, за него вернули деньги или он был отменён.",
   "tickets.staff.result.ok": "Вход разрешён",
   "tickets.staff.result.already": "Вход уже выполнен",
-  "tickets.staff.result.alreadyDetail": "Вход отмечен в {time} ({by})",
   "tickets.staff.result.alreadyDetailAt": "Вход отмечен в {time}",
   "tickets.staff.result.notFound": "Билет на другое мероприятие",
   "tickets.staff.result.notTicket": "Это не QR-код билета",

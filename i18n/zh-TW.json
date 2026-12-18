@@ -1706,7 +1706,6 @@
   "tickets.staff.undoRejectedMissing": "此票券已不在清單中，可能已退款或已取消。",
   "tickets.staff.result.ok": "可以入場",
   "tickets.staff.result.already": "已入場",
-  "tickets.staff.result.alreadyDetail": "{by} 於 {time} 辦理入場",
   "tickets.staff.result.alreadyDetailAt": "{time} 已入場",
   "tickets.staff.result.notFound": "不是本活動的票券",
   "tickets.staff.result.notTicket": "不是票券的 QR 碼",

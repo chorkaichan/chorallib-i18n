@@ -1706,7 +1706,6 @@
   "tickets.staff.undoRejectedMissing": "Tiket ini tiada lagi dalam senarai. Tiket ini mungkin telah dibayar balik atau dibatalkan.",
   "tickets.staff.result.ok": "Boleh masuk",
   "tickets.staff.result.already": "Sudah daftar masuk",
-  "tickets.staff.result.alreadyDetail": "Didaftarkan pada {time} oleh {by}",
   "tickets.staff.result.alreadyDetailAt": "Masuk pada {time}",
   "tickets.staff.result.notFound": "Bukan tiket untuk acara ini",
   "tickets.staff.result.notTicket": "Bukan kod QR tiket",

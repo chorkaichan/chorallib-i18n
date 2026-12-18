@@ -1706,7 +1706,6 @@
   "tickets.staff.undoRejectedMissing": "Ce billet ne figure plus dans la liste. Il a peut-être été remboursé ou annulé.",
   "tickets.staff.result.ok": "Entrée autorisée",
   "tickets.staff.result.already": "Déjà validé",
-  "tickets.staff.result.alreadyDetail": "Validé à {time} par {by}",
   "tickets.staff.result.alreadyDetailAt": "Validé à {time}",
   "tickets.staff.result.notFound": "Billet d'un autre événement",
   "tickets.staff.result.notTicket": "Pas un code QR de billet",

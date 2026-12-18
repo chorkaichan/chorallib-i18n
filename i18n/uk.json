@@ -1706,7 +1706,6 @@
   "tickets.staff.undoRejectedMissing": "Цього квитка більше немає в списку. Можливо, за нього повернули кошти або його скасовано.",
   "tickets.staff.result.ok": "Вхід дозволено",
   "tickets.staff.result.already": "Вхід уже виконано",
-  "tickets.staff.result.alreadyDetail": "Вхід відмічено о {time} ({by})",
   "tickets.staff.result.alreadyDetailAt": "Вхід позначено о {time}",
   "tickets.staff.result.notFound": "Квиток на інший захід",
   "tickets.staff.result.notTicket": "Це не QR-код квитка",
