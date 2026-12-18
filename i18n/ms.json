@@ -869,6 +869,7 @@
   "page.external.request.successDescription": "Kami akan memberitahu anda melalui e-mel setelah semakan selesai.",
   "page.external.request.alreadyExists": "Pengguna lain sudah memohon untuk mengurus halaman ini",
   "page.external.request.error": "Gagal menghantar permohonan",
+  "page.external.request.accountDeleted": "Akaun telah dipadam, jadi permohonan tidak dapat dihantar",
   "page.external.request.alreadyManaged.title": "Halaman ini sudah diuruskan",
   "page.external.request.alreadyManaged.description": "Halaman ini sudah diuruskan oleh pengguna lain. Buat masa ini, hanya seorang pengurus dibenarkan bagi setiap halaman.",
   "page.external.request.alreadyManaged.paidPlan": "Pelan berbayar pada masa hadapan akan membenarkan berbilang pengguna mengurus halaman bersama.",

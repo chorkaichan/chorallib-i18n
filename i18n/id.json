@@ -869,6 +869,7 @@
   "page.external.request.successDescription": "Kami akan memberitahu Anda melalui email setelah peninjauan selesai.",
   "page.external.request.alreadyExists": "Pengguna lain sudah mengajukan pengelolaan halaman ini",
   "page.external.request.error": "Gagal mengirim pengajuan",
+  "page.external.request.accountDeleted": "Akun telah dihapus, sehingga pengajuan tidak dapat dikirim",
   "page.external.request.alreadyManaged.title": "Halaman ini sudah dikelola",
   "page.external.request.alreadyManaged.description": "Halaman ini sudah dikelola oleh pengguna lain. Saat ini, hanya satu pengelola yang diperbolehkan per halaman.",
   "page.external.request.alreadyManaged.paidPlan": "Paket berbayar di masa mendatang akan memungkinkan beberapa pengguna mengelola halaman bersama.",

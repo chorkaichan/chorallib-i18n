@@ -869,6 +869,7 @@
   "page.external.request.successDescription": "审核完成后，我们将通过邮件通知您。",
   "page.external.request.alreadyExists": "其他用户已申请管理此页面",
   "page.external.request.error": "提交申请失败",
+  "page.external.request.accountDeleted": "账号已删除，无法提交申请",
   "page.external.request.alreadyManaged.title": "该页面已被管理",
   "page.external.request.alreadyManaged.description": "该页面已由其他用户管理。目前每个页面仅允许一名管理员。",
   "page.external.request.alreadyManaged.paidPlan": "未来的付费计划将支持多人共同管理页面。",

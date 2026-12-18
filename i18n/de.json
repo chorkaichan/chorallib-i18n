@@ -869,6 +869,7 @@
   "page.external.request.successDescription": "Wir benachrichtigen Sie per E-Mail, sobald die Prüfung abgeschlossen ist.",
   "page.external.request.alreadyExists": "Ein anderer Benutzer hat bereits die Verwaltung dieser Seite beantragt",
   "page.external.request.error": "Antrag konnte nicht eingereicht werden",
+  "page.external.request.accountDeleted": "Das Konto wurde gelöscht, daher konnte der Antrag nicht eingereicht werden",
   "page.external.request.alreadyManaged.title": "Diese Seite wird bereits verwaltet",
   "page.external.request.alreadyManaged.description": "Diese Seite wird bereits von einem anderen Benutzer verwaltet. Derzeit ist nur ein Verwalter pro Seite erlaubt.",
   "page.external.request.alreadyManaged.paidPlan": "Ein zukünftiger kostenpflichtiger Plan wird es ermöglichen, eine Seite gemeinsam mit mehreren Benutzern zu verwalten.",

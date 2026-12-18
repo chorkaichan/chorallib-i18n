@@ -869,6 +869,7 @@
   "page.external.request.successDescription": "審査完了後、メールでお知らせいたします。",
   "page.external.request.alreadyExists": "他のユーザーが既にこのページの管理を申請しています",
   "page.external.request.error": "申請の送信に失敗しました",
+  "page.external.request.accountDeleted": "アカウントが削除されているため、申請を送信できませんでした",
   "page.external.request.alreadyManaged.title": "このページは管理されています",
   "page.external.request.alreadyManaged.description": "このページは既に他のユーザーによって管理されています。現在、1つのページにつき管理者は1名のみとなっています。",
   "page.external.request.alreadyManaged.paidPlan": "今後実装予定の有料プランでは、複数人でのページ管理が可能になる予定です。",

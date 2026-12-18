@@ -869,6 +869,7 @@
   "page.external.request.successDescription": "Ti informeremo via email al termine della revisione.",
   "page.external.request.alreadyExists": "Un altro utente ha già richiesto di gestire questa pagina",
   "page.external.request.error": "Impossibile inviare la richiesta",
+  "page.external.request.accountDeleted": "L’account è stato eliminato, quindi non è stato possibile inviare la richiesta",
   "page.external.request.alreadyManaged.title": "Questa pagina è già gestita",
   "page.external.request.alreadyManaged.description": "Questa pagina è già gestita da un altro utente. Attualmente è consentito un solo gestore per pagina.",
   "page.external.request.alreadyManaged.paidPlan": "Un futuro piano a pagamento consentirà a più utenti di gestire una pagina insieme.",
