@@ -869,6 +869,7 @@
   "page.external.request.successDescription": "Le notificaremos por correo electrónico cuando se complete la revisión.",
   "page.external.request.alreadyExists": "Otro usuario ya ha solicitado gestionar esta página",
   "page.external.request.error": "Error al enviar la solicitud",
+  "page.external.request.accountDeleted": "La cuenta ha sido eliminada, por lo que no se pudo enviar la solicitud",
   "page.external.request.alreadyManaged.title": "Esta página ya está gestionada",
   "page.external.request.alreadyManaged.description": "Esta página ya está gestionada por otro usuario. Actualmente, solo se permite un gestor por página.",
   "page.external.request.alreadyManaged.paidPlan": "Un futuro plan de pago permitirá que varias personas gestionen una página juntas.",

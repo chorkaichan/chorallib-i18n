@@ -869,6 +869,7 @@
   "page.external.request.successDescription": "Teavitame teid e-posti teel, kui ülevaatus on lõppenud.",
   "page.external.request.alreadyExists": "Teine kasutaja on selle lehe haldusõigust juba taotlenud",
   "page.external.request.error": "Taotluse saatmine ebaõnnestus",
+  "page.external.request.accountDeleted": "Konto on kustutatud, seega taotlust ei saanud saata",
   "page.external.request.alreadyManaged.title": "Sellel lehel on juba haldur",
   "page.external.request.alreadyManaged.description": "Seda lehte haldab juba teine kasutaja. Praegu saab igal lehel olla ainult üks haldur.",
   "page.external.request.alreadyManaged.paidPlan": "Tulevane tasuline pakett võimaldab mitmel kasutajal lehte koos hallata.",

@@ -869,6 +869,7 @@
   "page.external.request.successDescription": "We'll notify you by email once the review is complete.",
   "page.external.request.alreadyExists": "Another user has already requested to manage this page",
   "page.external.request.error": "Failed to submit request",
+  "page.external.request.accountDeleted": "Your account has been deleted, so the request could not be submitted",
   "page.external.request.alreadyManaged.title": "This page is already managed",
   "page.external.request.alreadyManaged.description": "This page is already managed by another user. Currently, only one manager is allowed per page.",
   "page.external.request.alreadyManaged.paidPlan": "A future paid plan will allow multiple users to manage a page together.",

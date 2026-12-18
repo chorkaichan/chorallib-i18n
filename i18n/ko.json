@@ -869,6 +869,7 @@
   "page.external.request.successDescription": "검토가 완료되면 이메일로 알려드리겠습니다.",
   "page.external.request.alreadyExists": "다른 사용자가 이미 이 페이지의 관리를 신청했습니다",
   "page.external.request.error": "요청 제출에 실패했습니다",
+  "page.external.request.accountDeleted": "계정이 삭제되어 요청을 제출할 수 없습니다",
   "page.external.request.alreadyManaged.title": "이 페이지는 이미 관리되고 있습니다",
   "page.external.request.alreadyManaged.description": "이 페이지는 이미 다른 사용자에 의해 관리되고 있습니다. 현재 페이지당 한 명의 관리자만 허용됩니다.",
   "page.external.request.alreadyManaged.paidPlan": "향후 유료 플랜에서는 여러 명이 함께 페이지를 관리할 수 있게 될 예정입니다.",

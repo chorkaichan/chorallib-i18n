@@ -869,6 +869,7 @@
   "page.external.request.successDescription": "審核完成後，我們將透過電子郵件通知您。",
   "page.external.request.alreadyExists": "其他使用者已申請管理此頁面",
   "page.external.request.error": "提交申請失敗",
+  "page.external.request.accountDeleted": "帳號已刪除，無法提交申請",
   "page.external.request.alreadyManaged.title": "該頁面已被管理",
   "page.external.request.alreadyManaged.description": "該頁面已由其他使用者管理。目前每個頁面僅允許一名管理員。",
   "page.external.request.alreadyManaged.paidPlan": "未來的付費方案將支援多人共同管理頁面。",

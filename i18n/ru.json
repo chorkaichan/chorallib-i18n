@@ -869,6 +869,7 @@
   "page.external.request.successDescription": "Мы уведомим вас по электронной почте после завершения проверки.",
   "page.external.request.alreadyExists": "Другой пользователь уже подал заявку на управление этой страницей",
   "page.external.request.error": "Не удалось отправить запрос",
+  "page.external.request.accountDeleted": "Аккаунт удалён, поэтому не удалось отправить запрос",
   "page.external.request.alreadyManaged.title": "Эта страница уже управляется",
   "page.external.request.alreadyManaged.description": "Эта страница уже управляется другим пользователем. В настоящее время для каждой страницы допускается только один управляющий.",
   "page.external.request.alreadyManaged.paidPlan": "В будущем платном плане несколько пользователей смогут совместно управлять страницей.",

@@ -869,6 +869,7 @@
   "page.external.request.successDescription": "Nous vous notifierons par e-mail une fois l'examen terminé.",
   "page.external.request.alreadyExists": "Un autre utilisateur a déjà demandé à gérer cette page",
   "page.external.request.error": "Échec de la soumission de la demande",
+  "page.external.request.accountDeleted": "Le compte a été supprimé, la demande n’a donc pas pu être soumise",
   "page.external.request.alreadyManaged.title": "Cette page est déjà gérée",
   "page.external.request.alreadyManaged.description": "Cette page est déjà gérée par un autre utilisateur. Actuellement, un seul gestionnaire est autorisé par page.",
   "page.external.request.alreadyManaged.paidPlan": "Un futur plan payant permettra à plusieurs utilisateurs de gérer une page ensemble.",

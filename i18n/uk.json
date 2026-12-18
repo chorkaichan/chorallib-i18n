@@ -869,6 +869,7 @@
   "page.external.request.successDescription": "Ми повідомимо вас електронною поштою після завершення перевірки.",
   "page.external.request.alreadyExists": "Інший користувач вже подав заявку на керування цією сторінкою",
   "page.external.request.error": "Не вдалося надіслати запит",
+  "page.external.request.accountDeleted": "Обліковий запис видалено, тому не вдалося надіслати запит",
   "page.external.request.alreadyManaged.title": "Ця сторінка вже керується",
   "page.external.request.alreadyManaged.description": "Ця сторінка вже керується іншим користувачем. Наразі для кожної сторінки дозволено лише одного керівника.",
   "page.external.request.alreadyManaged.paidPlan": "У майбутньому платному плані кілька користувачів зможуть спільно керувати сторінкою.",
