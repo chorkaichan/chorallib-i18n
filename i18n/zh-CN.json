@@ -1706,7 +1706,6 @@
   "tickets.staff.undoRejectedMissing": "此门票已不在列表中，可能已退款或已取消。",
   "tickets.staff.result.ok": "可以入场",
   "tickets.staff.result.already": "已入场",
-  "tickets.staff.result.alreadyDetail": "{by} 于 {time} 办理入场",
   "tickets.staff.result.alreadyDetailAt": "{time} 已入场",
   "tickets.staff.result.notFound": "不是本活动的票",
   "tickets.staff.result.notTicket": "不是票的 QR 码",

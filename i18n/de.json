@@ -1706,7 +1706,6 @@
   "tickets.staff.undoRejectedMissing": "Dieses Ticket ist nicht mehr in der Liste. Möglicherweise wurde es erstattet oder storniert.",
   "tickets.staff.result.ok": "Einlass OK",
   "tickets.staff.result.already": "Bereits eingecheckt",
-  "tickets.staff.result.alreadyDetail": "Eingecheckt um {time} von {by}",
   "tickets.staff.result.alreadyDetailAt": "Eingecheckt um {time}",
   "tickets.staff.result.notFound": "Kein Ticket für diese Veranstaltung",
   "tickets.staff.result.notTicket": "Kein Ticket-QR-Code",

@@ -1706,7 +1706,6 @@
   "tickets.staff.undoRejectedMissing": "Seda piletit pole enam nimekirjas. Võimalik, et selle eest on raha tagastatud või see on tühistatud.",
   "tickets.staff.result.ok": "Võib siseneda",
   "tickets.staff.result.already": "Juba sisenenud",
-  "tickets.staff.result.alreadyDetail": "Sisenes {time}, kinnitas {by}",
   "tickets.staff.result.alreadyDetailAt": "Sisse lastud kell {time}",
   "tickets.staff.result.notFound": "Pole selle ürituse pilet",
   "tickets.staff.result.notTicket": "Pole pileti QR-kood",

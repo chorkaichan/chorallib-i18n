@@ -1706,7 +1706,6 @@
   "tickets.staff.undoRejectedMissing": "このチケットは一覧にありません。返金かキャンセルされた可能性があります。",
   "tickets.staff.result.ok": "入場できます",
   "tickets.staff.result.already": "入場済みです",
-  "tickets.staff.result.alreadyDetail": "{time} に {by} で入場済み",
   "tickets.staff.result.alreadyDetailAt": "{time} に入場済み",
   "tickets.staff.result.notFound": "このイベントのチケットではありません",
   "tickets.staff.result.notTicket": "チケットの QR コードではありません",

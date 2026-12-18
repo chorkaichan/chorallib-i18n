@@ -1706,7 +1706,6 @@
   "tickets.staff.undoRejectedMissing": "لم تعد هذه التذكرة في القائمة. ربما تم استرداد قيمتها أو إلغاؤها.",
   "tickets.staff.result.ok": "يمكنه الدخول",
   "tickets.staff.result.already": "تم الدخول مسبقًا",
-  "tickets.staff.result.alreadyDetail": "دخل في {time} بواسطة {by}",
   "tickets.staff.result.alreadyDetailAt": "دخل في {time}",
   "tickets.staff.result.notFound": "ليست تذكرة لهذه الفعالية",
   "tickets.staff.result.notTicket": "ليس رمز QR لتذكرة",

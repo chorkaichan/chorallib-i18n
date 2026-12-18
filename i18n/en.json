@@ -1706,7 +1706,6 @@
   "tickets.staff.undoRejectedMissing": "This ticket is no longer in the list. It may have been refunded or canceled.",
   "tickets.staff.result.ok": "OK to enter",
   "tickets.staff.result.already": "Already checked in",
-  "tickets.staff.result.alreadyDetail": "Checked in at {time} by {by}",
   "tickets.staff.result.alreadyDetailAt": "Checked in at {time}",
   "tickets.staff.result.notFound": "Not a ticket for this event",
   "tickets.staff.result.notTicket": "Not a ticket QR code",

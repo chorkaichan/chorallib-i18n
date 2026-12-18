@@ -1706,7 +1706,6 @@
   "tickets.staff.undoRejectedMissing": "Questo biglietto non è più nell'elenco. Potrebbe essere stato rimborsato o annullato.",
   "tickets.staff.result.ok": "Può entrare",
   "tickets.staff.result.already": "Già registrato",
-  "tickets.staff.result.alreadyDetail": "Registrato alle {time} da {by}",
   "tickets.staff.result.alreadyDetailAt": "Ingresso registrato alle {time}",
   "tickets.staff.result.notFound": "Non è un biglietto di questo evento",
   "tickets.staff.result.notTicket": "Non è un codice QR di biglietto",
